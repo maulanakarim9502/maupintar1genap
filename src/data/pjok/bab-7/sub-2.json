@@ -1,0 +1,551 @@
+{
+  "id": "pjok-bab7-sub2",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 7,
+  "babJudul": "Aktivitas Kebugaran Jasmani",
+  "subBabNo": 2,
+  "subBabJudul": "Berjalan Benar, Kelenturan, & Kekuatan Ringan",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Pengembangan Kebugaran: Mengenal dan mempraktikkan sikap tubuh yang benar (duduk, berdiri, berjalan) serta latihan keseimbangan, kelenturan, dan kekuatan ringan."
+  ],
+  "atp": [
+    "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 7, hlm. 177–196",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kelenturan",
+      "arti": "Kemampuan otot dan sendi bergerak leluasa tidak kaku",
+      "contohKalimat": "Peregangan pagi melatih kelenturan tubuh."
+    },
+    {
+      "istilah": "Kekuatan",
+      "arti": "Kemampuan otot menahan atau menggerakkan beban tubuh",
+      "contohKalimat": "Jongkok-berdiri melatih kekuatan otot kaki."
+    },
+    {
+      "istilah": "Trotoar",
+      "arti": "Jalur khusus pejalan kaki di tepi jalan",
+      "contohKalimat": "Pejalan kaki berjalan di trotoar."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kaki mana dan tangan mana yang maju bersamaan saat berjalan?",
+    "Gerakan apa yang melatih kelenturan badanmu?"
+  ],
+  "pengertian": "Berjalan benar dilakukan dengan badan tegak, pandangan ke depan, dan ayunan tangan silang. Kebugaran juga dilatih lewat kelenturan (peregangan) dan kekuatan otot ringan (jongkok-berdiri).",
+  "contoh": [
+    "Berjalan lurus mengikuti garis kapur di lapangan sambil mengayun tangan berlawanan dengan kaki.",
+    "Berjalan kaki santai di trotoar sebelah kiri bersama orang tua.",
+    "Latihan kelenturan: mencium lutut sambil duduk selonjor dan memutar bahu pelan.",
+    "Latihan kekuatan ringan: gerakan jongkok-berdiri dan meniru katak melompat pelan."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+        "Ayo pikirkan sejenak: Kaki mana dan tangan mana yang maju bersamaan saat berjalan? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Berjalan Benar, Kelenturan, & Kekuatan Ringan! Berjalan benar dilakukan dengan badan tegak, pandangan ke depan, dan ayunan tangan silang. Kebugaran juga dilatih lewat kelenturan (peregangan) dan kekuatan otot ringan (jongkok-berdiri).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Berjalan lurus mengikuti garis kapur di lapangan sambil mengayun tangan berlawanan dengan kaki.",
+        "Berjalan kaki santai di trotoar sebelah kiri bersama orang tua.",
+        "Latihan kelenturan: mencium lutut sambil duduk selonjor dan memutar bahu pelan.",
+        "Latihan kekuatan ringan: gerakan jongkok-berdiri dan meniru katak melompat pelan."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Latihan Berjalan, Kelenturan, & Kekuatan Kelas 1)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Berjalan Benar, Kelenturan, & Kekuatan Ringan. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Latihan Berjalan, Kelenturan, & Kekuatan Kelas 1",
+        "headers": [
+          "Latihan",
+          "Cara Melakukan"
+        ],
+        "rows": [
+          [
+            "Berjalan seimbang",
+            "Badan tegak, mata ke depan, kaki kanan + tangan kiri maju bergantian"
+          ],
+          [
+            "Kelenturan sendi",
+            "Peregangan leher/bahu, duduk selonjor sentuh ujung kaki"
+          ],
+          [
+            "Kekuatan otot kaki",
+            "Jongkok-berdiri 5–8 kali atau lompat katak jarak dekat"
+          ],
+          [
+            "Keamanan jalan",
+            "Berjalan tertib di trotoar dan menyeberang di zebra cross"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Berjalan Benar, Kelenturan, & Kekuatan Ringan\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Saat berjalan, badan tegak dan pandangan lurus ke depan.",
+    "Saat kaki kanan melangkah, tangan kiri mengayun ke depan (gerak silang).",
+    "Berjalan mengikuti garis lurus melatih keseimbangan dinamis.",
+    "Kelenturan dilatih dengan peregangan lembut sebelum dan sesudah olahraga.",
+    "Kekuatan otot kaki dilatih dengan jongkok-berdiri dan jalan jinjit."
+  ],
+  "tahukahKamu": "Meniru gerak hewan seperti katak melompat atau beruang berjalan adalah cara seru melatih kekuatan otot anak kelas 1!",
+  "rangkuman": [
+    "Berjalan benar dilakukan dengan badan tegak, pandangan ke depan, dan ayunan tangan silang. Kebugaran juga dilatih lewat kelenturan (peregangan) dan kekuatan otot ringan (jongkok-berdiri).",
+    "Saat berjalan, badan tegak dan pandangan lurus ke depan.",
+    "Saat kaki kanan melangkah, tangan kiri mengayun ke depan (gerak silang).",
+    "Berjalan mengikuti garis lurus melatih keseimbangan dinamis."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Berjalan tegap dan berolahraga ringan menjaga otot kuat dan lentur (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Berjalan Benar, Kelenturan, & Kekuatan Ringan untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, healthy Indonesian school kids walking cheerfully and stretching on straight path, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 7, tentang Berjalan Benar, Kelenturan, & Kekuatan Ringan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-7-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b7-s2-pg01",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan termasuk gerak berpindah tempat yang disebut ....",
+      "pilihan": {
+        "A": "lokomotor",
+        "B": "diam",
+        "C": "nonlokomotor",
+        "D": "istirahat"
+      },
+      "kunci": "A",
+      "pembahasan": "Saat berjalan posisi tubuh berpindah tempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg02",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Saat berjalan, pandangan mata harus ke arah ....",
+      "pilihan": {
+        "A": "belakang terus",
+        "B": "depan",
+        "C": "bawah terus",
+        "D": "samping terus"
+      },
+      "kunci": "B",
+      "pembahasan": "Melihat ke depan agar tidak tersandung atau menabrak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg03",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Saat kaki kanan melangkah ke depan, tangan yang mengayun ke depan adalah ....",
+      "pilihan": {
+        "A": "kedua tangan diam",
+        "B": "tangan kanan",
+        "C": "tangan kiri",
+        "D": "tangan di saku"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayunan silang menjaga tubuh tetap seimbang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg04",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Saat kaki kiri melangkah ke depan, tangan yang mengayun ke depan adalah ....",
+      "pilihan": {
+        "A": "tangan kiri",
+        "B": "tangan kanan",
+        "C": "tangan di kepala",
+        "D": "tangan di belakang"
+      },
+      "kunci": "B",
+      "pembahasan": "Kaki kiri berpasangan dengan ayunan tangan kanan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg05",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan di atas garis lurus melatih ....",
+      "pilihan": {
+        "A": "menulis cepat",
+        "B": "menggambar",
+        "C": "keseimbangan tubuh",
+        "D": "suara nyaring"
+      },
+      "kunci": "C",
+      "pembahasan": "Menjaga kaki tepat di garis mengasah keseimbangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg06",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Posisi badan saat berjalan yang benar adalah ....",
+      "pilihan": {
+        "A": "melengkung ke belakang",
+        "B": "tegak dan santai",
+        "C": "miring ke kanan",
+        "D": "membungkuk seperti kakek sakit"
+      },
+      "kunci": "B",
+      "pembahasan": "Badan tegak membuat langkah rapi dan sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg07",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Jalur khusus bagi pejalan kaki di pinggir jalan raya disebut ....",
+      "pilihan": {
+        "A": "tengah jalan tol",
+        "B": "selokan",
+        "C": "rel kereta",
+        "D": "trotoar"
+      },
+      "kunci": "D",
+      "pembahasan": "Trotoar melindungi pejalan kaki dari kendaraan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg08",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Saat berjalan sambil memakai sepatu, telapak kaki sebaiknya ....",
+      "pilihan": {
+        "A": "diangkat wajar, tidak diseret",
+        "B": "melompat-lompat",
+        "C": "berjinjit terus",
+        "D": "diseret keras di aspal"
+      },
+      "kunci": "A",
+      "pembahasan": "Menyeret kaki bisa membuat tersandung dan sepatu cepat rusak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg09",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan di atas balok titian rendah di sekolah melatih ....",
+      "pilihan": {
+        "A": "keseimbangan dan keberanian",
+        "B": "kecepatan makan",
+        "C": "kekuatan jari",
+        "D": "kemampuan menyanyi"
+      },
+      "kunci": "A",
+      "pembahasan": "Balok titian melatih stabilitas tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg10",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Saat berjalan dengan kedua tangan di dalam saku celana, bahayanya adalah ....",
+      "pilihan": {
+        "A": "terlihat keren",
+        "B": "sepatu jadi bersih",
+        "C": "lebih cepat",
+        "D": "sulit menyeimbangkan jika tersandung"
+      },
+      "kunci": "D",
+      "pembahasan": "Biarkan tangan bebas mengayun agar siap menahan keseimbangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg11",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Bolehkah berjalan di jalan sambil bermain HP?",
+      "pilihan": {
+        "A": "boleh setiap hari",
+        "B": "sangat aman",
+        "C": "tidak boleh karena bisa menabrak/jatuh",
+        "D": "dianjurkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Perhatian harus fokus pada jalan di depan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg12",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Saat berjalan kaki di lorong sekolah yang ramai, kita harus ....",
+      "pilihan": {
+        "A": "mendorong teman",
+        "B": "bermain bola",
+        "C": "berjalan tertib dan tidak berlari",
+        "D": "berlarian kencang"
+      },
+      "kunci": "C",
+      "pembahasan": "Berjalan tertib mencegah tabrakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s2-pg13",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan ke belakang disebut juga jalan ....",
+      "pilihan": {
+        "A": "jinjit",
+        "B": "samping",
+        "C": "maju",
+        "D": "mundur"
+      },
+      "kunci": "D",
+      "pembahasan": "Jalan mundur harus hati-hati melihat belakang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg14",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan memakai ujung jari kaki (tumit diangkat) disebut jalan ....",
+      "pilihan": {
+        "A": "jongkok",
+        "B": "merangkak",
+        "C": "mundur",
+        "D": "jinjit"
+      },
+      "kunci": "D",
+      "pembahasan": "Jalan jinjit melatih kekuatan otot betis dan pergelangan kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg15",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Menyeberang jalan raya yang aman adalah dengan ....",
+      "pilihan": {
+        "A": "melihat kanan-kiri dan digandeng orang dewasa",
+        "B": "berhenti di tengah jalan",
+        "C": "menutup mata",
+        "D": "langsung lari mendadak"
+      },
+      "kunci": "A",
+      "pembahasan": "Tengok kanan-kiri memastikan kendaraan sudah berhenti.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg16",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Jika tali sepatu terlepas saat sedang berjalan, kita sebaiknya ....",
+      "pilihan": {
+        "A": "melepas sepatu di jalan",
+        "B": "terus berlari",
+        "C": "berhenti di pinggir lalu mengikatnya",
+        "D": "membiarkan terinjak"
+      },
+      "kunci": "C",
+      "pembahasan": "Tali sepatu lepas sangat sering membuat anak tersandung.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg17",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Bagian kaki yang biasa menyentuh tanah lebih dulu saat berjalan normal adalah ....",
+      "pilihan": {
+        "A": "lutut",
+        "B": "tumit",
+        "C": "paha",
+        "D": "betis"
+      },
+      "kunci": "B",
+      "pembahasan": "Tumit menapak dulu lalu bergulir ke ujung jari kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg18",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan sehat bersama keluarga pada hari Minggu membuat badan ....",
+      "pilihan": {
+        "A": "mudah lupa",
+        "B": "segar dan bugar",
+        "C": "lemas dan sakit",
+        "D": "pemarah"
+      },
+      "kunci": "B",
+      "pembahasan": "Jalan pagi menyehatkan tubuh dan mempererat keluarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s2-pg19",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan membawa buku tipis di atas kepala melatih sikap badan ....",
+      "pilihan": {
+        "A": "membungkuk",
+        "B": "lari cepat",
+        "C": "miring",
+        "D": "tegak dan seimbang"
+      },
+      "kunci": "D",
+      "pembahasan": "Jika badan miring, buku akan jatuh.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b7-s2-pg20",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Berjalan berbaris dua-dua bersama teman di sekolah melatih sikap ....",
+      "pilihan": {
+        "A": "disiplin dan kompak",
+        "B": "malas",
+        "C": "egois",
+        "D": "ceroboh"
+      },
+      "kunci": "A",
+      "pembahasan": "Berbaris rapi menjaga keamanan rombongan siswa.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b7-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Berjalan Benar, Kelenturan, & Kekuatan Ringan",
+      "soal": "Tuliskan kembali pengertian tentang \"Berjalan Benar, Kelenturan, & Kekuatan Ringan\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Berjalan benar dilakukan dengan badan tegak, pandangan ke depan, dan ayunan tangan silang. Kebugaran juga dilatih lewat kelenturan (peregangan) dan kekuatan otot ringan (jongkok-berdiri).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Berjalan Benar, Kelenturan, & Kekuatan Ringan",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Berjalan Benar, Kelenturan, & Kekuatan Ringan\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Berjalan lurus mengikuti garis kapur di lapangan sambil mengayun tangan berlawanan dengan kaki. 2) Berjalan kaki santai di trotoar sebelah kiri bersama orang tua.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Berjalan Benar, Kelenturan, & Kekuatan Ringan\"!",
+      "skor": 12,
+      "kunci": "1) Saat berjalan, badan tegak dan pandangan lurus ke depan. 2) Saat kaki kanan melangkah, tangan kiri mengayun ke depan (gerak silang).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Kelenturan\"!",
+      "skor": 8,
+      "kunci": "Kelenturan artinya kemampuan otot dan sendi bergerak leluasa tidak kaku.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Kekuatan\"!",
+      "skor": 8,
+      "kunci": "Kekuatan artinya kemampuan otot menahan atau menggerakkan beban tubuh.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Trotoar\"!",
+      "skor": 10,
+      "kunci": "Pejalan kaki berjalan di trotoar.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Berjalan mengikuti garis lurus melatih keseimbangan dinamis\"!",
+      "skor": 10,
+      "kunci": "Berjalan mengikuti garis lurus melatih keseimbangan dinamis.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s2-ur08",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Lengkapi dengan jawaban singkat: Berjalan termasuk gerak berpindah tempat yang disebut ____",
+      "skor": 8,
+      "kunci": "lokomotor",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b7-s2-ur09",
+      "indikator": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+      "soal": "Jawablah dengan singkat dan jelas: Saat kaki kiri melangkah ke depan, tangan yang mengayun ke depan adalah ____",
+      "skor": 10,
+      "kunci": "tangan kanan",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b7-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Berjalan Benar, Kelenturan, & Kekuatan Ringan\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Latihan kekuatan ringan: gerakan jongkok-berdiri dan meniru katak melompat pelan.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

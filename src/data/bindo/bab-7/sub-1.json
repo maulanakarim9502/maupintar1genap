@@ -1,0 +1,551 @@
+{
+  "id": "bindo-bab7-sub1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 7,
+  "babJudul": "Aku Ingin",
+  "subBabNo": 1,
+  "subBabJudul": "Kebutuhan dan Keinginan",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Membaca & Menyimak: Membedakan kebutuhan dan keinginan sederhana serta mengenal uang dan kebiasaan menabung."
+  ],
+  "atp": [
+    "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 159–184",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kebutuhan",
+      "arti": "Sesuatu yang penting dan harus dipenuhi",
+      "contohKalimat": "Makan dan minum adalah kebutuhan."
+    },
+    {
+      "istilah": "Keinginan",
+      "arti": "Sesuatu yang disukai namun bisa ditunda",
+      "contohKalimat": "Mainan baru termasuk keinginan."
+    },
+    {
+      "istilah": "Hemat",
+      "arti": "Tidak boros memakai uang atau barang",
+      "contohKalimat": "Anak hemat suka menabung."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mana yang lebih penting dibeli dulu: pensil untuk sekolah atau mainan baru?",
+    "Kenapa kita tidak harus membeli semua barang yang kita inginkan?"
+  ],
+  "pengertian": "Kebutuhan adalah barang yang HARUS ada agar kita bisa hidup sehat dan belajar. Keinginan adalah barang yang kita sukai, tetapi boleh ditunda.",
+  "contoh": [
+    "Kebutuhan: makanan sehat, air minum, pakaian, rumah, dan buku sekolah.",
+    "Keinginan: mainan robot baru, es krim mahal, balon warna-warni.",
+    "Sepatu sekolah rusak -> membeli sepatu baru adalah kebutuhan.",
+    "Sudah punya 5 mobil mainan lalu minta lagi -> itu keinginan."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+        "Ayo pikirkan sejenak: Mana yang lebih penting dibeli dulu: pensil untuk sekolah atau mainan baru? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Kebutuhan dan Keinginan! Kebutuhan adalah barang yang HARUS ada agar kita bisa hidup sehat dan belajar. Keinginan adalah barang yang kita sukai, tetapi boleh ditunda.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Kebutuhan: makanan sehat, air minum, pakaian, rumah, dan buku sekolah.",
+        "Keinginan: mainan robot baru, es krim mahal, balon warna-warni.",
+        "Sepatu sekolah rusak -> membeli sepatu baru adalah kebutuhan.",
+        "Sudah punya 5 mobil mainan lalu minta lagi -> itu keinginan."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Beda Kebutuhan dan Keinginan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Kebutuhan dan Keinginan. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Beda Kebutuhan dan Keinginan",
+        "headers": [
+          "Kebutuhan (Dahulukan)",
+          "Keinginan (Boleh Ditunda)"
+        ],
+        "rows": [
+          [
+            "Nasi, sayur, buah, air minum",
+            "Permen dan jajanan mahal"
+          ],
+          [
+            "Seragam dan sepatu sekolah",
+            "Mainan baru padahal sudah banyak"
+          ],
+          [
+            "Buku tulis dan pensil",
+            "Stiker karakter koleksi"
+          ],
+          [
+            "Obat saat sedang sakit",
+            "Boneka raksasa"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Kebutuhan dan Keinginan\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Kebutuhan harus didahulukan daripada keinginan.",
+    "Contoh kebutuhan: makan, minum, pakaian, rumah, alat sekolah, obat.",
+    "Contoh keinginan: mainan tambahan, jajan berlebihan.",
+    "Membeli sesuai kebutuhan disebut hidup hemat.",
+    "Menyisihkan sisa uang saku disebut menabung."
+  ],
+  "tahukahKamu": "Menabung sedikit demi sedikit setiap hari di celengan bisa terkumpul banyak: \"Sedikit demi sedikit lama-lama menjadi bukit\"!",
+  "rangkuman": [
+    "Kebutuhan adalah barang yang HARUS ada agar kita bisa hidup sehat dan belajar. Keinginan adalah barang yang kita sukai, tetapi boleh ditunda.",
+    "Kebutuhan harus didahulukan daripada keinginan.",
+    "Contoh kebutuhan: makan, minum, pakaian, rumah, alat sekolah, obat.",
+    "Contoh keinginan: mainan tambahan, jajan berlebihan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Makanan sehat seperti buah adalah kebutuhan tubuh kita (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Kebutuhan dan Keinginan untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, fresh basket of healthy fruits mango banana apple orange, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 7, tentang Kebutuhan dan Keinginan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-7-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b7-s1-pg01",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Barang yang harus ada agar kita sehat dan bisa belajar disebut ....",
+      "pilihan": {
+        "A": "kebutuhan",
+        "B": "hadiah",
+        "C": "pajangan",
+        "D": "keinginan"
+      },
+      "kunci": "A",
+      "pembahasan": "Kebutuhan sifatnya penting dan utama.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg02",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Barang yang kita sukai tetapi boleh ditunda membelinya disebut ....",
+      "pilihan": {
+        "A": "keinginan",
+        "B": "kewajiban",
+        "C": "aturan",
+        "D": "kebutuhan pokok"
+      },
+      "kunci": "A",
+      "pembahasan": "Keinginan tidak harus dibeli saat itu juga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg03",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Contoh kebutuhan utama manusia adalah ....",
+      "pilihan": {
+        "A": "mobil remote",
+        "B": "balon gas",
+        "C": "makanan dan air minum",
+        "D": "robot mahal"
+      },
+      "kunci": "C",
+      "pembahasan": "Tanpa makan dan minum tubuh menjadi lemah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg04",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Contoh keinginan adalah ....",
+      "pilihan": {
+        "A": "minum obat saat sakit",
+        "B": "minum air putih",
+        "C": "membeli mainan baru lagi",
+        "D": "memakai baju"
+      },
+      "kunci": "C",
+      "pembahasan": "Mainan tambahan bisa ditunda.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg05",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Antara kebutuhan dan keinginan, mana yang harus didahulukan?",
+      "pilihan": {
+        "A": "keinginan",
+        "B": "kebutuhan",
+        "C": "yang paling mahal",
+        "D": "yang paling berkilau"
+      },
+      "kunci": "B",
+      "pembahasan": "Dahulukan kebutuhan sebelum keinginan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg06",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Pensil Raka habis dan patah semua. Membeli pensil baru adalah ....",
+      "pilihan": {
+        "A": "boros",
+        "B": "kebutuhan",
+        "C": "keinginan",
+        "D": "tidak penting"
+      },
+      "kunci": "B",
+      "pembahasan": "Pensil dibutuhkan untuk menulis pelajaran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg07",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Sinta sudah punya 4 boneka, lalu minta boneka ke-5. Itu adalah ....",
+      "pilihan": {
+        "A": "keinginan",
+        "B": "kewajiban",
+        "C": "darurat",
+        "D": "kebutuhan pokok"
+      },
+      "kunci": "A",
+      "pembahasan": "Sudah punya banyak sehingga tidak mendesak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg08",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Membeli barang hanya yang benar-benar diperlukan disebut sikap ....",
+      "pilihan": {
+        "A": "pelit",
+        "B": "hemat",
+        "C": "sombong",
+        "D": "boros"
+      },
+      "kunci": "B",
+      "pembahasan": "Hemat berarti bijak menggunakan uang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg09",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Lawan kata dari hemat adalah ....",
+      "pilihan": {
+        "A": "rajin",
+        "B": "sabar",
+        "C": "jujur",
+        "D": "boros"
+      },
+      "kunci": "D",
+      "pembahasan": "Boros artinya membelanjakan uang secara berlebihan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg10",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Saat sedang demam, membeli obat ke apotek adalah ....",
+      "pilihan": {
+        "A": "mainan",
+        "B": "keinginan",
+        "C": "kebutuhan",
+        "D": "hobi"
+      },
+      "kunci": "C",
+      "pembahasan": "Obat diperlukan agar tubuh cepat sembuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg11",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Sepatu sekolah Dika sobek saat hujan di Porong. Membeli sepatu Tanggulangin baru termasuk ....",
+      "pilihan": {
+        "A": "kebutuhan",
+        "B": "boros",
+        "C": "pamer",
+        "D": "keinginan"
+      },
+      "kunci": "A",
+      "pembahasan": "Sepatu layak dibutuhkan untuk berangkat sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg12",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Membawa bekal nasi dan air minum dari rumah membuat kita lebih ....",
+      "pilihan": {
+        "A": "repot terus",
+        "B": "lapar",
+        "C": "boros",
+        "D": "hemat dan sehat"
+      },
+      "kunci": "D",
+      "pembahasan": "Bekal rumah bersih, bergizi, dan menghemat uang jajan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s1-pg13",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Sisa uang jajan sebaiknya disimpan di ....",
+      "pilihan": {
+        "A": "celengan (ditabung)",
+        "B": "jalan raya",
+        "C": "bawah batu",
+        "D": "tong sampah"
+      },
+      "kunci": "A",
+      "pembahasan": "Menabung di celengan melatih hidup hemat sejak kecil.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s1-pg14",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Jika ibu belum bisa membelikan mainan baru, sikap kita adalah ....",
+      "pilihan": {
+        "A": "menangis guling-guling",
+        "B": "membanting pintu",
+        "C": "marah seharian",
+        "D": "mengerti dan bersabar"
+      },
+      "kunci": "D",
+      "pembahasan": "Anak baik memahami penjelasan orang tua.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s1-pg15",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Pakaian seragam sekolah termasuk ....",
+      "pilihan": {
+        "A": "hiburan",
+        "B": "kebutuhan",
+        "C": "keinginan",
+        "D": "jajanan"
+      },
+      "kunci": "B",
+      "pembahasan": "Seragam wajib dipakai ke sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s1-pg16",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Peribahasa untuk orang yang rajin menabung: hemat pangkal ....",
+      "pilihan": {
+        "A": "sakit",
+        "B": "lupa",
+        "C": "malas",
+        "D": "kaya"
+      },
+      "kunci": "D",
+      "pembahasan": "Hemat pangkal kaya, rajin pangkal pandai.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s1-pg17",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Kalimat \"Aku ingin membeli buku cerita\" menyatakan ....",
+      "pilihan": {
+        "A": "pertanyaan",
+        "B": "larangan",
+        "C": "keinginan atau harapan",
+        "D": "kemarahan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata \"ingin\" menunjukkan harapan/keinginan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s1-pg18",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Yang termasuk makanan kebutuhan bergizi adalah ....",
+      "pilihan": {
+        "A": "permen saja setiap hari",
+        "B": "nasi, ikan bandeng, dan sayur",
+        "C": "es warna-warni saja",
+        "D": "keripik pedas saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Makanan bergizi membuat tubuh tumbuh kuat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s1-pg19",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Jumlah suku kata pada kata \"he-mat\" adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "kunci": "C",
+      "pembahasan": "Penggalannya adalah he - mat.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b7-s1-pg20",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Manfaat menabung uang saku adalah ....",
+      "pilihan": {
+        "A": "uang cepat habis",
+        "B": "lupa belajar",
+        "C": "jadi anak boros",
+        "D": "punya simpanan untuk keperluan penting"
+      },
+      "kunci": "D",
+      "pembahasan": "Tabungan sangat berguna di masa depan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b7-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Kebutuhan dan Keinginan",
+      "soal": "Tuliskan kembali pengertian tentang \"Kebutuhan dan Keinginan\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Kebutuhan adalah barang yang HARUS ada agar kita bisa hidup sehat dan belajar. Keinginan adalah barang yang kita sukai, tetapi boleh ditunda.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Kebutuhan dan Keinginan",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Kebutuhan dan Keinginan\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Kebutuhan: makanan sehat, air minum, pakaian, rumah, dan buku sekolah. 2) Keinginan: mainan robot baru, es krim mahal, balon warna-warni.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Kebutuhan dan Keinginan\"!",
+      "skor": 12,
+      "kunci": "1) Kebutuhan harus didahulukan daripada keinginan. 2) Contoh kebutuhan: makan, minum, pakaian, rumah, alat sekolah, obat.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Kebutuhan\"!",
+      "skor": 8,
+      "kunci": "Kebutuhan artinya sesuatu yang penting dan harus dipenuhi.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Keinginan\"!",
+      "skor": 8,
+      "kunci": "Keinginan artinya sesuatu yang disukai namun bisa ditunda.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Hemat\"!",
+      "skor": 10,
+      "kunci": "Anak hemat suka menabung.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Contoh keinginan\"!",
+      "skor": 10,
+      "kunci": "Contoh keinginan: mainan tambahan, jajan berlebihan.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s1-ur08",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Lengkapi dengan jawaban singkat: Barang yang harus ada agar kita sehat dan bisa belajar disebut ____",
+      "skor": 8,
+      "kunci": "kebutuhan",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b7-s1-ur09",
+      "indikator": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+      "soal": "Jawablah dengan singkat dan jelas: Contoh keinginan adalah ____",
+      "skor": 10,
+      "kunci": "membeli mainan baru lagi",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b7-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Kebutuhan dan Keinginan\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Sudah punya 5 mobil mainan lalu minta lagi -> itu keinginan.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

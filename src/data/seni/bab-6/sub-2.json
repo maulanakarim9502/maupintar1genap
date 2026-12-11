@@ -1,0 +1,547 @@
+{
+  "id": "seni-bab6-sub2",
+  "mapelId": "seni",
+  "mapel": "Seni Budaya (Seni Rupa)",
+  "babNo": 6,
+  "babJudul": "Membuat Karya dari Alam",
+  "subBabNo": 2,
+  "subBabJudul": "Kolase Bahan Alam",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Mengalami & Menciptakan: Mengenal tekstur benda alam (kasar/halus) dan membuat kolase sederhana dari daun kering atau biji-bijian."
+  ],
+  "atp": [
+    "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas I (Dewi Miranti Amri & Rizki Raindriati)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 13–14 (Garis, Tekstur & Kolase Alam), Semester Genap",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kolase",
+      "arti": "Karya seni tempel dari aneka bahan pada gambar",
+      "contohKalimat": "Rani membuat kolase kupu-kupu dari daun."
+    },
+    {
+      "istilah": "Bahan alam",
+      "arti": "Bahan yang berasal langsung dari alam",
+      "contohKalimat": "Biji jagung dan daun kering adalah bahan alam."
+    },
+    {
+      "istilah": "Sketsa",
+      "arti": "Gambar rancangan awal dengan pensil",
+      "contohKalimat": "Buat sketsa ikan sebelum menempel biji."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bahan alam apa di halaman rumah yang bisa ditempel jadi kolase?",
+    "Kenapa daun kering lebih baik dipakai daripada daun basah?"
+  ],
+  "pengertian": "Kolase adalah karya seni menempelkan berbagai potongan bahan (seperti daun kering, biji-bijian, bunga kering, atau kertas) pada pola gambar.",
+  "contoh": [
+    "Kolase gambar ikan bandeng Sidoarjo dari daun kering.",
+    "Kolase gambar kupu-kupu memakai biji kacang hijau dan jagung.",
+    "Kolase pemandangan memakai ranting kecil dan kelopak bunga kering.",
+    "Kolase memakai cangkang telur bersih yang dihancurkan kecil."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+        "Ayo pikirkan sejenak: Bahan alam apa di halaman rumah yang bisa ditempel jadi kolase? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Kolase Bahan Alam! Kolase adalah karya seni menempelkan berbagai potongan bahan (seperti daun kering, biji-bijian, bunga kering, atau kertas) pada pola gambar.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Kolase gambar ikan bandeng Sidoarjo dari daun kering.",
+        "Kolase gambar kupu-kupu memakai biji kacang hijau dan jagung.",
+        "Kolase pemandangan memakai ranting kecil dan kelopak bunga kering.",
+        "Kolase memakai cangkang telur bersih yang dihancurkan kecil."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Bahan Alam vs Bahan Buatan untuk Kolase)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Seni Rupa sub bab Kolase Bahan Alam. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Bahan Alam vs Bahan Buatan untuk Kolase",
+        "headers": [
+          "Bahan Alam",
+          "Bahan Buatan"
+        ],
+        "rows": [
+          [
+            "Daun kering, kelopak bunga kering",
+            "Kertas origami / majalah bekas"
+          ],
+          [
+            "Biji kacang hijau, jagung, kedelai, beras",
+            "Kancing baju plastik"
+          ],
+          [
+            "Ranting kecil, cangkang telur, pasir",
+            "Pita kain, manik-manik"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Kolase Bahan Alam\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Kolase adalah karya seni dengan teknik menempel aneka bahan.",
+    "Kolase umumnya termasuk karya seni 2 dimensi.",
+    "Contoh bahan alam: daun kering, biji-bijian, ranting, bunga kering, cangkang telur.",
+    "Langkah kolase: buat sketsa gambar → oles lem → tempel bahan rapi → keringkan.",
+    "Gunakan lem putih (lem kayu/PVAc) agar biji-bijian menempel kuat."
+  ],
+  "tahukahKamu": "Daun kering yang sudah gugur warnanya cokelat keemasan, sangat indah dan tidak mudah membusuk saat ditempel!",
+  "rangkuman": [
+    "Kolase adalah karya seni menempelkan berbagai potongan bahan (seperti daun kering, biji-bijian, bunga kering, atau kertas) pada pola gambar.",
+    "Kolase adalah karya seni dengan teknik menempel aneka bahan.",
+    "Kolase umumnya termasuk karya seni 2 dimensi.",
+    "Contoh bahan alam: daun kering, biji-bijian, ranting, bunga kering, cangkang telur."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_rupa_kolase_1796984346270.jpg",
+      "caption": "Kolase daun kering, model kardus, dan palet cat warna karya siswa kelas 1 (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Kolase Bahan Alam untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, elementary students crafting dried leaf collage and primary paint palette, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 6, tentang Kolase Bahan Alam. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/seni/bab-6-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "seni-b6-s2-pg01",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Karya seni rupa dengan cara menempelkan berbagai bahan pada pola gambar disebut ....",
+      "pilihan": {
+        "A": "kolase",
+        "B": "menyanyi",
+        "C": "menari",
+        "D": "melukis cat"
+      },
+      "kunci": "A",
+      "pembahasan": "Kolase memadukan aneka bahan dengan teknik tempel.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg02",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Contoh bahan ALAM untuk membuat kolase adalah ....",
+      "pilihan": {
+        "A": "kancing plastik",
+        "B": "daun kering dan biji-bijian",
+        "C": "kertas origami",
+        "D": "sedotan plastik"
+      },
+      "kunci": "B",
+      "pembahasan": "Daun dan biji berasal langsung dari alam.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg03",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Contoh bahan BUATAN untuk membuat kolase adalah ....",
+      "pilihan": {
+        "A": "kertas origami dan kancing",
+        "B": "biji jagung",
+        "C": "ranting pohon",
+        "D": "daun mangga"
+      },
+      "kunci": "A",
+      "pembahasan": "Kertas origami dan kancing dibuat oleh pabrik/manusia.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg04",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Langkah pertama sebelum menempel biji pada kertas adalah membuat ....",
+      "pilihan": {
+        "A": "melipat kertas",
+        "B": "membakar daun",
+        "C": "langsung menuang banyak lem",
+        "D": "sketsa (pola gambar)"
+      },
+      "kunci": "D",
+      "pembahasan": "Sketsa pensil memandu tempat menempel bahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg05",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Untuk membuat warna hijau alami pada kolase biji, kita dapat memakai biji ....",
+      "pilihan": {
+        "A": "beras putih",
+        "B": "kacang hijau",
+        "C": "jagung kuning",
+        "D": "ketan hitam"
+      },
+      "kunci": "B",
+      "pembahasan": "Kacang hijau berwarna hijau alami.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg06",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Untuk membuat warna kuning cerah pada kolase biji, kita dapat memakai biji ....",
+      "pilihan": {
+        "A": "jagung kering",
+        "B": "kacang hitam",
+        "C": "kacang merah",
+        "D": "daun cokelat"
+      },
+      "kunci": "A",
+      "pembahasan": "Biji jagung berwarna kuning keemasan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg07",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Untuk warna putih alami pada kolase, kita bisa memakai ....",
+      "pilihan": {
+        "A": "kacang hijau",
+        "B": "arang",
+        "C": "kacang hitam",
+        "D": "beras atau cangkang telur putih"
+      },
+      "kunci": "D",
+      "pembahasan": "Beras mudah ditempel pada gambar awan atau bulu domba.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg08",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Perekat yang kuat untuk menempel biji-bijian dan ranting adalah ....",
+      "pilihan": {
+        "A": "air putih",
+        "B": "minyak goreng",
+        "C": "bedak",
+        "D": "lem putih (lem PVAc/Fox)"
+      },
+      "kunci": "D",
+      "pembahasan": "Lem putih kental dan bening saat kering.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg09",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Mengapa daun KERING lebih baik untuk kolase dibanding daun basah?",
+      "pilihan": {
+        "A": "lebih mahal",
+        "B": "lebih berat",
+        "C": "tidak mudah layu dan membusuk",
+        "D": "lebih berair"
+      },
+      "kunci": "C",
+      "pembahasan": "Daun kering awet disimpan lama.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg10",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Karya kolase pada kertas gambar termasuk karya seni ....",
+      "pilihan": {
+        "A": "2 dimensi",
+        "B": "3 dimensi besar",
+        "C": "seni tari",
+        "D": "seni musik"
+      },
+      "kunci": "A",
+      "pembahasan": "Kolase ditempel pada bidang datar (2D).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg11",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Agar hasil kolase rapi, saat menempel biji kita harus ....",
+      "pilihan": {
+        "A": "menabur sembarangan",
+        "B": "mengikuti garis pola dengan sabar",
+        "C": "menumpuk asal",
+        "D": "melempar dari jauh"
+      },
+      "kunci": "B",
+      "pembahasan": "Kesabaran dan ketelitian menghasilkan kolase indah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg12",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Ranting kayu kecil pada kolase pohon cocok ditempel di bagian ....",
+      "pilihan": {
+        "A": "batang dan dahan",
+        "B": "air laut",
+        "C": "awan putih",
+        "D": "matahari kuning"
+      },
+      "kunci": "A",
+      "pembahasan": "Ranting menyerupai batang pohon asli.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s2-pg13",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Sebelum cangkang telur dipakai kolase, cangkang harus ....",
+      "pilihan": {
+        "A": "dimakan",
+        "B": "direndam minyak",
+        "C": "dicuci bersih dan dikeringkan",
+        "D": "langsung dipakai kotor"
+      },
+      "kunci": "C",
+      "pembahasan": "Mencuci cangkang menghilangkan bau amis.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s2-pg14",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Daun kering berbentuk lonjong ramping cocok untuk membuat kolase sirip ....",
+      "pilihan": {
+        "A": "meja kotak",
+        "B": "bola",
+        "C": "ban mobil",
+        "D": "ikan bandeng"
+      },
+      "kunci": "D",
+      "pembahasan": "Bentuk daun lonjong mirip tubuh dan sirip ikan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s2-pg15",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Setelah selesai menempel seluruh kolase, karya sebaiknya ....",
+      "pilihan": {
+        "A": "disiram air",
+        "B": "dimasukkan tas segera",
+        "C": "diangin-anginkan hingga lem kering",
+        "D": "langsung dilipat dua"
+      },
+      "kunci": "C",
+      "pembahasan": "Menunggu lem kering agar tempelan tidak lepas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s2-pg16",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Alat untuk meratakan lem agar tidak berantakan adalah ....",
+      "pilihan": {
+        "A": "sepatu",
+        "B": "penghapus",
+        "C": "kuas kecil atau lidi/tusuk es krim",
+        "D": "rambut"
+      },
+      "kunci": "C",
+      "pembahasan": "Oles lem secukupnya pada bagian yang akan ditempel.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s2-pg17",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Kelebihan membuat kolase dari bahan alam sekitar rumah adalah ....",
+      "pilihan": {
+        "A": "sangat mahal",
+        "B": "harus beli ke luar negeri",
+        "C": "hemat biaya dan melatih kreativitas",
+        "D": "sulit dicari"
+      },
+      "kunci": "C",
+      "pembahasan": "Daun gugur dan ranting tersedia gratis di alam.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s2-pg18",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Karya kolase yang sudah kering dan bagus bisa dipajang di ....",
+      "pilihan": {
+        "A": "selokan",
+        "B": "dinding kelas atau kamar",
+        "C": "bawah keset",
+        "D": "tempat sampah"
+      },
+      "kunci": "B",
+      "pembahasan": "Memajang karya menambah keindahan ruang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s2-pg19",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Kacang merah dapat memberi warna ... pada kolase.",
+      "pilihan": {
+        "A": "biru laut",
+        "B": "merah kecokelatan",
+        "C": "putih salju",
+        "D": "kuning terang"
+      },
+      "kunci": "B",
+      "pembahasan": "Warna alami biji membuat kolase menarik tanpa dicat.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-b6-s2-pg20",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Selesai membuat kolase, sisa biji yang masih bersih dan tidak terpakai sebaiknya ....",
+      "pilihan": {
+        "A": "diinjak-injak",
+        "B": "dibuang ke parit",
+        "C": "dibuang ke lantai",
+        "D": "disimpan kembali rapi"
+      },
+      "kunci": "D",
+      "pembahasan": "Kita tidak boleh membuang-buang bahan makanan/biji.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-b6-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Kolase Bahan Alam",
+      "soal": "Tuliskan kembali pengertian tentang \"Kolase Bahan Alam\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Kolase adalah karya seni menempelkan berbagai potongan bahan (seperti daun kering, biji-bijian, bunga kering, atau kertas) pada pola gambar.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Kolase Bahan Alam",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Kolase Bahan Alam\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Kolase gambar ikan bandeng Sidoarjo dari daun kering. 2) Kolase gambar kupu-kupu memakai biji kacang hijau dan jagung.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Kolase Bahan Alam\"!",
+      "skor": 12,
+      "kunci": "1) Kolase adalah karya seni dengan teknik menempel aneka bahan. 2) Kolase umumnya termasuk karya seni 2 dimensi.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Kolase\"!",
+      "skor": 8,
+      "kunci": "Kolase artinya karya seni tempel dari aneka bahan pada gambar.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Bahan alam\"!",
+      "skor": 8,
+      "kunci": "Bahan alam artinya bahan yang berasal langsung dari alam.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Sketsa\"!",
+      "skor": 10,
+      "kunci": "Buat sketsa ikan sebelum menempel biji.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Contoh bahan alam\"!",
+      "skor": 10,
+      "kunci": "Contoh bahan alam: daun kering, biji-bijian, ranting, bunga kering, cangkang telur.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s2-ur08",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Lengkapi dengan jawaban singkat: Karya seni rupa dengan cara menempelkan berbagai bahan pada pola gambar disebut ____",
+      "skor": 8,
+      "kunci": "kolase",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b6-s2-ur09",
+      "indikator": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+      "soal": "Jawablah dengan singkat dan jelas: Langkah pertama sebelum menempel biji pada kertas adalah membuat ____",
+      "skor": 10,
+      "kunci": "sketsa (pola gambar)",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b6-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Kolase Bahan Alam\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Kolase memakai cangkang telur bersih yang dihancurkan kecil.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

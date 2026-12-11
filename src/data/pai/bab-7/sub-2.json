@@ -1,0 +1,552 @@
+{
+  "id": "pai-bab7-sub2",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 7,
+  "babJudul": "Kasih Sayang Terhadap Sesama",
+  "subBabNo": 2,
+  "subBabJudul": "Kasih Sayang Nabi Muhammad saw.",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Akidah: Mengenal Asmaulhusna Ar-Rahman dan Ar-Rahim serta meneladani kasih sayang Nabi Muhammad saw."
+  ],
+  "atp": [
+    "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 97–112",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Teladan",
+      "arti": "Contoh perbuatan baik yang patut ditiru",
+      "contohKalimat": "Nabi Muhammad saw. adalah teladan kita."
+    },
+    {
+      "istilah": "Selawat",
+      "arti": "Doa keselamatan dan cinta untuk Nabi",
+      "contohKalimat": "Ayo baca Allahumma salli ala Muhammad."
+    },
+    {
+      "istilah": "Santun",
+      "arti": "Halus budi bahasa dan tingkah lakunya",
+      "contohKalimat": "Berbicara santun disukai semua orang."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa nama nabi terakhir umat Islam?",
+    "Pernahkah kamu mengucapkan selawat kepada Nabi Muhammad saw.?"
+  ],
+  "pengertian": "Nabi Muhammad saw. adalah nabi dan rasul terakhir. Beliau sangat penyayang kepada keluarga, anak-anak, orang tua, dan hewan.",
+  "contoh": [
+    "Nabi Muhammad saw. selalu tersenyum dan menyapa anak-anak dengan lembut.",
+    "Nabi Muhammad saw. melarang menyakiti hewan dan merusak pohon.",
+    "Kita membaca selawat sebagai tanda cinta kepada Nabi Muhammad saw.",
+    "Saat bertemu guru di sekolah, kita mengucapkan salam dan tersenyum."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+        "Ayo pikirkan sejenak: Siapa nama nabi terakhir umat Islam? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Kasih Sayang Nabi Muhammad saw.! Nabi Muhammad saw. adalah nabi dan rasul terakhir. Beliau sangat penyayang kepada keluarga, anak-anak, orang tua, dan hewan.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Nabi Muhammad saw. selalu tersenyum dan menyapa anak-anak dengan lembut.",
+        "Nabi Muhammad saw. melarang menyakiti hewan dan merusak pohon.",
+        "Kita membaca selawat sebagai tanda cinta kepada Nabi Muhammad saw.",
+        "Saat bertemu guru di sekolah, kita mengucapkan salam dan tersenyum."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Meneladani Nabi Muhammad saw.)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Kasih Sayang Nabi Muhammad saw.. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Meneladani Nabi Muhammad saw.",
+        "headers": [
+          "Sikap Nabi",
+          "Cara Meniru di Rumah / Sekolah"
+        ],
+        "rows": [
+          [
+            "Sayang anak kecil",
+            "Menjaga dan mengajak bermain adik dengan rukun"
+          ],
+          [
+            "Gemar memberi salam",
+            "Mengucap Assalamu’alaikum saat bertemu guru dan teman"
+          ],
+          [
+            "Menyayangi orang lemah",
+            "Menjenguk teman yang sakit dan berbagi makanan"
+          ],
+          [
+            "Menyayangi hewan",
+            "Tidak melempar burung atau mengganggu kucing"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Kasih Sayang Nabi Muhammad saw.\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Nabi Muhammad saw. adalah nabi dan rasul terakhir.",
+    "Nabi Muhammad saw. adalah teladan yang baik (uswatun hasanah).",
+    "Nabi Muhammad saw. sangat menyayangi anak-anak dan keluarga.",
+    "Bacaan selawat pendek: Allahumma salli ‘ala Muhammad.",
+    "Salam umat Islam: Assalamu’alaikum warahmatullahi wabarakatuh.",
+    "Kita meniru Nabi dengan berkata jujur, lembut, dan suka menolong."
+  ],
+  "tahukahKamu": "Ketika Nabi Muhammad saw. pulang bepergian, anak-anak di Madinah selalu menyambut beliau dengan gembira karena beliau sangat ramah.",
+  "rangkuman": [
+    "Nabi Muhammad saw. adalah nabi dan rasul terakhir. Beliau sangat penyayang kepada keluarga, anak-anak, orang tua, dan hewan.",
+    "Nabi Muhammad saw. adalah nabi dan rasul terakhir.",
+    "Nabi Muhammad saw. adalah teladan yang baik (uswatun hasanah).",
+    "Nabi Muhammad saw. sangat menyayangi anak-anak dan keluarga."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Meneladani kasih sayang Nabi Muhammad saw. dengan rukun membantu teman (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Kasih Sayang Nabi Muhammad saw. untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian elementary kids smiling and helping each other in clean school yard, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 7, tentang Kasih Sayang Nabi Muhammad saw.. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-7-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b7-s2-pg01",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Nabi dan rasul terakhir umat Islam adalah ....",
+      "pilihan": {
+        "A": "Nabi Musa a.s.",
+        "B": "Nabi Adam a.s.",
+        "C": "Nabi Muhammad saw.",
+        "D": "Nabi Nuh a.s."
+      },
+      "kunci": "C",
+      "pembahasan": "Nabi Muhammad saw. adalah penutup para nabi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg02",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Tanda cinta kita kepada Nabi Muhammad saw. adalah rajin membaca ....",
+      "pilihan": {
+        "A": "komik",
+        "B": "iklan",
+        "C": "berita",
+        "D": "selawat"
+      },
+      "kunci": "D",
+      "pembahasan": "Membaca selawat adalah doa dan tanda cinta kepada Nabi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg03",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Contoh bacaan selawat pendek adalah ....",
+      "pilihan": {
+        "A": "Innalillahi",
+        "B": "Subhanallah",
+        "C": "Allahumma salli ‘ala Muhammad",
+        "D": "Bismillah"
+      },
+      "kunci": "C",
+      "pembahasan": "Kita biasa mengucapkan Allahumma salli ‘ala Muhammad.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg04",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Sifat Nabi Muhammad saw. kepada anak-anak adalah ....",
+      "pilihan": {
+        "A": "kasar",
+        "B": "sangat penyayang",
+        "C": "sombong",
+        "D": "pemarah"
+      },
+      "kunci": "B",
+      "pembahasan": "Beliau selalu ramah, lembut, dan mencintai anak-anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg05",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Saat bertemu teman sesama muslim kita mengucapkan ....",
+      "pilihan": {
+        "A": "Assalamu’alaikum",
+        "B": "Pergi sana",
+        "C": "Selamat tidur",
+        "D": "Diam saja"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengucap salam mendoakan keselamatan teman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg06",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Jawaban dari ucapan Assalamu’alaikum adalah ....",
+      "pilihan": {
+        "A": "Alhamdulillah",
+        "B": "Terima kasih",
+        "C": "Aamiin",
+        "D": "Wa’alaikumussalam"
+      },
+      "kunci": "D",
+      "pembahasan": "Kita wajib menjawab salam dengan Wa’alaikumussalam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg07",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Arti kata \"teladan\" adalah ....",
+      "pilihan": {
+        "A": "contoh baik yang ditiru",
+        "B": "makanan enak",
+        "C": "barang mahal",
+        "D": "permainan baru"
+      },
+      "kunci": "A",
+      "pembahasan": "Nabi Muhammad saw. adalah suri teladan terbaik.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg08",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Jika mendengar nama Nabi Muhammad disebut, kita ucapkan ....",
+      "pilihan": {
+        "A": "Selamat pagi",
+        "B": "Sudah selesai",
+        "C": "Sallallahu ‘alaihi wasallam",
+        "D": "Halo teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Singkatan \"saw.\" artinya sallallahu ‘alaihi wasallam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg09",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Nabi Muhammad saw. melarang kita ... hewan ....",
+      "pilihan": {
+        "A": "menyayangi",
+        "B": "menyakiti",
+        "C": "memberi makan",
+        "D": "merawat"
+      },
+      "kunci": "B",
+      "pembahasan": "Islam mengajarkan kasih sayang kepada semua hewan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg10",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Jika teman di kelas 1 sedang sakit, kita sebaiknya ....",
+      "pilihan": {
+        "A": "mendoakan dan menjenguknya",
+        "B": "mengejeknya",
+        "C": "melupakannya",
+        "D": "menertawakannya"
+      },
+      "kunci": "A",
+      "pembahasan": "Menjenguk orang sakit adalah akhlak mulia yang dicontohkan Nabi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg11",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Nabi Muhammad saw. saat berbicara selalu berkata ....",
+      "pilihan": {
+        "A": "bohong",
+        "B": "marah-marah",
+        "C": "keras dan kasar",
+        "D": "jujur dan lembut"
+      },
+      "kunci": "D",
+      "pembahasan": "Kejujuran Nabi membuatnya dijuluki Al-Amin (dapat dipercaya).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg12",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Gelar Nabi Muhammad saw. karena sangat jujur adalah ....",
+      "pilihan": {
+        "A": "Al-Kamil",
+        "B": "Al-Faruq",
+        "C": "As-Siddiq",
+        "D": "Al-Amin"
+      },
+      "kunci": "D",
+      "pembahasan": "Al-Amin artinya orang yang dapat dipercaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s2-pg13",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Menyayangi anak yatim berarti kita meneladani ....",
+      "pilihan": {
+        "A": "orang sombong",
+        "B": "orang pelit",
+        "C": "anak nakal",
+        "D": "Nabi Muhammad saw."
+      },
+      "kunci": "D",
+      "pembahasan": "Nabi sangat memuliakan dan menyayangi anak yatim.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s2-pg14",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Di rumah, contoh meniru kasih sayang Nabi adalah ....",
+      "pilihan": {
+        "A": "membantu ibu merapikan mainan",
+        "B": "menolak disuruh belajar",
+        "C": "membiarkan kamar berantakan",
+        "D": "berebut mainan dengan adik"
+      },
+      "kunci": "A",
+      "pembahasan": "Membantu orang tua membuat rumah rukun dan bahagia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s2-pg15",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Jika ada teman yang berbeda suku, sikap kita tetap ....",
+      "pilihan": {
+        "A": "menjauhinya",
+        "B": "sopan dan berteman baik",
+        "C": "mengejek bahasanya",
+        "D": "tidak mau menyapa"
+      },
+      "kunci": "B",
+      "pembahasan": "Nabi mengajarkan kasih sayang untuk seluruh alam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s2-pg16",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Kepada nenek dan kakek, kita harus bersikap ....",
+      "pilihan": {
+        "A": "hormat dan sayang",
+        "B": "berkata kasar",
+        "C": "cuek saja",
+        "D": "membentak"
+      },
+      "kunci": "A",
+      "pembahasan": "Menghormati orang yang lebih tua adalah ajaran Nabi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s2-pg17",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Ketika sedang marah, sebaiknya kita ....",
+      "pilihan": {
+        "A": "memukul meja",
+        "B": "bersabar dan menahan diri",
+        "C": "melempar buku",
+        "D": "berteriak keras"
+      },
+      "kunci": "B",
+      "pembahasan": "Nabi mengajarkan untuk tidak mudah marah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s2-pg18",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Saat memberi sesuatu kepada orang lain gunakan tangan ....",
+      "pilihan": {
+        "A": "kaki",
+        "B": "kiri",
+        "C": "kanan",
+        "D": "siku"
+      },
+      "kunci": "C",
+      "pembahasan": "Menggunakan tangan kanan lebih sopan dan sesuai sunah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s2-pg19",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Budi menemukan pensil teman di kelas. Sikap meneladani Nabi adalah ....",
+      "pilihan": {
+        "A": "menyembunyikan di tas",
+        "B": "mematahkannya",
+        "C": "mengembalikan kepada pemiliknya",
+        "D": "membawa pulang"
+      },
+      "kunci": "C",
+      "pembahasan": "Mengembalikan barang temuan menunjukkan sifat jujur.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b7-s2-pg20",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Orang yang suka memaafkan kesalahan teman akan ....",
+      "pilihan": {
+        "A": "rugi sendiri",
+        "B": "disayang Allah dan punya banyak teman",
+        "C": "selalu sedih",
+        "D": "dijauhi teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Memaafkan adalah sifat mulia Nabi Muhammad saw.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b7-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Kasih Sayang Nabi Muhammad saw.",
+      "soal": "Tuliskan kembali pengertian tentang \"Kasih Sayang Nabi Muhammad saw.\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Nabi Muhammad saw. adalah nabi dan rasul terakhir. Beliau sangat penyayang kepada keluarga, anak-anak, orang tua, dan hewan.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Kasih Sayang Nabi Muhammad saw.",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Kasih Sayang Nabi Muhammad saw.\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Nabi Muhammad saw. selalu tersenyum dan menyapa anak-anak dengan lembut. 2) Nabi Muhammad saw. melarang menyakiti hewan dan merusak pohon.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Kasih Sayang Nabi Muhammad saw.\"!",
+      "skor": 12,
+      "kunci": "1) Nabi Muhammad saw. adalah nabi dan rasul terakhir. 2) Nabi Muhammad saw. adalah teladan yang baik (uswatun hasanah).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Teladan\"!",
+      "skor": 8,
+      "kunci": "Teladan artinya contoh perbuatan baik yang patut ditiru.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Selawat\"!",
+      "skor": 8,
+      "kunci": "Selawat artinya doa keselamatan dan cinta untuk nabi.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Santun\"!",
+      "skor": 10,
+      "kunci": "Berbicara santun disukai semua orang.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Nabi Muhammad saw\"!",
+      "skor": 10,
+      "kunci": "Nabi Muhammad saw. sangat menyayangi anak-anak dan keluarga.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s2-ur08",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Lengkapi dengan jawaban singkat: Nabi dan rasul terakhir umat Islam adalah ____",
+      "skor": 8,
+      "kunci": "Nabi Muhammad saw.",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b7-s2-ur09",
+      "indikator": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+      "soal": "Jawablah dengan singkat dan jelas: Sifat Nabi Muhammad saw. kepada anak-anak adalah ____",
+      "skor": 10,
+      "kunci": "sangat penyayang",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b7-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Kasih Sayang Nabi Muhammad saw.\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Saat bertemu guru di sekolah, kita mengucapkan salam dan tersenyum.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "id": "bing-bab13-sub2",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 13,
+  "babJudul": "I Like Fruits",
+  "subBabNo": 2,
+  "subBabJudul": "Healthy Fruit Snacks",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Mengungkapkan buah kesukaan dengan \"I like...\" dan \"He/She likes...\"."
+  ],
+  "atp": [
+    "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 13, hlm. 119–128",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Wash",
+      "arti": "Mencuci",
+      "contohKalimat": "Wash the fruits with clean water."
+    },
+    {
+      "istilah": "Peel",
+      "arti": "Mengupas",
+      "contohKalimat": "Peel the banana first."
+    },
+    {
+      "istilah": "Juice",
+      "arti": "Jus (sari buah)",
+      "contohKalimat": "I like mango juice."
+    },
+    {
+      "istilah": "Healthy",
+      "arti": "Sehat",
+      "contohKalimat": "Fruits are healthy food."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Buah apa yang harus dikupas kulitnya sebelum dimakan?",
+    "Buah apa yang bisa langsung dimakan setelah dicuci bersih?"
+  ],
+  "pengertian": "Healthy snack adalah camilan sehat seperti buah segar, jus buah, atau salad buah. Sebelum makan buah, cuci buah dan cuci tangan!",
+  "contoh": [
+    "Wash the apple! (Cuci apelnya!)",
+    "Peel the banana! (Kupas pisangnya!)",
+    "Cut the watermelon! (Potong semangkanya!)",
+    "Orange juice is fresh and healthy."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+        "Ayo pikirkan sejenak: Buah apa yang harus dikupas kulitnya sebelum dimakan? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Healthy Fruit Snacks! Healthy snack adalah camilan sehat seperti buah segar, jus buah, atau salad buah. Sebelum makan buah, cuci buah dan cuci tangan!",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Wash the apple! (Cuci apelnya!)",
+        "Peel the banana! (Kupas pisangnya!)",
+        "Cut the watermelon! (Potong semangkanya!)",
+        "Orange juice is fresh and healthy."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Cara Menikmati Buah (English))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Healthy Fruit Snacks. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Cara Menikmati Buah (English)",
+        "headers": [
+          "Kata Kerja",
+          "Arti",
+          "Contoh Buah"
+        ],
+        "rows": [
+          [
+            "Wash",
+            "Cuci",
+            "Apple, grape, strawberry"
+          ],
+          [
+            "Peel",
+            "Kupas",
+            "Banana, orange, mango"
+          ],
+          [
+            "Cut",
+            "Potong (bantuan orang tua)",
+            "Watermelon, papaya, pineapple"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Healthy Fruit Snacks\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Healthy = sehat. Fresh = segar.",
+    "Wash = cuci. Peel = kupas. Cut = potong.",
+    "Water = air. Clean water = air bersih.",
+    "Mango juice = jus mangga. Orange juice = jus jeruk.",
+    "Eat fruits every day = makan buah setiap hari."
+  ],
+  "tahukahKamu": "Jangan memotong buah memakai pisau tajam sendiri ya! Mintalah bantuan ayah atau ibu.",
+  "rangkuman": [
+    "Healthy snack adalah camilan sehat seperti buah segar, jus buah, atau salad buah. Sebelum makan buah, cuci buah dan cuci tangan!",
+    "Healthy = sehat. Fresh = segar.",
+    "Wash = cuci. Peel = kupas. Cut = potong.",
+    "Water = air. Clean water = air bersih."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Buah segar adalah camilan sehat untuk anak kelas 1 (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Healthy Fruit Snacks untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, fresh washed healthy fruits in basket on white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 13, tentang Healthy Fruit Snacks. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-13-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b13-s2-pg01",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Sebelum makan apel, kita harus \"wash the apple\". Arti \"wash\" adalah ....",
+      "pilihan": {
+        "A": "menjual",
+        "B": "mencuci",
+        "C": "menggambar",
+        "D": "melempar"
+      },
+      "kunci": "B",
+      "pembahasan": "Wash = mencuci dengan air bersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg02",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Peel the banana\" artinya ... pisang.",
+      "pilihan": {
+        "A": "goreng",
+        "B": "lempar",
+        "C": "cuci",
+        "D": "kupas"
+      },
+      "kunci": "D",
+      "pembahasan": "Peel = mengupas kulit.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg03",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Orange juice\" artinya ....",
+      "pilihan": {
+        "A": "air teh",
+        "B": "jus jeruk",
+        "C": "susu cokelat",
+        "D": "jus mangga"
+      },
+      "kunci": "B",
+      "pembahasan": "Juice = jus buah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg04",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Mango juice\" artinya ....",
+      "pilihan": {
+        "A": "jus tomat",
+        "B": "jus mangga",
+        "C": "jus apel",
+        "D": "jus alpukat"
+      },
+      "kunci": "B",
+      "pembahasan": "Mango = mangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg05",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Arti kata \"healthy\" adalah ....",
+      "pilihan": {
+        "A": "sehat",
+        "B": "sakit",
+        "C": "berat",
+        "D": "kotor"
+      },
+      "kunci": "A",
+      "pembahasan": "Healthy food = makanan sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg06",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Arti kata \"fresh\" adalah ....",
+      "pilihan": {
+        "A": "lama",
+        "B": "busuk",
+        "C": "segar",
+        "D": "kering"
+      },
+      "kunci": "C",
+      "pembahasan": "Fresh fruit = buah segar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg07",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Buah yang kulitnya mudah dikupas dengan tangan anak adalah ....",
+      "pilihan": {
+        "A": "banana and orange",
+        "B": "watermelon",
+        "C": "coconut",
+        "D": "pineapple"
+      },
+      "kunci": "A",
+      "pembahasan": "Pisang dan jeruk mudah dikupas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg08",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Buah yang bisa dimakan kulitnya setelah dicuci bersih adalah ....",
+      "pilihan": {
+        "A": "durian",
+        "B": "banana",
+        "C": "apple and grape",
+        "D": "pineapple"
+      },
+      "kunci": "C",
+      "pembahasan": "Kulit apel dan anggur tipis dan bisa dimakan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg09",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Clean water\" artinya ....",
+      "pilihan": {
+        "A": "air bersih",
+        "B": "air kotor",
+        "C": "api panas",
+        "D": "es krim"
+      },
+      "kunci": "A",
+      "pembahasan": "Clean = bersih, water = air.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg10",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Arti kata \"cut\" adalah ....",
+      "pilihan": {
+        "A": "tidur",
+        "B": "minum",
+        "C": "potong",
+        "D": "baca"
+      },
+      "kunci": "C",
+      "pembahasan": "Memotong buah harus dibantu orang tua.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg11",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Wash your hands!\" artinya ....",
+      "pilihan": {
+        "A": "Buka pintumu!",
+        "B": "Cuci tanganmu!",
+        "C": "Rapikan tasmu!",
+        "D": "Tutup bukumu!"
+      },
+      "kunci": "B",
+      "pembahasan": "Hands = tangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg12",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Banana is yellow and sweet.\" Arti kalimat ini adalah pisang berwarna kuning dan ....",
+      "pilihan": {
+        "A": "pedas",
+        "B": "asin",
+        "C": "asam",
+        "D": "manis"
+      },
+      "kunci": "D",
+      "pembahasan": "Sweet = manis.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s2-pg13",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Lemon is sour.\" Arti kata \"sour\" adalah ....",
+      "pilihan": {
+        "A": "gurih",
+        "B": "manis",
+        "C": "asam / kecut",
+        "D": "pedas"
+      },
+      "kunci": "C",
+      "pembahasan": "Lemon rasanya asam.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s2-pg14",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Big watermelon\" artinya semangka yang ....",
+      "pilihan": {
+        "A": "kecil",
+        "B": "besar",
+        "C": "pendek",
+        "D": "tipis"
+      },
+      "kunci": "B",
+      "pembahasan": "Big = besar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s2-pg15",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Small grape\" artinya anggur yang ....",
+      "pilihan": {
+        "A": "panjang",
+        "B": "tinggi",
+        "C": "kecil",
+        "D": "besar"
+      },
+      "kunci": "C",
+      "pembahasan": "Small = kecil.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s2-pg16",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Fruit salad\" artinya ....",
+      "pilihan": {
+        "A": "salad buah",
+        "B": "sup ayam",
+        "C": "nasi goreng",
+        "D": "roti bakar"
+      },
+      "kunci": "A",
+      "pembahasan": "Salad buah campuran aneka buah segar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s2-pg17",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Kulit pisang setelah dimakan dibuang ke ....",
+      "pilihan": {
+        "A": "table (meja)",
+        "B": "bag (tas)",
+        "C": "floor (lantai)",
+        "D": "trash bin (tempat sampah)"
+      },
+      "kunci": "D",
+      "pembahasan": "Kulit pisang di lantai bisa membuat orang terpeleset!",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s2-pg18",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Every day\" artinya ....",
+      "pilihan": {
+        "A": "setiap hari",
+        "B": "tidak pernah",
+        "C": "kemarin",
+        "D": "setahun sekali"
+      },
+      "kunci": "A",
+      "pembahasan": "Eat fruits every day = makan buah setiap hari.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s2-pg19",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "\"Milk\" dalam Bahasa Inggris artinya ....",
+      "pilihan": {
+        "A": "jus",
+        "B": "air",
+        "C": "teh",
+        "D": "susu"
+      },
+      "kunci": "D",
+      "pembahasan": "Susu dan buah adalah menu sehat anak kelas 1.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b13-s2-pg20",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Camilan paling sehat untuk bekal sekolah adalah ....",
+      "pilihan": {
+        "A": "too much candy",
+        "B": "spicy chips only",
+        "C": "dirty ice",
+        "D": "fresh fruits (buah segar)"
+      },
+      "kunci": "D",
+      "pembahasan": "Buah segar penuh vitamin dan serat.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b13-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Healthy Fruit Snacks",
+      "soal": "Tuliskan kembali pengertian tentang \"Healthy Fruit Snacks\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Healthy snack adalah camilan sehat seperti buah segar, jus buah, atau salad buah. Sebelum makan buah, cuci buah dan cuci tangan!",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Healthy Fruit Snacks",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Healthy Fruit Snacks\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Wash the apple! (Cuci apelnya!) 2) Peel the banana! (Kupas pisangnya!)",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Healthy Fruit Snacks\"!",
+      "skor": 12,
+      "kunci": "1) Healthy = sehat. Fresh = segar. 2) Wash = cuci. Peel = kupas. Cut = potong.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Wash\"!",
+      "skor": 8,
+      "kunci": "Wash artinya mencuci.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Peel\"!",
+      "skor": 8,
+      "kunci": "Peel artinya mengupas.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Juice\"!",
+      "skor": 10,
+      "kunci": "I like mango juice.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Water = air\"!",
+      "skor": 10,
+      "kunci": "Water = air. Clean water = air bersih.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s2-ur08",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Lengkapi dengan jawaban singkat: Sebelum makan apel, kita harus \"wash the apple\". Arti \"wash\" adalah ____",
+      "skor": 8,
+      "kunci": "mencuci",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b13-s2-ur09",
+      "indikator": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+      "soal": "Jawablah dengan singkat dan jelas: \"Mango juice\" artinya ____",
+      "skor": 10,
+      "kunci": "jus mangga",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b13-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Healthy Fruit Snacks\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Orange juice is fresh and healthy.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

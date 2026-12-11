@@ -1,0 +1,567 @@
+{
+  "id": "bindo-bab8-sub2",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 8,
+  "babJudul": "Di Sekitar Rumah",
+  "subBabNo": 2,
+  "subBabJudul": "Mengenal Profesi di Sekitar Kita",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Membaca & Berbicara: Memahami kata penunjuk letak benda serta mengenal berbagai profesi di sekitar kita."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 185–210",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Profesi",
+      "arti": "Pekerjaan dengan keahlian khusus",
+      "contohKalimat": "Profesi ibu Dinda adalah guru."
+    },
+    {
+      "istilah": "Petambak",
+      "arti": "Orang yang membudidayakan ikan/udang di tambak",
+      "contohKalimat": "Banyak petambak bandeng di Sidoarjo."
+    },
+    {
+      "istilah": "Masinis",
+      "arti": "Pengemudi kereta api",
+      "contohKalimat": "Masinis mengemudikan kereta melewati Stasiun Porong."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa cita-citamu saat besar nanti?",
+    "Pekerjaan apa saja yang kamu temui saat berangkat ke sekolah?"
+  ],
+  "pengertian": "Profesi adalah pekerjaan yang dilakukan seseorang dengan keahlian tertentu untuk membantu orang lain dan mencari nafkah.",
+  "contoh": [
+    "Guru mengajar dan mendidik siswa di sekolah.",
+    "Dokter dan perawat mengobati orang sakit di rumah sakit/puskesmas.",
+    "Petani menanam padi di sawah; petambak memelihara bandeng di Sidoarjo.",
+    "Polisi mengatur lalu lintas di jalan raya Porong."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+        "Ayo pikirkan sejenak: Apa cita-citamu saat besar nanti? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Mengenal Profesi di Sekitar Kita! Profesi adalah pekerjaan yang dilakukan seseorang dengan keahlian tertentu untuk membantu orang lain dan mencari nafkah.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Guru mengajar dan mendidik siswa di sekolah.",
+        "Dokter dan perawat mengobati orang sakit di rumah sakit/puskesmas.",
+        "Petani menanam padi di sawah; petambak memelihara bandeng di Sidoarjo.",
+        "Polisi mengatur lalu lintas di jalan raya Porong."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Profesi dan Tempat Kerjanya)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Mengenal Profesi di Sekitar Kita. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Profesi dan Tempat Kerjanya",
+        "headers": [
+          "Profesi",
+          "Tugas Utama",
+          "Tempat Kerja"
+        ],
+        "rows": [
+          [
+            "Guru",
+            "Mengajar dan mendidik murid",
+            "Sekolah"
+          ],
+          [
+            "Dokter",
+            "Memeriksa dan mengobati pasien",
+            "Rumah sakit / Puskesmas"
+          ],
+          [
+            "Petani",
+            "Menanam padi dan sayuran",
+            "Sawah / kebun"
+          ],
+          [
+            "Polisi",
+            "Menjaga keamanan & lalu lintas",
+            "Kantor polisi / jalan"
+          ],
+          [
+            "Pemadam kebakaran",
+            "Memadamkan api kebakaran",
+            "Pos pemadam"
+          ],
+          [
+            "Masinis",
+            "Mengemudikan kereta api",
+            "Kereta api / stasiun"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Mengenal Profesi di Sekitar Kita\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Guru mengajar siswa di sekolah.",
+    "Dokter mengobati orang sakit di rumah sakit atau puskesmas.",
+    "Polisi menjaga keamanan dan mengatur lalu lintas.",
+    "Pilot mengemudikan pesawat; masinis mengemudikan kereta api.",
+    "Nakhoda mengemudikan kapal laut; sopir mengemudikan mobil/bus.",
+    "Semua pekerjaan yang halal dan baik wajib kita hormati."
+  ],
+  "tahukahKamu": "Kecamatan Porong memiliki Stasiun Porong tempat kereta api melintas menuju Surabaya, Malang, atau Banyuwangi!",
+  "rangkuman": [
+    "Profesi adalah pekerjaan yang dilakukan seseorang dengan keahlian tertentu untuk membantu orang lain dan mencari nafkah.",
+    "Guru mengajar siswa di sekolah.",
+    "Dokter mengobati orang sakit di rumah sakit atau puskesmas.",
+    "Polisi menjaga keamanan dan mengatur lalu lintas."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Petani sawah dan petambak ikan bekerja rajin di Sidoarjo (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Mengenal Profesi di Sekitar Kita untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, smiling East Java rural villagers near rice field and fish pond, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 8, tentang Mengenal Profesi di Sekitar Kita. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-8-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b8-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Pekerjaan yang dilakukan untuk membantu sesama dan mencari nafkah disebut ....",
+      "pilihan": {
+        "A": "profesi",
+        "B": "hobi saja",
+        "C": "permainan",
+        "D": "liburan"
+      },
+      "kunci": "A",
+      "pembahasan": "Profesi adalah pekerjaan dengan keahlian tertentu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang bertugas mengajar murid di sekolah adalah ....",
+      "pilihan": {
+        "A": "koki",
+        "B": "guru",
+        "C": "pilot",
+        "D": "nelayan"
+      },
+      "kunci": "B",
+      "pembahasan": "Guru mendidik siswa di sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang memeriksa dan mengobati orang sakit adalah ....",
+      "pilihan": {
+        "A": "dokter",
+        "B": "masinis",
+        "C": "penjahit",
+        "D": "montir"
+      },
+      "kunci": "A",
+      "pembahasan": "Dokter bekerja di rumah sakit, klinik, atau puskesmas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang membantu dokter merawat pasien adalah ....",
+      "pilihan": {
+        "A": "tukang kayu",
+        "B": "sopir",
+        "C": "petani",
+        "D": "perawat"
+      },
+      "kunci": "D",
+      "pembahasan": "Perawat mendampingi dokter merawat orang sakit.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Pengemudi pesawat terbang disebut ....",
+      "pilihan": {
+        "A": "masinis",
+        "B": "pilot",
+        "C": "nakhoda",
+        "D": "kusir"
+      },
+      "kunci": "B",
+      "pembahasan": "Pilot bertugas menerbangkan pesawat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Pengemudi kereta api yang melintasi Stasiun Porong disebut ....",
+      "pilihan": {
+        "A": "nakhoda",
+        "B": "pilot",
+        "C": "masinis",
+        "D": "sopir"
+      },
+      "kunci": "C",
+      "pembahasan": "Masinis mengemudikan kereta api.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Pengemudi kapal laut disebut ....",
+      "pilihan": {
+        "A": "nakhoda",
+        "B": "masinis",
+        "C": "pilot",
+        "D": "polisi"
+      },
+      "kunci": "A",
+      "pembahasan": "Nakhoda memimpin pelayaran kapal laut.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang mengatur lalu lintas di jalan raya adalah ....",
+      "pilihan": {
+        "A": "polisi",
+        "B": "koki",
+        "C": "petani",
+        "D": "dokter"
+      },
+      "kunci": "A",
+      "pembahasan": "Polisi menjaga keamanan dan ketertiban jalan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Petugas yang memadamkan api saat terjadi kebakaran adalah ....",
+      "pilihan": {
+        "A": "tukang pos",
+        "B": "pedagang",
+        "C": "pemadam kebakaran",
+        "D": "pustakawan"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemadam kebakaran sigap menolong saat kebakaran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang menanam padi di sawah adalah ....",
+      "pilihan": {
+        "A": "pilot",
+        "B": "dokter",
+        "C": "petani",
+        "D": "nelayan"
+      },
+      "kunci": "C",
+      "pembahasan": "Beras berasal dari padi yang ditanam petani.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang menangkap ikan di laut adalah ....",
+      "pilihan": {
+        "A": "penjahit",
+        "B": "koki",
+        "C": "nelayan",
+        "D": "petani"
+      },
+      "kunci": "C",
+      "pembahasan": "Nelayan melaut mencari ikan segar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang memelihara bandeng di tambak Sidoarjo disebut ....",
+      "pilihan": {
+        "A": "dokter gigi",
+        "B": "petambak",
+        "C": "masinis",
+        "D": "pilot"
+      },
+      "kunci": "B",
+      "pembahasan": "Sidoarjo terkenal dengan hasil tambak bandeng dan udang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang ahli memasak di restoran disebut ....",
+      "pilihan": {
+        "A": "polisi",
+        "B": "nakhoda",
+        "C": "montir",
+        "D": "koki (juru masak)"
+      },
+      "kunci": "D",
+      "pembahasan": "Koki menyiapkan berbagai hidangan lezat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang membuat baju dan seragam disebut ....",
+      "pilihan": {
+        "A": "masinis",
+        "B": "nelayan",
+        "C": "tukang batu",
+        "D": "penjahit"
+      },
+      "kunci": "D",
+      "pembahasan": "Penjahit menjahit kain menjadi pakaian.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang memperbaiki motor atau mobil rusak disebut ....",
+      "pilihan": {
+        "A": "guru",
+        "B": "montir",
+        "C": "dokter",
+        "D": "petani"
+      },
+      "kunci": "B",
+      "pembahasan": "Montir bekerja di bengkel.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Pengrajin tas dan sepatu kulit banyak ditemukan di ....",
+      "pilihan": {
+        "A": "puncak gunung",
+        "B": "tengah laut",
+        "C": "Tanggulangin, Sidoarjo",
+        "D": "bandara"
+      },
+      "kunci": "C",
+      "pembahasan": "Tanggulangin adalah sentra kerajinan kulit Sidoarjo.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Orang yang menjaga dan meminjamkan buku di perpustakaan adalah ....",
+      "pilihan": {
+        "A": "polisi",
+        "B": "pilot",
+        "C": "nelayan",
+        "D": "pustakawan"
+      },
+      "kunci": "D",
+      "pembahasan": "Pustakawan menata koleksi buku perpustakaan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Alat yang biasa dipakai dokter untuk mendengar detak jantung adalah ....",
+      "pilihan": {
+        "A": "stetoskop",
+        "B": "cangkul",
+        "C": "peluit",
+        "D": "obeng"
+      },
+      "kunci": "A",
+      "pembahasan": "Stetoskop membantu dokter memeriksa dada pasien.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Semua pekerjaan yang halal dan bermanfaat harus kita ....",
+      "pilihan": {
+        "A": "jauhi",
+        "B": "hormati dan hargai",
+        "C": "ejek",
+        "D": "rendahkan"
+      },
+      "kunci": "B",
+      "pembahasan": "Setiap profesi saling membutuhkan satu sama lain.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b8-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Agar cita-citamu tercapai saat besar nanti, sekarang kamu harus ....",
+      "pilihan": {
+        "A": "malas membaca",
+        "B": "sering membolos",
+        "C": "tidur sepanjang hari",
+        "D": "rajin belajar dan berdoa"
+      },
+      "kunci": "D",
+      "pembahasan": "Rajin belajar sejak kelas 1 membuka jalan menuju cita-cita.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b8-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Mengenal Profesi di Sekitar Kita",
+      "soal": "Tuliskan kembali pengertian tentang \"Mengenal Profesi di Sekitar Kita\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Profesi adalah pekerjaan yang dilakukan seseorang dengan keahlian tertentu untuk membantu orang lain dan mencari nafkah.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Mengenal Profesi di Sekitar Kita",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Mengenal Profesi di Sekitar Kita\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Guru mengajar dan mendidik siswa di sekolah. 2) Dokter dan perawat mengobati orang sakit di rumah sakit/puskesmas.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Mengenal Profesi di Sekitar Kita\"!",
+      "skor": 12,
+      "kunci": "1) Guru mengajar siswa di sekolah. 2) Dokter mengobati orang sakit di rumah sakit atau puskesmas.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Profesi\"!",
+      "skor": 8,
+      "kunci": "Profesi artinya pekerjaan dengan keahlian khusus.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Petambak\"!",
+      "skor": 8,
+      "kunci": "Petambak artinya orang yang membudidayakan ikan/udang di tambak.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Masinis\"!",
+      "skor": 10,
+      "kunci": "Masinis mengemudikan kereta melewati Stasiun Porong.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Polisi menjaga keamanan dan mengatur lalu lintas\"!",
+      "skor": 10,
+      "kunci": "Polisi menjaga keamanan dan mengatur lalu lintas.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Lengkapi dengan jawaban singkat: Pekerjaan yang dilakukan untuk membantu sesama dan mencari nafkah disebut ____",
+      "skor": 8,
+      "kunci": "profesi",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b8-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+      "soal": "Jawablah dengan singkat dan jelas: Orang yang membantu dokter merawat pasien adalah ____",
+      "skor": 10,
+      "kunci": "perawat",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b8-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Mengenal Profesi di Sekitar Kita\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Polisi mengatur lalu lintas di jalan raya Porong.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

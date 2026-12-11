@@ -1,0 +1,556 @@
+{
+  "id": "bing-bab11-sub2",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 11,
+  "babJudul": "Aisyah’s Family",
+  "subBabNo": 2,
+  "subBabJudul": "Talking About My Family",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Menyebutkan nama anggota keluarga inti dan besar dalam Bahasa Inggris sederhana."
+  ],
+  "atp": [
+    "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 11, hlm. 99–108",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Mr.",
+      "arti": "Pak / Tuan (untuk laki-laki dewasa)",
+      "contohKalimat": "He is Mr. Udin."
+    },
+    {
+      "istilah": "Mrs.",
+      "arti": "Bu / Nyonya (untuk perempuan menikah)",
+      "contohKalimat": "She is Mrs. Ani."
+    },
+    {
+      "istilah": "His",
+      "arti": "Milik dia (laki-laki)",
+      "contohKalimat": "His name is Made."
+    },
+    {
+      "istilah": "Her",
+      "arti": "Milik dia (perempuan)",
+      "contohKalimat": "Her name is Cici."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Berapa jumlah anggota keluargamu di rumah?",
+    "Apa arti \"Mr.\" dan \"Mrs.\"?"
+  ],
+  "pengertian": "Kita bisa bercerita tentang keluarga memakai \"This is my...\" (Ini adalah ... saya) dan \"He/She is...\" (Dia adalah...).",
+  "contoh": [
+    "This is my father. His name is Mr. Udin.",
+    "This is my mother. Her name is Mrs. Ani.",
+    "I have one sister and one brother.",
+    "We are a happy family!"
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+        "Ayo pikirkan sejenak: Berapa jumlah anggota keluargamu di rumah? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Talking About My Family! Kita bisa bercerita tentang keluarga memakai \"This is my...\" (Ini adalah ... saya) dan \"He/She is...\" (Dia adalah...).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "This is my father. His name is Mr. Udin.",
+        "This is my mother. Her name is Mrs. Ani.",
+        "I have one sister and one brother.",
+        "We are a happy family!"
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kata Sapaan Keluarga)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Talking About My Family. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kata Sapaan Keluarga",
+        "headers": [
+          "English",
+          "Arti"
+        ],
+        "rows": [
+          [
+            "Mr. (Mister)",
+            "Bapak"
+          ],
+          [
+            "Mrs. (Misses)",
+            "Ibu"
+          ],
+          [
+            "Uncle",
+            "Paman / Om"
+          ],
+          [
+            "Aunt",
+            "Bibi / Tante"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Talking About My Family\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Mr. = Bapak (untuk ayah/kakek/guru laki-laki).",
+    "Mrs. = Ibu (untuk ibu/nenek/guru perempuan).",
+    "This is my mother = Ini ibuku.",
+    "Uncle = paman. Aunt = bibi.",
+    "We are a happy family = Kami keluarga bahagia."
+  ],
+  "tahukahKamu": "Dalam Bahasa Inggris, \"Aisyah’s family\" memakai tanda petik s (’s) yang artinya \"keluarganya Aisyah\"!",
+  "rangkuman": [
+    "Kita bisa bercerita tentang keluarga memakai \"This is my...\" (Ini adalah ... saya) dan \"He/She is...\" (Dia adalah...).",
+    "Mr. = Bapak (untuk ayah/kakek/guru laki-laki).",
+    "Mrs. = Ibu (untuk ibu/nenek/guru perempuan).",
+    "This is my mother = Ini ibuku."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Berlibur bersama keluarga di lingkungan yang asri (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Talking About My Family untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, happy rural family scenery near calm river and trees, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 11, tentang Talking About My Family. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-11-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b11-s2-pg01",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "\"This is my mother\" artinya ....",
+      "pilihan": {
+        "A": "Ini adalah ibuku",
+        "B": "Ini adalah ayahku",
+        "C": "Ini adalah temanku",
+        "D": "Ini adalah guruku"
+      },
+      "kunci": "A",
+      "pembahasan": "Mother = ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg02",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Sebutan \"Bapak\" sebelum nama laki-laki dewasa adalah ....",
+      "pilihan": {
+        "A": "Miss",
+        "B": "Mr.",
+        "C": "Sis",
+        "D": "Mrs."
+      },
+      "kunci": "B",
+      "pembahasan": "Mr. dibaca Mister (Bapak).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg03",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Sebutan \"Ibu\" sebelum nama perempuan sudah menikah adalah ....",
+      "pilihan": {
+        "A": "Mrs.",
+        "B": "Mr.",
+        "C": "Boy",
+        "D": "Dad"
+      },
+      "kunci": "A",
+      "pembahasan": "Mrs. dipakai untuk ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg04",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"paman\" adalah ....",
+      "pilihan": {
+        "A": "sister",
+        "B": "aunt",
+        "C": "uncle",
+        "D": "mother"
+      },
+      "kunci": "C",
+      "pembahasan": "Uncle = paman / om.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg05",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"bibi / tante\" adalah ....",
+      "pilihan": {
+        "A": "aunt",
+        "B": "father",
+        "C": "brother",
+        "D": "uncle"
+      },
+      "kunci": "A",
+      "pembahasan": "Aunt = bibi / tante.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg06",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "\"We are a happy family\" artinya kami keluarga yang ....",
+      "pilihan": {
+        "A": "marah",
+        "B": "takut",
+        "C": "bahagia",
+        "D": "sedih"
+      },
+      "kunci": "C",
+      "pembahasan": "Happy = bahagia/senang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg07",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "... is Mrs. Sari. She is my mother.",
+      "pilihan": {
+        "A": "They",
+        "B": "She",
+        "C": "It",
+        "D": "He"
+      },
+      "kunci": "B",
+      "pembahasan": "Mrs. Sari perempuan → She.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg08",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "... is Mr. Budi. He is my father.",
+      "pilihan": {
+        "A": "It",
+        "B": "We",
+        "C": "He",
+        "D": "She"
+      },
+      "kunci": "C",
+      "pembahasan": "Mr. Budi laki-laki → He.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg09",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Ayahnya ayah atau ibu kita disebut ....",
+      "pilihan": {
+        "A": "grandfather",
+        "B": "brother",
+        "C": "baby",
+        "D": "uncle"
+      },
+      "kunci": "A",
+      "pembahasan": "Grandfather = kakek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg10",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Ibunya ayah atau ibu kita disebut ....",
+      "pilihan": {
+        "A": "girl",
+        "B": "sister",
+        "C": "aunt",
+        "D": "grandmother"
+      },
+      "kunci": "D",
+      "pembahasan": "Grandmother = nenek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg11",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "\"I have two sisters\" artinya saya punya ....",
+      "pilihan": {
+        "A": "tiga nenek",
+        "B": "dua saudara laki-laki",
+        "C": "satu ibu",
+        "D": "dua saudara perempuan"
+      },
+      "kunci": "D",
+      "pembahasan": "Two = 2, sisters = saudara perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg12",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "\"I have one brother\" artinya saya punya ....",
+      "pilihan": {
+        "A": "dua saudara laki-laki",
+        "B": "satu saudara laki-laki",
+        "C": "satu kakek",
+        "D": "satu saudara perempuan"
+      },
+      "kunci": "B",
+      "pembahasan": "One = 1, brother = saudara laki-laki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s2-pg13",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Di rumah ada father, mother, brother, dan aku. Jumlah semuanya ....",
+      "pilihan": {
+        "A": "six (6)",
+        "B": "two (2)",
+        "C": "three (3)",
+        "D": "four (4)"
+      },
+      "kunci": "D",
+      "pembahasan": "1 + 1 + 1 + 1 = 4 (four).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s2-pg14",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Arti \"Aisyah’s family\" adalah ....",
+      "pilihan": {
+        "A": "buku Aisyah",
+        "B": "keluarga Aisyah",
+        "C": "sekolah Aisyah",
+        "D": "tas Aisyah"
+      },
+      "kunci": "B",
+      "pembahasan": "Family = keluarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s2-pg15",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "\"Home\" atau \"house\" artinya ....",
+      "pilihan": {
+        "A": "kolam",
+        "B": "rumah",
+        "C": "pasar",
+        "D": "kebun"
+      },
+      "kunci": "B",
+      "pembahasan": "We live in a house = kami tinggal di rumah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s2-pg16",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "He is my uncle. ... name is Mr. Ali.",
+      "pilihan": {
+        "A": "Her",
+        "B": "It",
+        "C": "His",
+        "D": "My"
+      },
+      "kunci": "C",
+      "pembahasan": "His untuk milik dia laki-laki.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s2-pg17",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "She is my aunt. ... name is Mrs. Lina.",
+      "pilihan": {
+        "A": "He",
+        "B": "His",
+        "C": "Her",
+        "D": "Am"
+      },
+      "kunci": "C",
+      "pembahasan": "Her untuk milik dia perempuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s2-pg18",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "\"Who is he?\" artinya ....",
+      "pilihan": {
+        "A": "Siapa dia (perempuan)?",
+        "B": "Di mana rumahmu?",
+        "C": "Berapa bukumu?",
+        "D": "Siapa dia (laki-laki)?"
+      },
+      "kunci": "D",
+      "pembahasan": "Who = siapa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s2-pg19",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"kakak/saudara\" laki-laki yang besar adalah ....",
+      "pilihan": {
+        "A": "little mom",
+        "B": "small dad",
+        "C": "big sister",
+        "D": "big brother"
+      },
+      "kunci": "D",
+      "pembahasan": "Big brother = kakak laki-laki.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b11-s2-pg20",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"adik perempuan\" adalah ....",
+      "pilihan": {
+        "A": "little sister",
+        "B": "little brother",
+        "C": "big father",
+        "D": "grandma"
+      },
+      "kunci": "A",
+      "pembahasan": "Little sister = adik perempuan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b11-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Talking About My Family",
+      "soal": "Tuliskan kembali pengertian tentang \"Talking About My Family\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Kita bisa bercerita tentang keluarga memakai \"This is my...\" (Ini adalah ... saya) dan \"He/She is...\" (Dia adalah...).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Talking About My Family",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Talking About My Family\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) This is my father. His name is Mr. Udin. 2) This is my mother. Her name is Mrs. Ani.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Talking About My Family\"!",
+      "skor": 12,
+      "kunci": "1) Mr. = Bapak (untuk ayah/kakek/guru laki-laki). 2) Mrs. = Ibu (untuk ibu/nenek/guru perempuan).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Mr.\"!",
+      "skor": 8,
+      "kunci": "Mr. artinya pak / tuan (untuk laki-laki dewasa).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Mrs.\"!",
+      "skor": 8,
+      "kunci": "Mrs. artinya bu / nyonya (untuk perempuan menikah).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"His\"!",
+      "skor": 10,
+      "kunci": "His name is Made.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"This is my mother = Ini ibuku\"!",
+      "skor": 10,
+      "kunci": "This is my mother = Ini ibuku.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s2-ur08",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Lengkapi dengan jawaban singkat: \"This is my mother\" artinya ____",
+      "skor": 8,
+      "kunci": "Ini adalah ibuku",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b11-s2-ur09",
+      "indikator": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+      "soal": "Jawablah dengan singkat dan jelas: Bahasa Inggris dari \"paman\" adalah ____",
+      "skor": 10,
+      "kunci": "uncle",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b11-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Talking About My Family\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: We are a happy family!",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

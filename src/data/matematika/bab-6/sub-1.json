@@ -1,0 +1,571 @@
+{
+  "id": "matematika-bab6-sub1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 6,
+  "babJudul": "Penjumlahan dan Pengurangan sampai 20",
+  "subBabNo": 1,
+  "subBabJudul": "Penjumlahan sampai dengan 20",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Bilangan: Melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai dengan 20 serta menyelesaikan soal cerita."
+  ],
+  "atp": [
+    "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 173–204",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tambah (+)",
+      "arti": "Tanda operasi penjumlahan",
+      "contohKalimat": "7 + 5 dibaca tujuh tambah lima."
+    },
+    {
+      "istilah": "Sama dengan (=)",
+      "arti": "Menunjukkan hasil hitungan",
+      "contohKalimat": "7 + 5 = 12."
+    },
+    {
+      "istilah": "Jumlah",
+      "arti": "Hasil dari penjumlahan",
+      "contohKalimat": "Jumlah seluruh apel ada 14."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika kamu punya 9 kelereng lalu diberi 4 kelereng, jadi berapa?",
+    "Lebih mudah mana menghitung 10 + 4 atau 8 + 6?"
+  ],
+  "pengertian": "Penjumlahan adalah menggabungkan dua kelompok benda sehingga jumlahnya bertambah banyak. Tandanya adalah tambah (+).",
+  "contoh": [
+    "12 + 3 = 15 (hitung maju dari 12: 13, 14, 15).",
+    "8 + 5 = 13 (8 + 2 = 10, lalu 10 + 3 = 13).",
+    "9 + 7 = 16 (9 + 1 = 10, lalu 10 + 6 = 16).",
+    "Di Pasar Porong, ibu membeli 7 mangga dan 6 jeruk. Total 13 buah."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+        "Ayo pikirkan sejenak: Jika kamu punya 9 kelereng lalu diberi 4 kelereng, jadi berapa? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Penjumlahan sampai dengan 20! Penjumlahan adalah menggabungkan dua kelompok benda sehingga jumlahnya bertambah banyak. Tandanya adalah tambah (+).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "12 + 3 = 15 (hitung maju dari 12: 13, 14, 15).",
+        "8 + 5 = 13 (8 + 2 = 10, lalu 10 + 3 = 13).",
+        "9 + 7 = 16 (9 + 1 = 10, lalu 10 + 6 = 16).",
+        "Di Pasar Porong, ibu membeli 7 mangga dan 6 jeruk. Total 13 buah."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Pasangan Bilangan Menjadi 10 (Wajib Hafal))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Penjumlahan sampai dengan 20. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Pasangan Bilangan Menjadi 10 (Wajib Hafal)",
+        "headers": [
+          "Pasangan",
+          "Hasil"
+        ],
+        "rows": [
+          [
+            "1 + 9  atau  9 + 1",
+            "10"
+          ],
+          [
+            "2 + 8  atau  8 + 2",
+            "10"
+          ],
+          [
+            "3 + 7  atau  7 + 3",
+            "10"
+          ],
+          [
+            "4 + 6  atau  6 + 4",
+            "10"
+          ],
+          [
+            "5 + 5",
+            "10"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Strategi Membuat 10: 8 + 5 = 13)",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "hitung",
+        "judul": "Strategi Membuat 10: 8 + 5 = 13",
+        "keterangan": "Ambil 2 dari 5 agar 8 menjadi 10. Lalu 10 + 3 = 13!",
+        "items": [
+          {
+            "label": "8 + 2 = 10",
+            "nilai": 10,
+            "warna": "#16a34a"
+          },
+          {
+            "label": "Sisa 3",
+            "nilai": 3,
+            "warna": "#f59e0b"
+          },
+          {
+            "label": "Total = 13",
+            "nilai": 13,
+            "warna": "#0284c7"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Penjumlahan berarti menggabungkan (makin banyak). Tandanya (+).",
+    "Hafalkan pasangan 10: 1+9, 2+8, 3+7, 4+6, 5+5.",
+    "Hitung maju dari angka yang lebih besar agar lebih cepat.",
+    "Urutan penjumlahan boleh ditukar: 7 + 5 = 5 + 7 = 12.",
+    "Bilangan ditambah 0 hasilnya tetap bilangan itu sendiri."
+  ],
+  "tahukahKamu": "Strategi \"genapkan ke 10\" membuat anak kelas 1 bisa menghitung 8 + 7 = 15 tanpa kehabisan jari!",
+  "rangkuman": [
+    "Penjumlahan adalah menggabungkan dua kelompok benda sehingga jumlahnya bertambah banyak. Tandanya adalah tambah (+).",
+    "Penjumlahan berarti menggabungkan (makin banyak). Tandanya (+).",
+    "Hafalkan pasangan 10: 1+9, 2+8, 3+7, 4+6, 5+5.",
+    "Hitung maju dari angka yang lebih besar agar lebih cepat."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Strategi Membuat 10: 8 + 5 = 13 — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Strategi Membuat 10: 8 + 5 = 13",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 6, tentang Penjumlahan sampai dengan 20. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-6-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b6-s1-pg01",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 10 + 4 adalah ....",
+      "pilihan": {
+        "A": "14",
+        "B": "15",
+        "C": "13",
+        "D": "12"
+      },
+      "kunci": "A",
+      "pembahasan": "10 + 4 = 14.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg02",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 11 + 3 adalah ....",
+      "pilihan": {
+        "A": "13",
+        "B": "14",
+        "C": "15",
+        "D": "12"
+      },
+      "kunci": "B",
+      "pembahasan": "Hitung maju 3 dari 11: 12, 13, 14.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg03",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 12 + 5 adalah ....",
+      "pilihan": {
+        "A": "17",
+        "B": "18",
+        "C": "16",
+        "D": "15"
+      },
+      "kunci": "A",
+      "pembahasan": "12 + 5 = 17.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg04",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 8 + 4 adalah ....",
+      "pilihan": {
+        "A": "11",
+        "B": "13",
+        "C": "12",
+        "D": "10"
+      },
+      "kunci": "C",
+      "pembahasan": "8 + 2 = 10, lalu 10 + 2 = 12.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg05",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 9 + 3 adalah ....",
+      "pilihan": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "11"
+      },
+      "kunci": "A",
+      "pembahasan": "9 + 1 = 10, lalu 10 + 2 = 12.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg06",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 7 + 6 adalah ....",
+      "pilihan": {
+        "A": "12",
+        "B": "13",
+        "C": "14",
+        "D": "11"
+      },
+      "kunci": "B",
+      "pembahasan": "7 + 3 = 10, lalu 10 + 3 = 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg07",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 8 + 7 adalah ....",
+      "pilihan": {
+        "A": "16",
+        "B": "15",
+        "C": "13",
+        "D": "14"
+      },
+      "kunci": "B",
+      "pembahasan": "8 + 2 = 10, lalu 10 + 5 = 15.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg08",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 9 + 6 adalah ....",
+      "pilihan": {
+        "A": "17",
+        "B": "16",
+        "C": "15",
+        "D": "14"
+      },
+      "kunci": "C",
+      "pembahasan": "9 + 1 = 10, lalu 10 + 5 = 15.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg09",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 9 + 9 adalah ....",
+      "pilihan": {
+        "A": "19",
+        "B": "16",
+        "C": "18",
+        "D": "17"
+      },
+      "kunci": "C",
+      "pembahasan": "9 + 9 = 18.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg10",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 10 + 10 adalah ....",
+      "pilihan": {
+        "A": "18",
+        "B": "19",
+        "C": "20",
+        "D": "10"
+      },
+      "kunci": "C",
+      "pembahasan": "10 + 10 = 20.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg11",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 13 + 6 adalah ....",
+      "pilihan": {
+        "A": "18",
+        "B": "20",
+        "C": "19",
+        "D": "17"
+      },
+      "kunci": "C",
+      "pembahasan": "13 + 6 = 19.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg12",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 14 + 0 adalah ....",
+      "pilihan": {
+        "A": "15",
+        "B": "0",
+        "C": "13",
+        "D": "14"
+      },
+      "kunci": "D",
+      "pembahasan": "Semua bilangan ditambah 0 tetap bilangan itu sendiri.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s1-pg13",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 6 + 6 adalah ....",
+      "pilihan": {
+        "A": "10",
+        "B": "12",
+        "C": "11",
+        "D": "14"
+      },
+      "kunci": "B",
+      "pembahasan": "6 + 6 = 12.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg14",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 7 + 8 adalah ....",
+      "pilihan": {
+        "A": "16",
+        "B": "15",
+        "C": "14",
+        "D": "13"
+      },
+      "kunci": "B",
+      "pembahasan": "7 + 8 = 15.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg15",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 15 + 4 adalah ....",
+      "pilihan": {
+        "A": "19",
+        "B": "17",
+        "C": "20",
+        "D": "18"
+      },
+      "kunci": "A",
+      "pembahasan": "15 + 4 = 19.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg16",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Dika punya 9 buku. Ibu membelikan 5 buku lagi. Total buku Dika adalah ....",
+      "pilihan": {
+        "A": "15",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "kunci": "D",
+      "pembahasan": "9 + 5 = 14 buku.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg17",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Di tambak Porong ada 8 bandeng besar dan 8 bandeng kecil. Jumlahnya ....",
+      "pilihan": {
+        "A": "14",
+        "B": "18",
+        "C": "15",
+        "D": "16"
+      },
+      "kunci": "D",
+      "pembahasan": "8 + 8 = 16 ekor bandeng.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg18",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Ani membeli 7 kue lumpur dan 4 onde-onde. Seluruh kuenya ada ....",
+      "pilihan": {
+        "A": "12",
+        "B": "10",
+        "C": "13",
+        "D": "11"
+      },
+      "kunci": "D",
+      "pembahasan": "7 + 4 = 11 kue.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s1-pg19",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "9 + ... = 14. Bilangan yang tepat adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "6",
+        "C": "4",
+        "D": "5"
+      },
+      "kunci": "D",
+      "pembahasan": "9 + 5 = 14.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b6-s1-pg20",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil 5 + 9 sama dengan hasil dari ....",
+      "pilihan": {
+        "A": "9 + 5",
+        "B": "5 + 5",
+        "C": "9 + 9",
+        "D": "9 - 5"
+      },
+      "kunci": "A",
+      "pembahasan": "5 + 9 = 14 dan 9 + 5 = 14 (sifat pertukaran).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b6-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Penjumlahan sampai dengan 20",
+      "soal": "Tuliskan kembali pengertian tentang \"Penjumlahan sampai dengan 20\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Penjumlahan adalah menggabungkan dua kelompok benda sehingga jumlahnya bertambah banyak. Tandanya adalah tambah (+).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Penjumlahan sampai dengan 20",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Penjumlahan sampai dengan 20\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) 12 + 3 = 15 (hitung maju dari 12: 13, 14, 15). 2) 8 + 5 = 13 (8 + 2 = 10, lalu 10 + 3 = 13).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Penjumlahan sampai dengan 20\"!",
+      "skor": 12,
+      "kunci": "1) Penjumlahan berarti menggabungkan (makin banyak). Tandanya (+). 2) Hafalkan pasangan 10: 1+9, 2+8, 3+7, 4+6, 5+5.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Tambah (+)\"!",
+      "skor": 8,
+      "kunci": "Tambah (+) artinya tanda operasi penjumlahan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Sama dengan (=)\"!",
+      "skor": 8,
+      "kunci": "Sama dengan (=) artinya menunjukkan hasil hitungan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Jumlah\"!",
+      "skor": 10,
+      "kunci": "Jumlah seluruh apel ada 14.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Hitung maju dari angka yang lebih besar agar lebih cepat\"!",
+      "skor": 10,
+      "kunci": "Hitung maju dari angka yang lebih besar agar lebih cepat.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s1-ur08",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Lengkapi dengan jawaban singkat: Hasil dari 10 + 4 adalah ____",
+      "skor": 8,
+      "kunci": "14",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b6-s1-ur09",
+      "indikator": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+      "soal": "Jawablah dengan singkat dan jelas: Hasil dari 8 + 4 adalah ____",
+      "skor": 10,
+      "kunci": "12",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b6-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Penjumlahan sampai dengan 20\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Di Pasar Porong, ibu membeli 7 mangga dan 6 jeruk. Total 13 buah.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

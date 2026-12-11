@@ -1,0 +1,556 @@
+{
+  "id": "pai-bab10-sub1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 10,
+  "babJudul": "Nabi Adam a.s. Manusia Pertama",
+  "subBabNo": 1,
+  "subBabJudul": "Kisah Nabi Adam a.s.",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Sejarah Peradaban Islam: Mengenal kisah singkat Nabi Adam a.s. dan meneladani sikap berani mengakui kesalahan dan bertaubat."
+  ],
+  "atp": [
+    "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 145–160",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Nabi pertama",
+      "arti": "Nabi yang paling awal diutus Allah",
+      "contohKalimat": "Nabi Adam a.s. adalah nabi pertama."
+    },
+    {
+      "istilah": "Khalifah",
+      "arti": "Pemimpin dan pemelihara bumi",
+      "contohKalimat": "Manusia bertugas merawat bumi."
+    },
+    {
+      "istilah": "Sombong",
+      "arti": "Merasa diri paling hebat",
+      "contohKalimat": "Sifat sombong dibenci Allah."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa manusia pertama yang diciptakan Allah Swt.?",
+    "Mengapa kita tidak boleh bersikap sombong?"
+  ],
+  "pengertian": "Nabi Adam a.s. adalah manusia pertama sekaligus nabi pertama yang diciptakan oleh Allah Swt. dari tanah.",
+  "contoh": [
+    "Allah mengajarkan Nabi Adam a.s. nama-nama benda sehingga ia berilmu.",
+    "Istri Nabi Adam a.s. bernama Hawa (Siti Hawa).",
+    "Nabi Adam a.s. dan Hawa awalnya tinggal di surga yang indah.",
+    "Iblis sombong dan menolak menghormati Nabi Adam a.s."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+        "Ayo pikirkan sejenak: Siapa manusia pertama yang diciptakan Allah Swt.? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Kisah Nabi Adam a.s.! Nabi Adam a.s. adalah manusia pertama sekaligus nabi pertama yang diciptakan oleh Allah Swt. dari tanah.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Allah mengajarkan Nabi Adam a.s. nama-nama benda sehingga ia berilmu.",
+        "Istri Nabi Adam a.s. bernama Hawa (Siti Hawa).",
+        "Nabi Adam a.s. dan Hawa awalnya tinggal di surga yang indah.",
+        "Iblis sombong dan menolak menghormati Nabi Adam a.s."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Ringkasan Kisah Nabi Adam a.s.)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Kisah Nabi Adam a.s.. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Ringkasan Kisah Nabi Adam a.s.",
+        "headers": [
+          "Pertanyaan",
+          "Jawaban Singkat"
+        ],
+        "rows": [
+          [
+            "Siapa Nabi Adam a.s.?",
+            "Manusia dan nabi pertama"
+          ],
+          [
+            "Diciptakan dari apa?",
+            "Tanah"
+          ],
+          [
+            "Siapa nama istrinya?",
+            "Hawa (Siti Hawa)"
+          ],
+          [
+            "Di mana tinggal awalnya?",
+            "Di surga, lalu diturunkan ke bumi"
+          ],
+          [
+            "Siapa yang menggoda?",
+            "Iblis / setan yang sombong"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Kisah Nabi Adam a.s.\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Nabi Adam a.s. adalah manusia pertama dan nabi pertama.",
+    "Nabi Adam a.s. diciptakan Allah Swt. dari tanah.",
+    "Malaikat diciptakan dari cahaya dan selalu taat kepada Allah.",
+    "Iblis diciptakan dari api dan bersikap sombong.",
+    "Istri Nabi Adam a.s. bernama Hawa.",
+    "Allah mengutus Nabi Adam a.s. menjadi khalifah (pemelihara) di bumi."
+  ],
+  "tahukahKamu": "Nabi Adam a.s. diberi gelar Abul Basyar yang artinya Bapak seluruh manusia.",
+  "rangkuman": [
+    "Nabi Adam a.s. adalah manusia pertama sekaligus nabi pertama yang diciptakan oleh Allah Swt. dari tanah.",
+    "Nabi Adam a.s. adalah manusia pertama dan nabi pertama.",
+    "Nabi Adam a.s. diciptakan Allah Swt. dari tanah.",
+    "Malaikat diciptakan dari cahaya dan selalu taat kepada Allah."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Bumi yang indah tempat manusia hidup dan merawat alam (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Kisah Nabi Adam a.s. untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, lush peaceful green earth garden with river and trees, sunny sky, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 10, tentang Kisah Nabi Adam a.s.. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-10-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b10-s1-pg01",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Manusia pertama yang diciptakan Allah Swt. adalah ....",
+      "pilihan": {
+        "A": "Nabi Yunus a.s.",
+        "B": "Nabi Isa a.s.",
+        "C": "Nabi Ibrahim a.s.",
+        "D": "Nabi Adam a.s."
+      },
+      "kunci": "D",
+      "pembahasan": "Nabi Adam a.s. adalah manusia sekaligus nabi pertama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg02",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Nabi Adam a.s. diciptakan Allah dari ....",
+      "pilihan": {
+        "A": "tanah",
+        "B": "cahaya",
+        "C": "besi",
+        "D": "api"
+      },
+      "kunci": "A",
+      "pembahasan": "Allah membentuk Nabi Adam a.s. dari tanah lalu meniupkan ruh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg03",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Malaikat diciptakan Allah dari ....",
+      "pilihan": {
+        "A": "tanah",
+        "B": "api",
+        "C": "air",
+        "D": "cahaya (nur)"
+      },
+      "kunci": "D",
+      "pembahasan": "Malaikat tercipta dari cahaya dan selalu patuh pada Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg04",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Iblis diciptakan Allah dari ....",
+      "pilihan": {
+        "A": "cahaya",
+        "B": "tanah",
+        "C": "api",
+        "D": "kayu"
+      },
+      "kunci": "C",
+      "pembahasan": "Iblis merasa lebih hebat karena tercipta dari api.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg05",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Makhluk yang sombong dan menolak menghormati Nabi Adam adalah ....",
+      "pilihan": {
+        "A": "iblis",
+        "B": "malaikat",
+        "C": "burung",
+        "D": "pohon"
+      },
+      "kunci": "A",
+      "pembahasan": "Iblis diusir dari surga karena kesombongannya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg06",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Nama istri Nabi Adam a.s. adalah ....",
+      "pilihan": {
+        "A": "Aminah",
+        "B": "Khadijah",
+        "C": "Hawa",
+        "D": "Maryam"
+      },
+      "kunci": "C",
+      "pembahasan": "Allah menciptakan Hawa untuk menemani Nabi Adam a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg07",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Sebelum turun ke bumi, Nabi Adam dan Hawa tinggal di ....",
+      "pilihan": {
+        "A": "surga",
+        "B": "gunung",
+        "C": "gua",
+        "D": "lautan"
+      },
+      "kunci": "A",
+      "pembahasan": "Surga adalah tempat yang penuh kenikmatan dan keindahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg08",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Keistimewaan Nabi Adam a.s. yang diajarkan Allah adalah mengenal ....",
+      "pilihan": {
+        "A": "nama-nama benda",
+        "B": "membuat roket",
+        "C": "cara terbang",
+        "D": "menggambar gedung"
+      },
+      "kunci": "A",
+      "pembahasan": "Dengan ilmu itu, malaikat mengakui keutamaan Nabi Adam a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg09",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Di surga, Allah melarang Nabi Adam dan Hawa mendekati ....",
+      "pilihan": {
+        "A": "semua sungai",
+        "B": "awan putih",
+        "C": "semua bunga",
+        "D": "satu pohon terlarang"
+      },
+      "kunci": "D",
+      "pembahasan": "Allah menguji ketaatan mereka lewat satu pohon larangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg10",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Siapa yang membujuk Nabi Adam dan Hawa melanggar larangan Allah?",
+      "pilihan": {
+        "A": "kelinci",
+        "B": "malaikat Jibril",
+        "C": "iblis",
+        "D": "ikan"
+      },
+      "kunci": "C",
+      "pembahasan": "Iblis menipu mereka agar memakan buah pohon terlarang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg11",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Akibat memakan buah larangan, Nabi Adam dan Hawa diturunkan ke ....",
+      "pilihan": {
+        "A": "matahari",
+        "B": "bumi",
+        "C": "bulan",
+        "D": "bintang"
+      },
+      "kunci": "B",
+      "pembahasan": "Mereka diturunkan ke bumi sebagai khalifah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg12",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Tugas manusia sebagai khalifah di bumi adalah ....",
+      "pilihan": {
+        "A": "merusak hutan",
+        "B": "merawat dan menjaga bumi",
+        "C": "membuang sampah di sungai",
+        "D": "berkelahi"
+      },
+      "kunci": "B",
+      "pembahasan": "Khalifah berarti pemimpin yang memelihara alam dengan baik.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s1-pg13",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Nabi Adam a.s. diberi singkatan \"a.s.\" yang artinya ....",
+      "pilihan": {
+        "A": "amin selalu",
+        "B": "alaihissalam",
+        "C": "allahu akbar",
+        "D": "alhamdulillah"
+      },
+      "kunci": "B",
+      "pembahasan": "Alaihissalam artinya semoga keselamatan tercurah kepadanya.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg14",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Malaikat bersujud hormat kepada Nabi Adam karena ....",
+      "pilihan": {
+        "A": "takut gelap",
+        "B": "dipaksa iblis",
+        "C": "taat perintah Allah",
+        "D": "ingin hadiah"
+      },
+      "kunci": "C",
+      "pembahasan": "Malaikat selalu melaksanakan semua perintah Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg15",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Sifat iblis yang harus kita jauhi adalah ....",
+      "pilihan": {
+        "A": "sabar",
+        "B": "jujur",
+        "C": "ramah",
+        "D": "sombong dan suka membantah"
+      },
+      "kunci": "D",
+      "pembahasan": "Kesombongan menyebabkan celaka.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg16",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Anak yang merawat tanaman di sekolah meneladani tugas ....",
+      "pilihan": {
+        "A": "pemalas",
+        "B": "khalifah pemelihara bumi",
+        "C": "penakut",
+        "D": "perusak"
+      },
+      "kunci": "B",
+      "pembahasan": "Merawat alam adalah perintah Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg17",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Cara agar tidak mudah tergoda berbuat nakal adalah ....",
+      "pilihan": {
+        "A": "selalu ingat Allah dan berdoa",
+        "B": "berbohong terus",
+        "C": "ikut teman yang nakal",
+        "D": "melupakan salat"
+      },
+      "kunci": "A",
+      "pembahasan": "Membaca ta’awuz melindungi kita dari godaan setan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg18",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Ilmu pengetahuan membuat manusia menjadi ....",
+      "pilihan": {
+        "A": "jahat",
+        "B": "malas",
+        "C": "sombong",
+        "D": "mulia dan pintar"
+      },
+      "kunci": "D",
+      "pembahasan": "Allah memuliakan orang beriman dan berilmu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s1-pg19",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Di Sidoarjo, contoh menjaga bumi Allah adalah ....",
+      "pilihan": {
+        "A": "menangkap ikan dengan racun",
+        "B": "tidak membuang sampah ke Sungai Porong",
+        "C": "membakar plastik di kelas",
+        "D": "menebang semua pohon"
+      },
+      "kunci": "B",
+      "pembahasan": "Sungai yang bersih bermanfaat bagi banyak orang.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b10-s1-pg20",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Kisah Nabi Adam a.s. terdapat di dalam kitab suci ....",
+      "pilihan": {
+        "A": "koran harian",
+        "B": "buku dongeng",
+        "C": "Al-Qur’an",
+        "D": "majalah anak"
+      },
+      "kunci": "C",
+      "pembahasan": "Al-Qur’an menceritakan kisah nyata para nabi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b10-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Kisah Nabi Adam a.s.",
+      "soal": "Tuliskan kembali pengertian tentang \"Kisah Nabi Adam a.s.\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Nabi Adam a.s. adalah manusia pertama sekaligus nabi pertama yang diciptakan oleh Allah Swt. dari tanah.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Kisah Nabi Adam a.s.",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Kisah Nabi Adam a.s.\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Allah mengajarkan Nabi Adam a.s. nama-nama benda sehingga ia berilmu. 2) Istri Nabi Adam a.s. bernama Hawa (Siti Hawa).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Kisah Nabi Adam a.s.\"!",
+      "skor": 12,
+      "kunci": "1) Nabi Adam a.s. adalah manusia pertama dan nabi pertama. 2) Nabi Adam a.s. diciptakan Allah Swt. dari tanah.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Nabi pertama\"!",
+      "skor": 8,
+      "kunci": "Nabi pertama artinya nabi yang paling awal diutus allah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Khalifah\"!",
+      "skor": 8,
+      "kunci": "Khalifah artinya pemimpin dan pemelihara bumi.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Sombong\"!",
+      "skor": 10,
+      "kunci": "Sifat sombong dibenci Allah.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Malaikat diciptakan dari cahaya dan selalu taat kepada Allah\"!",
+      "skor": 10,
+      "kunci": "Malaikat diciptakan dari cahaya dan selalu taat kepada Allah.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s1-ur08",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Lengkapi dengan jawaban singkat: Manusia pertama yang diciptakan Allah Swt. adalah ____",
+      "skor": 8,
+      "kunci": "Nabi Adam a.s.",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b10-s1-ur09",
+      "indikator": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+      "soal": "Jawablah dengan singkat dan jelas: Iblis diciptakan Allah dari ____",
+      "skor": 10,
+      "kunci": "api",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b10-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Kisah Nabi Adam a.s.\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Iblis sombong dan menolak menghormati Nabi Adam a.s.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

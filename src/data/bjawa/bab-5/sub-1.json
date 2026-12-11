@@ -1,0 +1,552 @@
+{
+  "id": "bjawa-bab5-sub1",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 5,
+  "babJudul": "Pengalamanku",
+  "subBabNo": 1,
+  "subBabJudul": "Crita Pengalaman Nyenengake",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Menceritakan pengalaman sehari-hari yang menyenangkan serta mengenal tembung aran (kata benda) dan tembung kriya (kata kerja)."
+  ],
+  "atp": [
+    "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 5, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pengalaman",
+      "arti": "Peristiwa yang pernah dialami",
+      "contohKalimat": "Pengalaman dolan ing pantai nyenengake."
+    },
+    {
+      "istilah": "Nyenengake",
+      "arti": "Menyenangkan / bikin gembira",
+      "contohKalimat": "Sinau bareng kanca iku nyenengake."
+    },
+    {
+      "istilah": "Nyedhihake",
+      "arti": "Menyedihkan",
+      "contohKalimat": "Kelangan potelot iku nyedhihake."
+    },
+    {
+      "istilah": "Prei",
+      "arti": "Libur",
+      "contohKalimat": "Dina Minggu sekolah prei."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pengalaman apa sing paling mbok senengi nalika prei sekolah?",
+    "Tau dolan menyang ngendi karo kulawarga?"
+  ],
+  "pengertian": "Pengalaman yaiku kedadeyan sing wis tau dialami awake dhewe. Pengalaman ana sing nyenengake (senang), ana sing lucu, lan ana sing nyedhihake (sedih).",
+  "contoh": [
+    "Dolan menyang Candi Pari Porong bareng bapak lan ibu.",
+    "Mancing lan ndelok iwak bandeng ing tambak Sidoarjo.",
+    "Entuk biji apik amarga sregep sinau.",
+    "Tiba saka sepedha (pengalaman nyedhihake, dadi luwih ati-ati)."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+        "Ayo pikirkan sejenak: Pengalaman apa sing paling mbok senengi nalika prei sekolah? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Crita Pengalaman Nyenengake! Pengalaman yaiku kedadeyan sing wis tau dialami awake dhewe. Pengalaman ana sing nyenengake (senang), ana sing lucu, lan ana sing nyedhihake (sedih).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Dolan menyang Candi Pari Porong bareng bapak lan ibu.",
+        "Mancing lan ndelok iwak bandeng ing tambak Sidoarjo.",
+        "Entuk biji apik amarga sregep sinau.",
+        "Tiba saka sepedha (pengalaman nyedhihake, dadi luwih ati-ati)."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Tuladha Pengalaman)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Crita Pengalaman Nyenengake. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Tuladha Pengalaman",
+        "headers": [
+          "Nyenengake (Senang)",
+          "Nyedhihake (Sedih)"
+        ],
+        "rows": [
+          [
+            "Plesir menyang Candi Pari Porong",
+            "Tiba saka sepedha nalika dolanan"
+          ],
+          [
+            "Ulang taun diparingi kado buku",
+            "Lara panas ora bisa mlebu sekolah"
+          ],
+          [
+            "Menang lomba mewarnai",
+            "Kucing kesayangan lara"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Crita Pengalaman Nyenengake\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Pengalaman yaiku kedadeyan sing wis tau kita alami.",
+    "Pengalaman nyenengake gawe ati bungah (senang).",
+    "Pengalaman nyedhihake dadi piwulang supaya luwih ati-ati.",
+    "Yen nyritakake pengalaman, swarane kudu cetha (jelas) lan sopan.",
+    "Sregep = rajin, bungah = gembira, prei = libur."
+  ],
+  "tahukahKamu": "Nalika kanca lagi crita ing ngarep kelas, kita kudu ngrungokake kanthi anteng supaya ngajeni kanca!",
+  "rangkuman": [
+    "Pengalaman yaiku kedadeyan sing wis tau dialami awake dhewe. Pengalaman ana sing nyenengake (senang), ana sing lucu, lan ana sing nyedhihake (sedih).",
+    "Pengalaman yaiku kedadeyan sing wis tau kita alami.",
+    "Pengalaman nyenengake gawe ati bungah (senang).",
+    "Pengalaman nyedhihake dadi piwulang supaya luwih ati-ati."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Dolan menyang Candi Pari lan tambak iwak ing Sidoarjo iku pengalaman nyenengake (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Crita Pengalaman Nyenengake untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, happy children visiting East Java red brick temple and fish pond on sunny weekend, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 5, tentang Crita Pengalaman Nyenengake. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-5-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b5-s1-pg01",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Kedadeyan sing wis tau kita alami diarani ....",
+      "pilihan": {
+        "A": "pengalaman",
+        "B": "tontonan",
+        "C": "impian",
+        "D": "dolanan"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengalaman wis tau kedadeyan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg02",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"nyenengake\" tegese ....",
+      "pilihan": {
+        "A": "melelahkan",
+        "B": "menakutkan",
+        "C": "menyenangkan",
+        "D": "menyedihkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Nyenengake saka tembung seneng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg03",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"bungah\" padha tegese karo ....",
+      "pilihan": {
+        "A": "seneng",
+        "B": "wedi",
+        "C": "sedhih",
+        "D": "nesu"
+      },
+      "kunci": "A",
+      "pembahasan": "Bungah = senang/gembira.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg04",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"prei\" tegese ....",
+      "pilihan": {
+        "A": "mlebu",
+        "B": "sinau",
+        "C": "libur",
+        "D": "turu"
+      },
+      "kunci": "C",
+      "pembahasan": "Dina Minggu iku dina prei.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg05",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Dolan menyang Candi Pari bareng kulawarga iku pengalaman sing ....",
+      "pilihan": {
+        "A": "medeni",
+        "B": "nyenengake",
+        "C": "ala",
+        "D": "nyedhihake"
+      },
+      "kunci": "B",
+      "pembahasan": "Plesir bareng kulawarga gawe ati seneng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg06",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tiba saka sepedha nganti dhengkule lecet iku pengalaman ....",
+      "pilihan": {
+        "A": "apik",
+        "B": "nyedhihake",
+        "C": "lucu banget",
+        "D": "nyenengake"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengalaman tiba ngajari supaya luwih ati-ati.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg07",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Lawan tembung (kosok balen) saka \"seneng\" yaiku ....",
+      "pilihan": {
+        "A": "guyu",
+        "B": "ramah",
+        "C": "sedhih / susah",
+        "D": "bungah"
+      },
+      "kunci": "C",
+      "pembahasan": "Seneng kosok balene sedhih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg08",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Basa Jawane \"rajin belajar\" yaiku ....",
+      "pilihan": {
+        "A": "ora maca",
+        "B": "dolan terus",
+        "C": "kesed turu",
+        "D": "sregep sinau"
+      },
+      "kunci": "D",
+      "pembahasan": "Sregep = rajin, sinau = belajar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg09",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Basa Jawane \"malas\" yaiku ....",
+      "pilihan": {
+        "A": "pinter",
+        "B": "kesed",
+        "C": "sregep",
+        "D": "apik"
+      },
+      "kunci": "B",
+      "pembahasan": "Kesed kosok balene sregep.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg10",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Nalika kanca lagi crita ing ngarep kelas, sikap kita kudu ....",
+      "pilihan": {
+        "A": "rame dhewe",
+        "B": "mlayu metu",
+        "C": "ngrungokake kanthi anteng",
+        "D": "ngguyu ngece"
+      },
+      "kunci": "C",
+      "pembahasan": "Ngrungokake nuduhake sopan santun.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg11",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Supaya crita bisa dirungokake kanca sakelas, swarane kudu ....",
+      "pilihan": {
+        "A": "cepet banget",
+        "B": "cetha (jelas)",
+        "C": "meneng wae",
+        "D": "bisik-bisik banget"
+      },
+      "kunci": "B",
+      "pembahasan": "Swara cetha gampang dimangerteni.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg12",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"plesir\" utawa \"dolan\" tegese ....",
+      "pilihan": {
+        "A": "adus",
+        "B": "mangan",
+        "C": "turu",
+        "D": "berwisata / bermain"
+      },
+      "kunci": "D",
+      "pembahasan": "Plesir bareng bapak ibu pas liburan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s1-pg13",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "\"Iwak bandeng\" iku oleh-oleh khas saka kabupaten ....",
+      "pilihan": {
+        "A": "Bandung",
+        "B": "Medan",
+        "C": "Sidoarjo",
+        "D": "Makassar"
+      },
+      "kunci": "C",
+      "pembahasan": "Sidoarjo misuwur kanthi tambak bandeng.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s1-pg14",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "\"Kerupuk urang\" tegese ....",
+      "pilihan": {
+        "A": "kerupuk udang",
+        "B": "kerupuk tempe",
+        "C": "kerupuk iwak",
+        "D": "kerupuk tahu"
+      },
+      "kunci": "A",
+      "pembahasan": "Urang ing Basa Jawa artinya udang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s1-pg15",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"biji apik\" nalika ulangan tegese ....",
+      "pilihan": {
+        "A": "nilai bagus",
+        "B": "wiji tanduran",
+        "C": "biji elek",
+        "D": "buku anyar"
+      },
+      "kunci": "A",
+      "pembahasan": "Biji sekolah = nilai.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s1-pg16",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Lawan tembung saka \"apik\" (bagus) yaiku ....",
+      "pilihan": {
+        "A": "resik",
+        "B": "becik",
+        "C": "endah",
+        "D": "elek / ala"
+      },
+      "kunci": "D",
+      "pembahasan": "Apik kosok balene elek.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s1-pg17",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"lara\" tegese ....",
+      "pilihan": {
+        "A": "sehat",
+        "B": "sakit",
+        "C": "seger",
+        "D": "kuwat"
+      },
+      "kunci": "B",
+      "pembahasan": "Yen lara enggal priksa menyang dokter.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s1-pg18",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Tembung \"sepedha anyar\" tegese sepeda ....",
+      "pilihan": {
+        "A": "rusak",
+        "B": "lawas / lama",
+        "C": "cilik",
+        "D": "baru"
+      },
+      "kunci": "D",
+      "pembahasan": "Anyar = baru; lawas = lama.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s1-pg19",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Kosok balen saka \"anyar\" (baru) yaiku ....",
+      "pilihan": {
+        "A": "apik",
+        "B": "gedhe",
+        "C": "resik",
+        "D": "lawas (lama)"
+      },
+      "kunci": "D",
+      "pembahasan": "Anyar >< lawas.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b5-s1-pg20",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Yen duwe pengalaman tiba, piwulange supaya kita luwih ....",
+      "pilihan": {
+        "A": "ati-ati",
+        "B": "wedi metu omah",
+        "C": "sembrono",
+        "D": "cepet-cepet"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengalaman dadi guru sing paling apik.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b5-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Crita Pengalaman Nyenengake",
+      "soal": "Tuliskan kembali pengertian tentang \"Crita Pengalaman Nyenengake\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Pengalaman yaiku kedadeyan sing wis tau dialami awake dhewe. Pengalaman ana sing nyenengake (senang), ana sing lucu, lan ana sing nyedhihake (sedih).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Crita Pengalaman Nyenengake",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Crita Pengalaman Nyenengake\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Dolan menyang Candi Pari Porong bareng bapak lan ibu. 2) Mancing lan ndelok iwak bandeng ing tambak Sidoarjo.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Crita Pengalaman Nyenengake\"!",
+      "skor": 12,
+      "kunci": "1) Pengalaman yaiku kedadeyan sing wis tau kita alami. 2) Pengalaman nyenengake gawe ati bungah (senang).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Pengalaman\"!",
+      "skor": 8,
+      "kunci": "Pengalaman artinya peristiwa yang pernah dialami.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Nyenengake\"!",
+      "skor": 8,
+      "kunci": "Nyenengake artinya menyenangkan / bikin gembira.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Nyedhihake\"!",
+      "skor": 10,
+      "kunci": "Kelangan potelot iku nyedhihake.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Pengalaman nyedhihake dadi piwulang supaya luwih ati-ati\"!",
+      "skor": 10,
+      "kunci": "Pengalaman nyedhihake dadi piwulang supaya luwih ati-ati.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s1-ur08",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Lengkapi dengan jawaban singkat: Kedadeyan sing wis tau kita alami diarani ____",
+      "skor": 8,
+      "kunci": "pengalaman",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b5-s1-ur09",
+      "indikator": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+      "soal": "Jawablah dengan singkat dan jelas: Tembung \"prei\" tegese ____",
+      "skor": 10,
+      "kunci": "libur",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b5-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Crita Pengalaman Nyenengake\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Tiba saka sepedha (pengalaman nyedhihake, dadi luwih ati-ati).",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

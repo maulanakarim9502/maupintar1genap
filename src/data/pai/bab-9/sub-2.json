@@ -1,0 +1,560 @@
+{
+  "id": "pai-bab9-sub2",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 9,
+  "babJudul": "Membiasakan Hidup Bersih",
+  "subBabNo": 2,
+  "subBabJudul": "Tata Cara Wudu yang Benar",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Fikih: Mengenal konsep bersuci (taharah) dan mempraktikkan tata cara wudu dengan tertib."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib)."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 129–144",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Wudu",
+      "arti": "Bersuci dengan air sebelum salat",
+      "contohKalimat": "Ayo berwudu sebelum salat Zuhur."
+    },
+    {
+      "istilah": "Rukun wudu",
+      "arti": "Bagian wudu yang wajib dilakukan",
+      "contohKalimat": "Membasuh muka termasuk rukun wudu."
+    },
+    {
+      "istilah": "Tertib",
+      "arti": "Berurutan dari awal sampai akhir",
+      "contohKalimat": "Wudu harus dilakukan dengan tertib."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagian tubuh mana saja yang dibasuh saat berwudu?",
+    "Mengapa keran air harus ditutup rapat setelah selesai wudu?"
+  ],
+  "pengertian": "Wudu adalah cara bersuci menggunakan air bersih sebelum melaksanakan salat atau membaca Al-Qur’an.",
+  "contoh": [
+    "Membaca basmalah dan niat wudu di dalam hati.",
+    "Membasuh telapak tangan, berkumur, dan membasuh hidung.",
+    "Membasuh muka, kedua tangan sampai siku, mengusap kepala, membasuh telinga, dan mencuci kaki sampai mata kaki.",
+    "Di musala sekolah di Porong, siswa kelas 1 mengantre wudu dan menghemat air keran."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+        "Ayo pikirkan sejenak: Bagian tubuh mana saja yang dibasuh saat berwudu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Tata Cara Wudu yang Benar! Wudu adalah cara bersuci menggunakan air bersih sebelum melaksanakan salat atau membaca Al-Qur’an.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Membaca basmalah dan niat wudu di dalam hati.",
+        "Membasuh telapak tangan, berkumur, dan membasuh hidung.",
+        "Membasuh muka, kedua tangan sampai siku, mengusap kepala, membasuh telinga, dan mencuci kaki sampai mata kaki.",
+        "Di musala sekolah di Porong, siswa kelas 1 mengantre wudu dan menghemat air keran."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Urutan Rukun Wudu (6 Wajib))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Tata Cara Wudu yang Benar. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Urutan Rukun Wudu (6 Wajib)",
+        "headers": [
+          "Urutan",
+          "Rukun Wudu"
+        ],
+        "rows": [
+          [
+            "1",
+            "Niat berwudu karena Allah Swt."
+          ],
+          [
+            "2",
+            "Membasuh seluruh muka (wajah)"
+          ],
+          [
+            "3",
+            "Membasuh kedua tangan sampai siku"
+          ],
+          [
+            "4",
+            "Mengusap sebagian kepala"
+          ],
+          [
+            "5",
+            "Membasuh kedua kaki sampai mata kaki"
+          ],
+          [
+            "6",
+            "Tertib (berurutan tidak dibolak-balik)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Tata Cara Wudu yang Benar\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Wudu wajib dilakukan sebelum melaksanakan salat.",
+    "Rukun wudu ada 6: niat, muka, tangan sampai siku, kepala, kaki sampai mata kaki, tertib.",
+    "Saat wudu dianjurkan membasuh setiap anggota sebanyak 3 kali.",
+    "Mendahulukan anggota badan sebelah kanan saat berwudu.",
+    "Setelah selesai wudu, tutup keran air dan baca doa setelah wudu.",
+    "Hal yang membatalkan wudu: buang angin (kentut), buang air, dan tidur nyenyak."
+  ],
+  "tahukahKamu": "Berwudu membuat wajah, tangan, dan kaki kita segar sekaligus melatih kita hidup hemat air!",
+  "rangkuman": [
+    "Wudu adalah cara bersuci menggunakan air bersih sebelum melaksanakan salat atau membaca Al-Qur’an.",
+    "Wudu wajib dilakukan sebelum melaksanakan salat.",
+    "Rukun wudu ada 6: niat, muka, tangan sampai siku, kepala, kaki sampai mata kaki, tertib.",
+    "Saat wudu dianjurkan membasuh setiap anggota sebanyak 3 kali."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_masjid_wudu_1796681935034.jpg",
+      "caption": "Tempat wudu yang rapi dan bersih di masjid dekat rumah (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Tata Cara Wudu yang Benar untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, neat outdoor ablution area with flowing clear water taps, clean white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 9, tentang Tata Cara Wudu yang Benar. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-9-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b9-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Sebelum salat, kita wajib melaksanakan ....",
+      "pilihan": {
+        "A": "tidur siang",
+        "B": "wudu",
+        "C": "makan besar",
+        "D": "lari pagi"
+      },
+      "kunci": "B",
+      "pembahasan": "Salat tidak sah tanpa wudu terlebih dahulu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Jumlah rukun wudu yang wajib ada ....",
+      "pilihan": {
+        "A": "6",
+        "B": "2",
+        "C": "4",
+        "D": "10"
+      },
+      "kunci": "A",
+      "pembahasan": "Enam rukun wudu: niat, muka, tangan, kepala, kaki, tertib.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Rukun wudu yang pertama adalah ....",
+      "pilihan": {
+        "A": "mengusap telinga",
+        "B": "niat",
+        "C": "duduk",
+        "D": "membasuh kaki"
+      },
+      "kunci": "B",
+      "pembahasan": "Niat di dalam hati mengawali ibadah wudu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Sebelum mulai wudu kita membaca ....",
+      "pilihan": {
+        "A": "doa naik kendaraan",
+        "B": "bismillahirrahmanirrahim",
+        "C": "doa tidur",
+        "D": "salam"
+      },
+      "kunci": "B",
+      "pembahasan": "Awali wudu dengan bacaan basmalah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Setiap anggota wudu sunah dibasuh sebanyak ... kali ....",
+      "pilihan": {
+        "A": "20",
+        "B": "100",
+        "C": "10",
+        "D": "3"
+      },
+      "kunci": "D",
+      "pembahasan": "Membasuh 3 kali adalah sunah Nabi agar bersih sempurna.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Membasuh kedua tangan dilakukan sampai batas ....",
+      "pilihan": {
+        "A": "jari saja",
+        "B": "siku",
+        "C": "bahu",
+        "D": "pergelangan saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Kedua tangan wajib dibasuh dari ujung jari sampai melewati siku.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Setelah membasuh kedua tangan sampai siku, kita mengusap ....",
+      "pilihan": {
+        "A": "punggung",
+        "B": "sebagian kepala",
+        "C": "kaki",
+        "D": "perut"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutannya: muka -> tangan -> sebagian kepala -> kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Membasuh kedua kaki dilakukan sampai batas ....",
+      "pilihan": {
+        "A": "tumit saja",
+        "B": "paha",
+        "C": "lutut",
+        "D": "mata kaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Kedua kaki dibasuh sampai mata kaki, kanan dulu lalu kiri.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Saat membasuh tangan dan kaki, dahulukan sebelah ....",
+      "pilihan": {
+        "A": "kanan",
+        "B": "bebas",
+        "C": "kiri",
+        "D": "tengah"
+      },
+      "kunci": "A",
+      "pembahasan": "Sunah Nabi mendahulukan anggota kanan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Arti \"tertib\" dalam rukun wudu adalah ....",
+      "pilihan": {
+        "A": "sangat cepat",
+        "B": "diacak saja",
+        "C": "berurutan dengan benar",
+        "D": "sambil bermain air"
+      },
+      "kunci": "C",
+      "pembahasan": "Wudu harus urut dari niat hingga membasuh kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Gerakan wudu yang terakhir dibasuh adalah ....",
+      "pilihan": {
+        "A": "muka",
+        "B": "hidung",
+        "C": "kedua kaki sampai mata kaki",
+        "D": "telapak tangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Kaki adalah anggota terakhir sebelum membaca doa sesudah wudu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Berkumur-kumur bertujuan membersihkan ....",
+      "pilihan": {
+        "A": "kaki",
+        "B": "rambut",
+        "C": "telinga",
+        "D": "mulut dan sisa makanan"
+      },
+      "kunci": "D",
+      "pembahasan": "Berkumur termasuk sunah wudu untuk kebersihan mulut.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Salah satu hal yang membatalkan wudu adalah ....",
+      "pilihan": {
+        "A": "tersenyum",
+        "B": "membaca Al-Qur’an",
+        "C": "buang angin (kentut)",
+        "D": "berjalan ke masjid"
+      },
+      "kunci": "C",
+      "pembahasan": "Kentut, buang air kecil/besar, dan tidur nyenyak membatalkan wudu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Jika wudu kita batal sebelum salat, kita harus ....",
+      "pilihan": {
+        "A": "berwudu lagi",
+        "B": "menangis",
+        "C": "langsung salat saja",
+        "D": "pulang ke rumah"
+      },
+      "kunci": "A",
+      "pembahasan": "Kita mengulang wudu agar salat menjadi sah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Saat memakai air wudu di sekolah, kita tidak boleh ....",
+      "pilihan": {
+        "A": "boros dan bermain air",
+        "B": "hemat air",
+        "C": "mengantre",
+        "D": "menutup keran"
+      },
+      "kunci": "A",
+      "pembahasan": "Islam melarang sikap boros air meskipun di sungai mengalir.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Setelah selesai berwudu, keran air harus ....",
+      "pilihan": {
+        "A": "dipukul",
+        "B": "dibuka lebih besar",
+        "C": "dibiarkan mengalir",
+        "D": "ditutup rapat"
+      },
+      "kunci": "D",
+      "pembahasan": "Menutup keran menghemat air bersih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Setelah selesai berwudu, kita dianjurkan membaca ....",
+      "pilihan": {
+        "A": "doa makan",
+        "B": "doa tidur",
+        "C": "doa setelah wudu",
+        "D": "doa masuk WC"
+      },
+      "kunci": "C",
+      "pembahasan": "Doa sesudah wudu dimulai dengan syahadat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Urutan yang benar: (1) muka (2) kaki (3) tangan sampai siku ....",
+      "pilihan": {
+        "A": "3 - 1 - 2",
+        "B": "2 - 3 - 1",
+        "C": "1 - 3 - 2",
+        "D": "1 - 2 - 3"
+      },
+      "kunci": "C",
+      "pembahasan": "Basuh muka dahulu, lalu tangan sampai siku, kemudian kepala dan kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Mengusap kedua daun telinga dilakukan setelah mengusap ....",
+      "pilihan": {
+        "A": "kepala",
+        "B": "lutut",
+        "C": "perut",
+        "D": "kaki"
+      },
+      "kunci": "A",
+      "pembahasan": "Telinga diusap setelah mengusap kepala sebelum membasuh kaki.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b9-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Jika sudah berwudu lalu tidur nyenyak sambil berbaring, maka wudunya ....",
+      "pilihan": {
+        "A": "bertambah",
+        "B": "lebih wangi",
+        "C": "tetap sah",
+        "D": "batal"
+      },
+      "kunci": "D",
+      "pembahasan": "Tidur nyenyak berbaring membatalkan wudu.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b9-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Tata Cara Wudu yang Benar",
+      "soal": "Tuliskan kembali pengertian tentang \"Tata Cara Wudu yang Benar\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Wudu adalah cara bersuci menggunakan air bersih sebelum melaksanakan salat atau membaca Al-Qur’an.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Tata Cara Wudu yang Benar",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Tata Cara Wudu yang Benar\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Membaca basmalah dan niat wudu di dalam hati. 2) Membasuh telapak tangan, berkumur, dan membasuh hidung.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Tata Cara Wudu yang Benar\"!",
+      "skor": 12,
+      "kunci": "1) Wudu wajib dilakukan sebelum melaksanakan salat. 2) Rukun wudu ada 6: niat, muka, tangan sampai siku, kepala, kaki sampai mata kaki, tertib.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Wudu\"!",
+      "skor": 8,
+      "kunci": "Wudu artinya bersuci dengan air sebelum salat.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Rukun wudu\"!",
+      "skor": 8,
+      "kunci": "Rukun wudu artinya bagian wudu yang wajib dilakukan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tertib\"!",
+      "skor": 10,
+      "kunci": "Wudu harus dilakukan dengan tertib.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Saat wudu dianjurkan membasuh setiap anggota sebanyak 3 kali\"!",
+      "skor": 10,
+      "kunci": "Saat wudu dianjurkan membasuh setiap anggota sebanyak 3 kali.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Lengkapi dengan jawaban singkat: Sebelum salat, kita wajib melaksanakan ____",
+      "skor": 8,
+      "kunci": "wudu",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b9-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+      "soal": "Jawablah dengan singkat dan jelas: Sebelum mulai wudu kita membaca ____",
+      "skor": 10,
+      "kunci": "bismillahirrahmanirrahim",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b9-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Tata Cara Wudu yang Benar\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Di musala sekolah di Porong, siswa kelas 1 mengantre wudu dan menghemat air keran.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

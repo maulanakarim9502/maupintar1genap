@@ -1,0 +1,552 @@
+{
+  "id": "pai-bab10-sub2",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 10,
+  "babJudul": "Nabi Adam a.s. Manusia Pertama",
+  "subBabNo": 2,
+  "subBabJudul": "Keteladanan Nabi Adam a.s. (Bertaubat)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Sejarah Peradaban Islam: Mengenal kisah singkat Nabi Adam a.s. dan meneladani sikap berani mengakui kesalahan dan bertaubat."
+  ],
+  "atp": [
+    "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 145–160",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Taubat",
+      "arti": "Memohon ampun kepada Allah dan tidak mengulangi salah",
+      "contohKalimat": "Nabi Adam a.s. segera bertaubat."
+    },
+    {
+      "istilah": "Istigfar",
+      "arti": "Ucapan memohon ampun (Astaghfirullah)",
+      "contohKalimat": "Bacalah istigfar bila berbuat salah."
+    },
+    {
+      "istilah": "Memaafkan",
+      "arti": "Tidak marah lagi pada orang yang salah",
+      "contohKalimat": "Kita harus mudah memaafkan teman."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa yang kamu lakukan jika tidak sengaja menabrak teman?",
+    "Apakah Allah mau memaafkan orang yang sungguh-sungguh bertaubat?"
+  ],
+  "pengertian": "Taubat adalah menyesali kesalahan, memohon ampun kepada Allah Swt., dan berjanji tidak mengulanginya lagi.",
+  "contoh": [
+    "Nabi Adam a.s. segera mengakui salah dan berdoa memohon ampun kepada Allah.",
+    "Membaca \"Astaghfirullahal ‘azim\" saat berbuat salah.",
+    "Berani meminta maaf kepada ibu jika tidak sengaja menjatuhkan gelas.",
+    "Tidak menyalahkan teman atas kesalahan kita sendiri."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+        "Ayo pikirkan sejenak: Apa yang kamu lakukan jika tidak sengaja menabrak teman? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Keteladanan Nabi Adam a.s. (Bertaubat)! Taubat adalah menyesali kesalahan, memohon ampun kepada Allah Swt., dan berjanji tidak mengulanginya lagi.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Nabi Adam a.s. segera mengakui salah dan berdoa memohon ampun kepada Allah.",
+        "Membaca \"Astaghfirullahal ‘azim\" saat berbuat salah.",
+        "Berani meminta maaf kepada ibu jika tidak sengaja menjatuhkan gelas.",
+        "Tidak menyalahkan teman atas kesalahan kita sendiri."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Langkah Saat Kita Berbuat Salah)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Keteladanan Nabi Adam a.s. (Bertaubat). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Langkah Saat Kita Berbuat Salah",
+        "headers": [
+          "Langkah",
+          "Yang Harus Dilakukan"
+        ],
+        "rows": [
+          [
+            "1",
+            "Sadari dan akui kesalahan dengan jujur"
+          ],
+          [
+            "2",
+            "Ucapkan istigfar (Astaghfirullah) kepada Allah"
+          ],
+          [
+            "3",
+            "Minta maaf dengan sopan kepada orang yang dirugikan"
+          ],
+          [
+            "4",
+            "Berjanji tidak mengulangi kesalahan yang sama"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Keteladanan Nabi Adam a.s. (Bertaubat)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Taubat artinya memohon ampun kepada Allah atas kesalahan.",
+    "Nabi Adam a.s. berani mengakui kesalahan dan bertaubat.",
+    "Allah Maha Pengampun, menerima taubat Nabi Adam a.s.",
+    "Bacaan istigfar: Astaghfirullahal ‘azim.",
+    "Jika salah kepada teman atau orang tua, segera minta maaf.",
+    "Kita tidak boleh menyalahkan orang lain atas salah kita."
+  ],
+  "tahukahKamu": "Setelah lama terpisah di bumi dan terus berdoa memohon ampun, Nabi Adam a.s. dan Hawa dipertemukan kembali oleh Allah di Padang Arafah.",
+  "rangkuman": [
+    "Taubat adalah menyesali kesalahan, memohon ampun kepada Allah Swt., dan berjanji tidak mengulanginya lagi.",
+    "Taubat artinya memohon ampun kepada Allah atas kesalahan.",
+    "Nabi Adam a.s. berani mengakui kesalahan dan bertaubat.",
+    "Allah Maha Pengampun, menerima taubat Nabi Adam a.s."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Berani meminta maaf dan saling memaafkan saat bermain bersama (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Keteladanan Nabi Adam a.s. (Bertaubat) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, two friendly Indonesian kids reconciling with happy smiles in bright yard, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 10, tentang Keteladanan Nabi Adam a.s. (Bertaubat). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-10-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b10-s2-pg01",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Setelah sadar berbuat salah, Nabi Adam a.s. segera ....",
+      "pilihan": {
+        "A": "bertaubat memohon ampun",
+        "B": "menyombongkan diri",
+        "C": "marah-marah",
+        "D": "bersembunyi terus"
+      },
+      "kunci": "A",
+      "pembahasan": "Nabi Adam a.s. segera menyesal dan memohon ampun kepada Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg02",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Ucapan memohon ampun kepada Allah disebut ....",
+      "pilihan": {
+        "A": "istigfar",
+        "B": "salam",
+        "C": "takbir",
+        "D": "tahmid"
+      },
+      "kunci": "A",
+      "pembahasan": "Istigfar berbunyi Astaghfirullahal ‘azim.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg03",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Bacaan istigfar pendek adalah ....",
+      "pilihan": {
+        "A": "Allahu Akbar",
+        "B": "Astaghfirullah",
+        "C": "Bismillah",
+        "D": "Alhamdulillah"
+      },
+      "kunci": "B",
+      "pembahasan": "Astaghfirullah artinya aku memohon ampun kepada Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg04",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Allah menerima taubat Nabi Adam karena Allah Maha ....",
+      "pilihan": {
+        "A": "Pendendam",
+        "B": "Kasar",
+        "C": "Pengampun",
+        "D": "Lupa"
+      },
+      "kunci": "C",
+      "pembahasan": "Allah selalu mengampuni hamba yang bertaubat sungguh-sungguh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg05",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Jika tidak sengaja mematahkan pensil teman, kita harus ....",
+      "pilihan": {
+        "A": "menyalahkan orang lain",
+        "B": "lari keluar kelas",
+        "C": "jujur mengakui dan minta maaf",
+        "D": "berbohong"
+      },
+      "kunci": "C",
+      "pembahasan": "Berani mengakui salah adalah teladan Nabi Adam a.s.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg06",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Orang yang bertaubat berjanji untuk ....",
+      "pilihan": {
+        "A": "mengulangi besok lagi",
+        "B": "lebih nakal",
+        "C": "tetap berbohong",
+        "D": "tidak mengulangi kesalahan"
+      },
+      "kunci": "D",
+      "pembahasan": "Syarat taubat yang benar adalah berusaha memperbaiki diri.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg07",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Jika teman meminta maaf dengan tulus, sikap kita adalah ....",
+      "pilihan": {
+        "A": "tidak mau bicara selamanya",
+        "B": "memarahinya terus",
+        "C": "memaafkannya",
+        "D": "membalas memukul"
+      },
+      "kunci": "C",
+      "pembahasan": "Saling memaafkan membuat hati tenang dan damai.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg08",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Arti \"Astaghfirullah\" adalah aku mohon ... kepada Allah ....",
+      "pilihan": {
+        "A": "uang",
+        "B": "ampun",
+        "C": "mainan",
+        "D": "liburan"
+      },
+      "kunci": "B",
+      "pembahasan": "Istigfar memohon ampunan dosa kepada Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg09",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Nabi Adam a.s. dan Hawa dipertemukan kembali di ....",
+      "pilihan": {
+        "A": "Jakarta",
+        "B": "Sidoarjo",
+        "C": "Padang Arafah",
+        "D": "Mesir"
+      },
+      "kunci": "C",
+      "pembahasan": "Bukit Jabal Rahmah di Padang Arafah dikenal dalam kisah pertemuan mereka.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg10",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Beda sikap Nabi Adam dan iblis saat salah: Nabi Adam bertaubat, sedangkan iblis ....",
+      "pilihan": {
+        "A": "ikut minta maaf",
+        "B": "menjadi baik",
+        "C": "menangis menyesal",
+        "D": "tetap sombong"
+      },
+      "kunci": "D",
+      "pembahasan": "Iblis sombong dan menolak mengakui kesalahannya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg11",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Syarat pertama agar hati mau meminta maaf adalah rasa ....",
+      "pilihan": {
+        "A": "malas",
+        "B": "iri hati",
+        "C": "sombong",
+        "D": "jujur dan rendah hati"
+      },
+      "kunci": "D",
+      "pembahasan": "Orang rendah hati tidak malu mengakui kesalahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg12",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Jika tidak sengaja menumpahkan air minum di rumah, kita ucapkan ....",
+      "pilihan": {
+        "A": "Kenapa gelasnya di sini?",
+        "B": "Biarin saja",
+        "C": "Bukan aku!",
+        "D": "Maaf Bu, aku bantu mengelap"
+      },
+      "kunci": "D",
+      "pembahasan": "Meminta maaf disertai tanggung jawab sangat terpuji.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b10-s2-pg13",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Doa Nabi Adam memohon ampun diawali dengan kata ....",
+      "pilihan": {
+        "A": "Tabbat yada",
+        "B": "Rabbana zalamna anfusana",
+        "C": "Inna a’taina",
+        "D": "Qul huwallahu"
+      },
+      "kunci": "B",
+      "pembahasan": "Rabbana zalamna anfusana artinya Ya Tuhan kami, kami telah menzalimi diri sendiri.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg14",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Menyalahkan adik padahal kita yang salah adalah sikap ....",
+      "pilihan": {
+        "A": "tidak jujur dan tercela",
+        "B": "saleh",
+        "C": "hebat",
+        "D": "pemberani"
+      },
+      "kunci": "A",
+      "pembahasan": "Anak saleh selalu berani berkata jujur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg15",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Berapa kali kita boleh membaca istigfar dalam sehari?",
+      "pilihan": {
+        "A": "setahun sekali",
+        "B": "tidak perlu",
+        "C": "sebanyak-banyaknya kapan saja",
+        "D": "satu kali seumur hidup"
+      },
+      "kunci": "C",
+      "pembahasan": "Nabi Muhammad saw. pun rutin beristigfar setiap hari.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg16",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Hati orang yang sudah dimaafkan akan terasa ....",
+      "pilihan": {
+        "A": "semakin marah",
+        "B": "lega dan tenang",
+        "C": "gelisah terus",
+        "D": "sakit perut"
+      },
+      "kunci": "B",
+      "pembahasan": "Minta maaf menghapus rasa bersalah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg17",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Jika lupa mengerjakan salat Asar lalu baru ingat, kita ....",
+      "pilihan": {
+        "A": "tidak salat lagi",
+        "B": "menertawakannya",
+        "C": "membiarkannya",
+        "D": "segera salat dan beristigfar"
+      },
+      "kunci": "D",
+      "pembahasan": "Segera kerjakan dan mohon ampun atas kelalaian.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg18",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Anak yang berani mengakui kesalahan disebut anak yang ....",
+      "pilihan": {
+        "A": "kesatria dan jujur",
+        "B": "lemah",
+        "C": "nakal",
+        "D": "penakut"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengakui salah butuh keberanian dan kejujuran.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b10-s2-pg19",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Saat bertengkar kecil dengan teman di kelas 1, sebaiknya ....",
+      "pilihan": {
+        "A": "terus bermusuhan",
+        "B": "segera berdamai dan bersalaman",
+        "C": "saling mengejek",
+        "D": "mengajak teman lain memusuhi"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdamai membuat kelas kembali ceria.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b10-s2-pg20",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Pelajaran terbesar dari kisah Nabi Adam a.s. adalah ....",
+      "pilihan": {
+        "A": "jauhi sombong dan segera bertaubat",
+        "B": "tidak usah belajar",
+        "C": "boleh melanggar aturan",
+        "D": "takut mengakui salah"
+      },
+      "kunci": "A",
+      "pembahasan": "Menjauhi sifat sombong dan segera bertaubat adalah akhlak mulia.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b10-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Keteladanan Nabi Adam a.s. (Bertaubat)",
+      "soal": "Tuliskan kembali pengertian tentang \"Keteladanan Nabi Adam a.s. (Bertaubat)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Taubat adalah menyesali kesalahan, memohon ampun kepada Allah Swt., dan berjanji tidak mengulanginya lagi.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Keteladanan Nabi Adam a.s. (Bertaubat)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Keteladanan Nabi Adam a.s. (Bertaubat)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Nabi Adam a.s. segera mengakui salah dan berdoa memohon ampun kepada Allah. 2) Membaca \"Astaghfirullahal ‘azim\" saat berbuat salah.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Keteladanan Nabi Adam a.s. (Bertaubat)\"!",
+      "skor": 12,
+      "kunci": "1) Taubat artinya memohon ampun kepada Allah atas kesalahan. 2) Nabi Adam a.s. berani mengakui kesalahan dan bertaubat.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Taubat\"!",
+      "skor": 8,
+      "kunci": "Taubat artinya memohon ampun kepada allah dan tidak mengulangi salah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Istigfar\"!",
+      "skor": 8,
+      "kunci": "Istigfar artinya ucapan memohon ampun (astaghfirullah).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Memaafkan\"!",
+      "skor": 10,
+      "kunci": "Kita harus mudah memaafkan teman.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Allah Maha Pengampun, menerima taubat Nabi Adam a\"!",
+      "skor": 10,
+      "kunci": "Allah Maha Pengampun, menerima taubat Nabi Adam a.s.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b10-s2-ur08",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Lengkapi dengan jawaban singkat: Setelah sadar berbuat salah, Nabi Adam a.s. segera ____",
+      "skor": 8,
+      "kunci": "bertaubat memohon ampun",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b10-s2-ur09",
+      "indikator": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+      "soal": "Jawablah dengan singkat dan jelas: Allah menerima taubat Nabi Adam karena Allah Maha ____",
+      "skor": 10,
+      "kunci": "Pengampun",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b10-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Keteladanan Nabi Adam a.s. (Bertaubat)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Tidak menyalahkan teman atas kesalahan kita sendiri.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

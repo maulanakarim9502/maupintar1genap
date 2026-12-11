@@ -1,0 +1,551 @@
+{
+  "id": "seni-bab7-sub2",
+  "mapelId": "seni",
+  "mapel": "Seni Budaya (Seni Rupa)",
+  "babNo": 7,
+  "babJudul": "Warna dan Ekspresi",
+  "subBabNo": 2,
+  "subBabJudul": "Menggambar Suasana di Sidoarjo",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Mengalami & Menciptakan: Mengenal warna primer (merah, kuning, biru), campuran warna sekunder, serta menggambar ekspresif suasana sekitar."
+  ],
+  "atp": [
+    "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas I (Dewi Miranti Amri & Rizki Raindriati)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 15+ & Eksplorasi Warna Fase A, Semester Genap",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Ekspresi",
+      "arti": "Ungkapan perasaan (senang, ceria, kagum)",
+      "contohKalimat": "Wajah anak pada gambar tampak ceria."
+    },
+    {
+      "istilah": "Garis lengkung",
+      "arti": "Garis yang tidak lurus, seperti awan/ombak",
+      "contohKalimat": "Awan digambar memakai garis lengkung."
+    },
+    {
+      "istilah": "Garis zig-zag",
+      "arti": "Garis patah-patah seperti gunung/petir",
+      "contohKalimat": "Rumput tajam digambar garis zig-zag."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Tempat apa di Sidoarjo yang ingin kamu gambar hari ini?",
+    "Garis apa yang dipakai untuk menggambar ombak air sungai?"
+  ],
+  "pengertian": "Menggambar ekspresi adalah menuangkan ide, perasaan, dan pengalaman kita menjadi gambar indah memakai garis, bentuk, dan warna.",
+  "contoh": [
+    "Menggambar suasana sawah hijau dan Sungai Porong.",
+    "Menggambar tambak ikan bandeng di Sidoarjo.",
+    "Menggambar bangunan Candi Pari dengan warna merah bata.",
+    "Menggambar kegiatan bermain bersama teman di halaman sekolah."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+        "Ayo pikirkan sejenak: Tempat apa di Sidoarjo yang ingin kamu gambar hari ini? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Menggambar Suasana di Sidoarjo! Menggambar ekspresi adalah menuangkan ide, perasaan, dan pengalaman kita menjadi gambar indah memakai garis, bentuk, dan warna.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Menggambar suasana sawah hijau dan Sungai Porong.",
+        "Menggambar tambak ikan bandeng di Sidoarjo.",
+        "Menggambar bangunan Candi Pari dengan warna merah bata.",
+        "Menggambar kegiatan bermain bersama teman di halaman sekolah."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Jenis Garis untuk Menggambar)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Seni Rupa sub bab Menggambar Suasana di Sidoarjo. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Jenis Garis untuk Menggambar",
+        "headers": [
+          "Jenis Garis",
+          "Cocok Menggambar"
+        ],
+        "rows": [
+          [
+            "Garis lurus tegak/datar",
+            "Dinding rumah, pagar, tiang bendera, Candi Pari"
+          ],
+          [
+            "Garis lengkung",
+            "Awan, pelangi, bukit, tubuh ikan bandeng"
+          ],
+          [
+            "Garis bergelombang",
+            "Air Sungai Porong, kolam tambak"
+          ],
+          [
+            "Garis zig-zag",
+            "Rumput, daun tajam, puncak gunung"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Menggambar Suasana di Sidoarjo\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Unsur dasar gambar: titik, garis, bentuk, dan warna.",
+    "Jenis garis: lurus, lengkung, bergelombang, zig-zag, dan spiral.",
+    "Gambar suasana siang memakai warna cerah (langit biru, matahari kuning).",
+    "Gambar suasana malam memakai warna gelap (langit biru tua, bulan, bintang).",
+    "Saat mewarnai, arah goresan rapi dan tidak keluar garis."
+  ],
+  "tahukahKamu": "Garis tipis dengan pensil memudahkan kita menghapus jika ada bagian gambar yang ingin diperbaiki!",
+  "rangkuman": [
+    "Menggambar ekspresi adalah menuangkan ide, perasaan, dan pengalaman kita menjadi gambar indah memakai garis, bentuk, dan warna.",
+    "Unsur dasar gambar: titik, garis, bentuk, dan warna.",
+    "Jenis garis: lurus, lengkung, bergelombang, zig-zag, dan spiral.",
+    "Gambar suasana siang memakai warna cerah (langit biru, matahari kuning)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Inspirasi gambar suasana alam Sidoarjo–Porong yang cerah dan indah (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Menggambar Suasana di Sidoarjo untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, sunny East Java rural scenery with rice terraces, river, temple, pond and happy children, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 7, tentang Menggambar Suasana di Sidoarjo. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/seni/bab-7-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "seni-b7-s2-pg01",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Menggambar sesuai ide, perasaan, dan pengalaman sendiri disebut menggambar ....",
+      "pilihan": {
+        "A": "ekspresi",
+        "B": "menjiplak buku",
+        "C": "mengetik",
+        "D": "fotokopi"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar ekspresi melatih imajinasi anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg02",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Garis yang cocok untuk menggambar aliran air Sungai Porong adalah garis ....",
+      "pilihan": {
+        "A": "titik satu",
+        "B": "lurus kaku",
+        "C": "kotak",
+        "D": "bergelombang"
+      },
+      "kunci": "D",
+      "pembahasan": "Air mengalir tampak alami dengan garis bergelombang.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg03",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Garis yang cocok untuk menggambar awan dan pelangi adalah garis ....",
+      "pilihan": {
+        "A": "lengkung",
+        "B": "zig-zag tajam",
+        "C": "patah-patah",
+        "D": "tegak lurus"
+      },
+      "kunci": "A",
+      "pembahasan": "Awan berbentuk gumpalan garis lengkung lembut.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg04",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Garis yang cocok untuk menggambar dinding rumah dan pagar adalah garis ....",
+      "pilihan": {
+        "A": "lingkaran",
+        "B": "lurus",
+        "C": "spiral",
+        "D": "acak"
+      },
+      "kunci": "B",
+      "pembahasan": "Bangunan berdiri tegak memakai garis lurus.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg05",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Garis patah-patah naik turun seperti huruf W atau M disebut garis ....",
+      "pilihan": {
+        "A": "zig-zag",
+        "B": "lengkung",
+        "C": "mendatar",
+        "D": "spiral"
+      },
+      "kunci": "A",
+      "pembahasan": "Garis zig-zag cocok untuk rumput atau petir.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg06",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Warna langit yang cocok untuk gambar suasana SIANG cerah adalah ....",
+      "pilihan": {
+        "A": "merah tua",
+        "B": "hitam pekat",
+        "C": "biru muda dan awan putih",
+        "D": "cokelat lumpur"
+      },
+      "kunci": "C",
+      "pembahasan": "Siang cerah identik dengan langit biru dan matahari kuning.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg07",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Benda langit yang biasa digambar pada suasana MALAM adalah ....",
+      "pilihan": {
+        "A": "matahari terik",
+        "B": "bulan dan bintang",
+        "C": "awan kuning",
+        "D": "pelangi siang"
+      },
+      "kunci": "B",
+      "pembahasan": "Bulan dan bintang tampak di malam hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg08",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Saat membuat sketsa awal dengan pensil, sebaiknya ditekan secara ....",
+      "pilihan": {
+        "A": "pakai spidol hitam tebal",
+        "B": "sangat keras sampai robek",
+        "C": "tipis dan ringan",
+        "D": "pakai cat minyak"
+      },
+      "kunci": "C",
+      "pembahasan": "Garis tipis mudah dihapus jika salah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg09",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Agar hasil mewarnai tampak indah dan rapi, kita mewarnai dengan ....",
+      "pilihan": {
+        "A": "banyak lubang kosong",
+        "B": "keluar kertas",
+        "C": "asal coret tipis",
+        "D": "penuh dan tidak keluar garis"
+      },
+      "kunci": "D",
+      "pembahasan": "Mewarnai rata searah membuat gambar rapi.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg10",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Jika menggambar wajah anak yang sedang SENANG, bentuk mulutnya melengkung ke ....",
+      "pilihan": {
+        "A": "tertutup rapat marah",
+        "B": "miring sedih",
+        "C": "atas (tersenyum)",
+        "D": "bawah (cemberut)"
+      },
+      "kunci": "C",
+      "pembahasan": "Senyum menunjukkan ekspresi gembira.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg11",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Jika menggambar tambak di Sidoarjo, hewan yang digambar di kolam adalah ....",
+      "pilihan": {
+        "A": "jerapah",
+        "B": "ikan bandeng dan udang",
+        "C": "singa dan gajah",
+        "D": "paus dan beruang kutub"
+      },
+      "kunci": "B",
+      "pembahasan": "Tambak Sidoarjo terkenal dengan ikan bandeng dan udang.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg12",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Unsur seni rupa yang paling kecil adalah ....",
+      "pilihan": {
+        "A": "bingkai",
+        "B": "buku",
+        "C": "titik",
+        "D": "gunung"
+      },
+      "kunci": "C",
+      "pembahasan": "Gabungan banyak titik membentuk garis.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s2-pg13",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Warna yang cocok untuk mewarnai sawah padi yang masih muda adalah ....",
+      "pilihan": {
+        "A": "ungu",
+        "B": "hijau cerah",
+        "C": "merah",
+        "D": "hitam"
+      },
+      "kunci": "B",
+      "pembahasan": "Padi muda berwarna hijau segar.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s2-pg14",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Warna padi di sawah yang sudah siap dipanen adalah ....",
+      "pilihan": {
+        "A": "kuning keemasan",
+        "B": "ungu",
+        "C": "merah muda",
+        "D": "biru tua"
+      },
+      "kunci": "A",
+      "pembahasan": "Padi matang menguning.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s2-pg15",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Untuk menghapus garis pensil yang salah, kita gunakan ....",
+      "pilihan": {
+        "A": "penggaris",
+        "B": "penghapus karet bersih",
+        "C": "air ludah",
+        "D": "gunting"
+      },
+      "kunci": "B",
+      "pembahasan": "Gosok pelan agar kertas gambar tidak robek.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s2-pg16",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Bentuk dasar untuk menggambar matahari dan roda sepeda adalah ....",
+      "pilihan": {
+        "A": "persegi panjang",
+        "B": "zig-zag",
+        "C": "segitiga",
+        "D": "lingkaran"
+      },
+      "kunci": "D",
+      "pembahasan": "Matahari digambar lingkaran dengan garis sinar.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s2-pg17",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Benda yang terlihat JAUH pada gambar pemandangan digambar lebih ....",
+      "pilihan": {
+        "A": "keluar kertas",
+        "B": "sangat raksasa",
+        "C": "tebal sekali",
+        "D": "kecil"
+      },
+      "kunci": "D",
+      "pembahasan": "Di alam, benda jauh tampak lebih kecil.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s2-pg18",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Benda yang berada DEKAT dengan kita digambar lebih ....",
+      "pilihan": {
+        "A": "kecil sekali",
+        "B": "titik saja",
+        "C": "besar",
+        "D": "hilang"
+      },
+      "kunci": "C",
+      "pembahasan": "Benda dekat tampak lebih besar dan jelas.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s2-pg19",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Garis yang melingkar seperti cangkang siput disebut garis ....",
+      "pilihan": {
+        "A": "datar",
+        "B": "lurus",
+        "C": "zig-zag",
+        "D": "spiral"
+      },
+      "kunci": "D",
+      "pembahasan": "Cangkang siput berbentuk lengkung spiral.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-b7-s2-pg20",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Jika gambar teman berbeda gaya dengan gambar kita, sikap kita adalah ....",
+      "pilihan": {
+        "A": "saling memuji dan menghargai",
+        "B": "mengejeknya jelek",
+        "C": "mencoret gambarnya",
+        "D": "merobeknya"
+      },
+      "kunci": "A",
+      "pembahasan": "Setiap anak punya kreativitas unik.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-b7-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Menggambar Suasana di Sidoarjo",
+      "soal": "Tuliskan kembali pengertian tentang \"Menggambar Suasana di Sidoarjo\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Menggambar ekspresi adalah menuangkan ide, perasaan, dan pengalaman kita menjadi gambar indah memakai garis, bentuk, dan warna.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Menggambar Suasana di Sidoarjo",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Menggambar Suasana di Sidoarjo\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Menggambar suasana sawah hijau dan Sungai Porong. 2) Menggambar tambak ikan bandeng di Sidoarjo.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Menggambar Suasana di Sidoarjo\"!",
+      "skor": 12,
+      "kunci": "1) Unsur dasar gambar: titik, garis, bentuk, dan warna. 2) Jenis garis: lurus, lengkung, bergelombang, zig-zag, dan spiral.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Ekspresi\"!",
+      "skor": 8,
+      "kunci": "Ekspresi artinya ungkapan perasaan (senang, ceria, kagum).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Garis lengkung\"!",
+      "skor": 8,
+      "kunci": "Garis lengkung artinya garis yang tidak lurus, seperti awan/ombak.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Garis zig-zag\"!",
+      "skor": 10,
+      "kunci": "Rumput tajam digambar garis zig-zag.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Gambar suasana siang memakai warna cerah (langit biru, matahari kuning)\"!",
+      "skor": 10,
+      "kunci": "Gambar suasana siang memakai warna cerah (langit biru, matahari kuning).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s2-ur08",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Lengkapi dengan jawaban singkat: Menggambar sesuai ide, perasaan, dan pengalaman sendiri disebut menggambar ____",
+      "skor": 8,
+      "kunci": "ekspresi",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b7-s2-ur09",
+      "indikator": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+      "soal": "Jawablah dengan singkat dan jelas: Garis yang cocok untuk menggambar dinding rumah dan pagar adalah garis ____",
+      "skor": 10,
+      "kunci": "lurus",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b7-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Menggambar Suasana di Sidoarjo\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Menggambar kegiatan bermain bersama teman di halaman sekolah.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

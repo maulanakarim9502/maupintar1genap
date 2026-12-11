@@ -1,0 +1,556 @@
+{
+  "id": "bjawa-bab4-sub2",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 4,
+  "babJudul": "Kulawargaku (Keluargaku)",
+  "subBabNo": 2,
+  "subBabJudul": "Ukara Prentah lan Ukara Panjaluk",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Mengenal kosakata anggota keluarga, unggah-ungguh basa ngoko–krama sederhana, serta memahami ukara prentah (perintah) dan ukara panjaluk (permintaan)."
+  ],
+  "atp": [
+    "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 4, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Ukara prentah",
+      "arti": "Kalimat perintah / suruhan",
+      "contohKalimat": "Sapinen latar omah kuwi!"
+    },
+    {
+      "istilah": "Ukara panjaluk",
+      "arti": "Kalimat permintaan tolong yang sopan",
+      "contohKalimat": "Tulung siramna kembang ing ngarep!"
+    },
+    {
+      "istilah": "Tulung / Nyuwun",
+      "arti": "Tolong / mohon (kata sopan permintaan)",
+      "contohKalimat": "Nyuwun pangapunten lan nyuwun tulung."
+    },
+    {
+      "istilah": "Aja",
+      "arti": "Jangan (larangan)",
+      "contohKalimat": "Aja lali sinau saben bengi!"
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Endi sing luwih alus yen njaluk bantuan kanca: \"Jupukna!\" apa \"Tulung jupukna!\"?",
+    "Tanda waca apa sing dienggo ing pungkasane ukara prentah?"
+  ],
+  "pengertian": "Ukara prentah yaiku ukara sing isine kongkonan (perintah) supaya wong liya nindakake pakaryan, biasane dipungkasi tanda seru (!). Ukara panjaluk yaiku ukara sing isine njaluk tulung kanthi alus lan sopan.",
+  "contoh": [
+    "Ukara prentah: Tutupen lawange! / Resikana mejamu! / Buwangen uwuh ing kranjang!",
+    "Ukara prentah larangan: Aja rame-rame ing kelas! / Aja mbuwang sampah ing kali!",
+    "Ukara panjaluk (sopan): Tulung jupukna buku kuwi! / Nyuwun tulung, Mbak, bukakna lawang!",
+    "Wangsulan sopan yen dijaluki tulung: Inggih, siap! / Mangga, takrewangi!"
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+        "Ayo pikirkan sejenak: Endi sing luwih alus yen njaluk bantuan kanca: \"Jupukna!\" apa \"Tulung jupukna!\"? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Ukara Prentah lan Ukara Panjaluk! Ukara prentah yaiku ukara sing isine kongkonan (perintah) supaya wong liya nindakake pakaryan, biasane dipungkasi tanda seru (!). Ukara panjaluk yaiku ukara sing isine njaluk tulung kanthi alus lan sopan.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Ukara prentah: Tutupen lawange! / Resikana mejamu! / Buwangen uwuh ing kranjang!",
+        "Ukara prentah larangan: Aja rame-rame ing kelas! / Aja mbuwang sampah ing kali!",
+        "Ukara panjaluk (sopan): Tulung jupukna buku kuwi! / Nyuwun tulung, Mbak, bukakna lawang!",
+        "Wangsulan sopan yen dijaluki tulung: Inggih, siap! / Mangga, takrewangi!"
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Bedane Ukara Prentah lan Ukara Panjaluk)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Ukara Prentah lan Ukara Panjaluk. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Bedane Ukara Prentah lan Ukara Panjaluk",
+        "headers": [
+          "Jenis Ukara",
+          "Ciri-ciri",
+          "Tuladha Ukara"
+        ],
+        "rows": [
+          [
+            "Ukara Prentah (Perintah)",
+            "Kongkonan langsung, akhiran -en / -a / -na, tanda seru (!)",
+            "Tutupen jendhelane! / Sinaua sing sregep!"
+          ],
+          [
+            "Ukara Prentah Larangan",
+            "Nganggo tembung \"Aja...\" (jangan)",
+            "Aja nyoret tembok sekolah!"
+          ],
+          [
+            "Ukara Panjaluk (Permintaan)",
+            "Nganggo tembung alus \"Tulung / Nyuwun tulung / Nyuwun\"",
+            "Tulung jupukna potelotku, Lan!"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Ukara Prentah lan Ukara Panjaluk\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Ukara prentah = kalimat perintah (kongkonan) supaya nindakake pakaryan.",
+    "Ukara prentah dipungkasi nganggo tanda seru (!).",
+    "Tembung \"Aja\" tegese jangan (kanggo ukara larangan).",
+    "Ukara panjaluk = kalimat permintaan nganggo tembung sopan: Tulung / Nyuwun tulung.",
+    "Marang wong tuwa lan guru nggunakake tembung \"Nyuwun tulung\" utawa \"Nyuwun sewu\"."
+  ],
+  "tahukahKamu": "Senajan aweh prentah marang adhik utawa kanca, luwih apik nganggo tembung \"tulung\" lan swara alus supaya ora gawe lara ati!",
+  "rangkuman": [
+    "Ukara prentah yaiku ukara sing isine kongkonan (perintah) supaya wong liya nindakake pakaryan, biasane dipungkasi tanda seru (!). Ukara panjaluk yaiku ukara sing isine njaluk tulung kanthi alus lan sopan.",
+    "Ukara prentah = kalimat perintah (kongkonan) supaya nindakake pakaryan.",
+    "Ukara prentah dipungkasi nganggo tanda seru (!).",
+    "Tembung \"Aja\" tegese jangan (kanggo ukara larangan)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Ngucapake panjaluk lan prentah kanthi sopan karo kanca lan kulawarga (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Ukara Prentah lan Ukara Panjaluk untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, polite Indonesian elementary kids sharing classroom items and helping kindly, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 4, tentang Ukara Prentah lan Ukara Panjaluk. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-4-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b4-s2-pg01",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Ukara sing isine kongkonan (perintah) marang wong liya diarani ....",
+      "pilihan": {
+        "A": "ukara prentah",
+        "B": "tembang dolanan",
+        "C": "ukara pitakon",
+        "D": "ukara crita"
+      },
+      "kunci": "A",
+      "pembahasan": "Ukara prentah tegese kalimat perintah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg02",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Ukara sing isine njaluk tulung kanthi alus lan sopan diarani ....",
+      "pilihan": {
+        "A": "ukara pitakon",
+        "B": "ukara sesanti",
+        "C": "ukara panjaluk",
+        "D": "ukara pawarta"
+      },
+      "kunci": "C",
+      "pembahasan": "Ukara panjaluk tegese kalimat permintaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg03",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tanda waca ing pungkasan ukara prentah yaiku tanda ....",
+      "pilihan": {
+        "A": "koma (,)",
+        "B": "titik (.)",
+        "C": "seru (!)",
+        "D": "pitakon (?)"
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat perintah diakhiri tanda seru (!).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg04",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung sing dadi ciri ukara panjaluk marang kanca yaiku ....",
+      "pilihan": {
+        "A": "lunga",
+        "B": "tulung",
+        "C": "awas",
+        "D": "cepet"
+      },
+      "kunci": "B",
+      "pembahasan": "Tulung gawe ukara panjaluk luwih alus lan sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg05",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Yen njaluk tulung marang Ibu utawa Bu Guru, luwih sopan nganggo tembung ....",
+      "pilihan": {
+        "A": "kudu gelem",
+        "B": "nyuwun tulung",
+        "C": "hei cepet",
+        "D": "jupukna saiki"
+      },
+      "kunci": "B",
+      "pembahasan": "Nyuwun tulung iku basa krama alus.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg06",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung \"aja\" ing ukara \"Aja rame ing kelas!\" tegese ....",
+      "pilihan": {
+        "A": "silakan",
+        "B": "harus",
+        "C": "ayo",
+        "D": "jangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Aja = jangan (kalimat larangan).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg07",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tuladha ukara PANJALUK sing sopan yaiku ....",
+      "pilihan": {
+        "A": "Kowe kudu nulis cepet!",
+        "B": "Minggir kabeh saiki!",
+        "C": "Tulung jupukna buku iku, Dik!",
+        "D": "Aja cedhak-cedhak!"
+      },
+      "kunci": "C",
+      "pembahasan": "Nganggo tembung tulung kanthi sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg08",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tuladha ukara PRENTAH kanggo njaga karesikan yaiku ....",
+      "pilihan": {
+        "A": "Sapa jenengmu?",
+        "B": "Omahku ana ing Porong.",
+        "C": "Buwangen uwuh ing panggonane!",
+        "D": "Ibu mundhut pelem."
+      },
+      "kunci": "C",
+      "pembahasan": "Buwangen akhiran -en mujudake prentah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg09",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Genepi ukara: \"... resikana papan tulise, Raka!\" (luwih sopan) ....",
+      "pilihan": {
+        "A": "Awas",
+        "B": "Heh",
+        "C": "Tulung",
+        "D": "Ora"
+      },
+      "kunci": "C",
+      "pembahasan": "Tulung gawe panyuwun dadi sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg10",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Genepi ukara larangan: \"... mbuwang sampah menyang Kali Porong!\" ....",
+      "pilihan": {
+        "A": "Mangga",
+        "B": "Ayo",
+        "C": "Matur",
+        "D": "Aja"
+      },
+      "kunci": "D",
+      "pembahasan": "Aja = jangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg11",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung \"tutupen\" ing ukara \"Tutupen lawange!\" tegese ....",
+      "pilihan": {
+        "A": "tutuplah",
+        "B": "lihatlah",
+        "C": "sapulah",
+        "D": "bukalah"
+      },
+      "kunci": "A",
+      "pembahasan": "Tutup + -en = tutuplah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg12",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung \"resikana\" ing ukara \"Resikana mejamu!\" tegese ....",
+      "pilihan": {
+        "A": "pindahlah",
+        "B": "tutuplah",
+        "C": "kotori",
+        "D": "bersihkanlah"
+      },
+      "kunci": "D",
+      "pembahasan": "Resik + -ana = bersihkanlah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s2-pg13",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung \"sinaua\" ing ukara \"Sinaua sing sregep!\" tegese ....",
+      "pilihan": {
+        "A": "tidurlah",
+        "B": "belajarlah",
+        "C": "berlarilah",
+        "D": "mainlah"
+      },
+      "kunci": "B",
+      "pembahasan": "Sinau + -a = belajarlah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s2-pg14",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Yen kanca nyuwun tulung njupukake penghapus sing tiba, sikap kita ....",
+      "pilihan": {
+        "A": "nesu-nesu",
+        "B": "gelem mbantu kanthi seneng",
+        "C": "menolak lan ngguyu",
+        "D": "ngalih adoh"
+      },
+      "kunci": "B",
+      "pembahasan": "Mbantu kanca gawe paseduluran tambah raket.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s2-pg15",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Ukara \"Nyuwun sewu, Bu, kula badhe menyang kamar mandi.\" nuduhake sikap ....",
+      "pilihan": {
+        "A": "sopan lan njaluk izin",
+        "B": "nesu",
+        "C": "kesed",
+        "D": "pamer"
+      },
+      "kunci": "A",
+      "pembahasan": "Njaluk izin menyang guru kudu sopan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s2-pg16",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung \"jupukna\" tegese ....",
+      "pilihan": {
+        "A": "tuliskan",
+        "B": "buangkan",
+        "C": "simpanlah",
+        "D": "ambilkan"
+      },
+      "kunci": "D",
+      "pembahasan": "Jupuk = ambil; jupukna = ambilkan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s2-pg17",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Tembung \"wacanen\" tegese ....",
+      "pilihan": {
+        "A": "tulislah",
+        "B": "gambarlah",
+        "C": "dengarkanlah",
+        "D": "bacalah"
+      },
+      "kunci": "D",
+      "pembahasan": "Waca = baca; wacanen = bacalah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s2-pg18",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Ing ngisor iki sing BUKAN ukara prentah yaiku ....",
+      "pilihan": {
+        "A": "Siti tuku roti ing pasar.",
+        "B": "Aja bengok-bengok!",
+        "C": "Sapinen latar kuwi!",
+        "D": "Bukaken bukumu!"
+      },
+      "kunci": "A",
+      "pembahasan": "Siti tuku roti iku ukara crita (kalimat berita).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s2-pg19",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Nalika ngucapake ukara prentah utawa panjaluk, swarane becike ....",
+      "pilihan": {
+        "A": "bengok-bengok banter",
+        "B": "alus, cetha, lan ora mbentak",
+        "C": "nesu banget",
+        "D": "cepet ora cetha"
+      },
+      "kunci": "B",
+      "pembahasan": "Swara alus nuduhake bocah sing duwe tata krama.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b4-s2-pg20",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Yen wis ditulungi kanca, aja lali ngucapake ....",
+      "pilihan": {
+        "A": "matur nuwun",
+        "B": "sugeng enjang",
+        "C": "nuwun sewu",
+        "D": "aja"
+      },
+      "kunci": "A",
+      "pembahasan": "Matur nuwun = terima kasih.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b4-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Ukara Prentah lan Ukara Panjaluk",
+      "soal": "Tuliskan kembali pengertian tentang \"Ukara Prentah lan Ukara Panjaluk\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Ukara prentah yaiku ukara sing isine kongkonan (perintah) supaya wong liya nindakake pakaryan, biasane dipungkasi tanda seru (!). Ukara panjaluk yaiku ukara sing isine njaluk tulung kanthi alus lan sopan.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Ukara Prentah lan Ukara Panjaluk",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Ukara Prentah lan Ukara Panjaluk\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Ukara prentah: Tutupen lawange! / Resikana mejamu! / Buwangen uwuh ing kranjang! 2) Ukara prentah larangan: Aja rame-rame ing kelas! / Aja mbuwang sampah ing kali!",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Ukara Prentah lan Ukara Panjaluk\"!",
+      "skor": 12,
+      "kunci": "1) Ukara prentah = kalimat perintah (kongkonan) supaya nindakake pakaryan. 2) Ukara prentah dipungkasi nganggo tanda seru (!).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Ukara prentah\"!",
+      "skor": 8,
+      "kunci": "Ukara prentah artinya kalimat perintah / suruhan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Ukara panjaluk\"!",
+      "skor": 8,
+      "kunci": "Ukara panjaluk artinya kalimat permintaan tolong yang sopan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tulung / Nyuwun\"!",
+      "skor": 10,
+      "kunci": "Nyuwun pangapunten lan nyuwun tulung.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Tembung \"Aja\" tegese jangan (kanggo ukara larangan)\"!",
+      "skor": 10,
+      "kunci": "Tembung \"Aja\" tegese jangan (kanggo ukara larangan).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s2-ur08",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Lengkapi dengan jawaban singkat: Ukara sing isine kongkonan (perintah) marang wong liya diarani ____",
+      "skor": 8,
+      "kunci": "ukara prentah",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b4-s2-ur09",
+      "indikator": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+      "soal": "Jawablah dengan singkat dan jelas: Tembung sing dadi ciri ukara panjaluk marang kanca yaiku ____",
+      "skor": 10,
+      "kunci": "tulung",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b4-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Ukara Prentah lan Ukara Panjaluk\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Wangsulan sopan yen dijaluki tulung: Inggih, siap! / Mangga, takrewangi!",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

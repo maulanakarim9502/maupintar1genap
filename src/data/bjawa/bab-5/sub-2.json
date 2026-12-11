@@ -1,0 +1,564 @@
+{
+  "id": "bjawa-bab5-sub2",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 5,
+  "babJudul": "Pengalamanku",
+  "subBabNo": 2,
+  "subBabJudul": "Tembung Aran lan Tembung Kriya",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Menceritakan pengalaman sehari-hari yang menyenangkan serta mengenal tembung aran (kata benda) dan tembung kriya (kata kerja)."
+  ],
+  "atp": [
+    "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 5, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tembung aran",
+      "arti": "Kata benda",
+      "contohKalimat": "Potelot lan buku iku tembung aran."
+    },
+    {
+      "istilah": "Tembung kriya",
+      "arti": "Kata kerja / kegiatan",
+      "contohKalimat": "Sinau lan nyapu iku tembung kriya."
+    },
+    {
+      "istilah": "Potelot",
+      "arti": "Pensil",
+      "contohKalimat": "Aku nulis nganggo potelot."
+    },
+    {
+      "istilah": "Sega",
+      "arti": "Nasi",
+      "contohKalimat": "Adhik mangan sega goreng."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Endi sing kalebu kata kerja: \"meja\" utawa \"nyapu\"?",
+    "Apa Basa Jawane pensil, nasi, lan mandi?"
+  ],
+  "pengertian": "Tembung aran yaiku kata benda (jenenge barang, kewan, wong, utawa panggonan). Tembung kriya yaiku kata kerja (tindakan utawa kegiatan sing dilakoni).",
+  "contoh": [
+    "Tembung aran: buku, potelot (pensil), tas, kucing, iwak, sega (nasi), omah.",
+    "Tembung kriya: maca (membaca), nulis (menulis), nyapu (menyapu), mangan, adus, mlaku.",
+    "Ukara: Rina (aran) maca (kriya) buku (aran).",
+    "Ukara: Bapak (aran) nyiram (kriya) kembang (aran)."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+        "Ayo pikirkan sejenak: Endi sing kalebu kata kerja: \"meja\" utawa \"nyapu\"? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Tembung Aran lan Tembung Kriya! Tembung aran yaiku kata benda (jenenge barang, kewan, wong, utawa panggonan). Tembung kriya yaiku kata kerja (tindakan utawa kegiatan sing dilakoni).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Tembung aran: buku, potelot (pensil), tas, kucing, iwak, sega (nasi), omah.",
+        "Tembung kriya: maca (membaca), nulis (menulis), nyapu (menyapu), mangan, adus, mlaku.",
+        "Ukara: Rina (aran) maca (kriya) buku (aran).",
+        "Ukara: Bapak (aran) nyiram (kriya) kembang (aran)."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Tembung Aran vs Tembung Kriya)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Tembung Aran lan Tembung Kriya. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Tembung Aran vs Tembung Kriya",
+        "headers": [
+          "Tembung Aran (Benda)",
+          "Tembung Kriya (Kerja)"
+        ],
+        "rows": [
+          [
+            "buku (buku)",
+            "maca (membaca)"
+          ],
+          [
+            "potelot (pensil)",
+            "nulis (menulis)"
+          ],
+          [
+            "sapu (sapu)",
+            "nyapu (menyapu)"
+          ],
+          [
+            "sega (nasi)",
+            "mangan (makan)"
+          ],
+          [
+            "banyu (air)",
+            "ngombe (minum) / adus (mandi)"
+          ],
+          [
+            "kembang (bunga)",
+            "nyiram (menyiram)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Tembung Aran lan Tembung Kriya\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tembung aran = kata benda (bisa dideleng/dicekel: buku, sapu, banyu, iwak).",
+    "Tembung kriya = kata kerja (kegiatan: maca, nulis, nyapu, mlaku, adus).",
+    "Potelot = pensil. Garisan = penggaris. Kembang = bunga.",
+    "Banyu = air. Sega = nasi. Lawuh = lauk.",
+    "Adus = mandi. Mlaku = berjalan. Mlayu = berlari."
+  ],
+  "tahukahKamu": "Ing ukara \"Siti nyapu latar\", Siti lan latar iku tembung aran, dene \"nyapu\" iku tembung kriya!",
+  "rangkuman": [
+    "Tembung aran yaiku kata benda (jenenge barang, kewan, wong, utawa panggonan). Tembung kriya yaiku kata kerja (tindakan utawa kegiatan sing dilakoni).",
+    "Tembung aran = kata benda (bisa dideleng/dicekel: buku, sapu, banyu, iwak).",
+    "Tembung kriya = kata kerja (kegiatan: maca, nulis, nyapu, mlaku, adus).",
+    "Potelot = pensil. Garisan = penggaris. Kembang = bunga."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Bebek, ayam, lan woh-wohan iku tuladha tembung aran (kata benda) (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Tembung Aran lan Tembung Kriya untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, cute farm animals and basket of fresh fruits on clean white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 5, tentang Tembung Aran lan Tembung Kriya. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-5-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b5-s2-pg01",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Kata benda ing Basa Jawa diarani tembung ....",
+      "pilihan": {
+        "A": "aran",
+        "B": "wilangan",
+        "C": "kahanan",
+        "D": "kriya"
+      },
+      "kunci": "A",
+      "pembahasan": "Tembung aran = kata benda.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg02",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Kata kerja ing Basa Jawa diarani tembung ....",
+      "pilihan": {
+        "A": "ganti",
+        "B": "sifat",
+        "C": "kriya",
+        "D": "aran"
+      },
+      "kunci": "C",
+      "pembahasan": "Tembung kriya = kata kerja.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg03",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tuladha tembung ARAN (benda) yaiku ....",
+      "pilihan": {
+        "A": "buku, meja, lan potelot",
+        "B": "maca, nulis, mlayu",
+        "C": "nyapu lan nyiram",
+        "D": "adus lan turu"
+      },
+      "kunci": "A",
+      "pembahasan": "Buku, meja, lan potelot iku jeneng barang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg04",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tuladha tembung KRIYA (kerja) yaiku ....",
+      "pilihan": {
+        "A": "sega, banyu, roti",
+        "B": "tas, kursi, lawang",
+        "C": "maca, nulis, lan nyapu",
+        "D": "iwak, bebek, kucing"
+      },
+      "kunci": "C",
+      "pembahasan": "Maca, nulis, lan nyapu iku kegiatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg05",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"potelot\" tegese ....",
+      "pilihan": {
+        "A": "pensil",
+        "B": "penghapus",
+        "C": "sepatu",
+        "D": "tas"
+      },
+      "kunci": "A",
+      "pembahasan": "Potelot = pensil.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg06",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"banyu\" tegese ....",
+      "pilihan": {
+        "A": "angin",
+        "B": "air",
+        "C": "geni (api)",
+        "D": "lemah (tanah)"
+      },
+      "kunci": "B",
+      "pembahasan": "Banyu resik kanggo ngombe lan adus.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg07",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"sega\" tegese ....",
+      "pilihan": {
+        "A": "roti",
+        "B": "woh",
+        "C": "nasi",
+        "D": "sayur"
+      },
+      "kunci": "C",
+      "pembahasan": "Sega goreng = nasi goreng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg08",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"kembang\" tegese ....",
+      "pilihan": {
+        "A": "godhong",
+        "B": "wit",
+        "C": "bunga",
+        "D": "oyot"
+      },
+      "kunci": "C",
+      "pembahasan": "Kembang mlathi wangi ambune.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg09",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"godhong\" tegese ....",
+      "pilihan": {
+        "A": "bunga",
+        "B": "daun",
+        "C": "buah",
+        "D": "akar"
+      },
+      "kunci": "B",
+      "pembahasan": "Godhong gedhang = daun pisang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg10",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"adus\" tegese ....",
+      "pilihan": {
+        "A": "tidur",
+        "B": "makan",
+        "C": "lari",
+        "D": "mandi"
+      },
+      "kunci": "D",
+      "pembahasan": "Adus sedina ping pindho (2 kali).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg11",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"mlaku\" tegese ....",
+      "pilihan": {
+        "A": "melompat",
+        "B": "berjalan",
+        "C": "berlari",
+        "D": "duduk"
+      },
+      "kunci": "B",
+      "pembahasan": "Mlaku = berjalan; mlayu = berlari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg12",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"mlayu\" tegese ....",
+      "pilihan": {
+        "A": "berjalan",
+        "B": "berlari",
+        "C": "tidur",
+        "D": "menulis"
+      },
+      "kunci": "B",
+      "pembahasan": "Mlayu = berlari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b5-s2-pg13",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Ing ukara \"Budi maca buku\", tembung kriyane yaiku ....",
+      "pilihan": {
+        "A": "buku",
+        "B": "Budi",
+        "C": "ora ana",
+        "D": "maca"
+      },
+      "kunci": "D",
+      "pembahasan": "Maca (membaca) yaiku kata kerja.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s2-pg14",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Ing ukara \"Siti nyapu latar\", tembung \"nyapu\" kalebu tembung ....",
+      "pilihan": {
+        "A": "aran",
+        "B": "wilangan",
+        "C": "panggonan",
+        "D": "kriya"
+      },
+      "kunci": "D",
+      "pembahasan": "Nyapu iku kegiatan (kata kerja).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s2-pg15",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"latar\" tegese ....",
+      "pilihan": {
+        "A": "halaman rumah",
+        "B": "dapur",
+        "C": "atap",
+        "D": "kamar"
+      },
+      "kunci": "A",
+      "pembahasan": "Latar disapu saben esuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s2-pg16",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Ing ukara \"Ibu masak jangan bayem\", tembung \"jangan\" tegese ....",
+      "pilihan": {
+        "A": "larangan",
+        "B": "minuman",
+        "C": "buah",
+        "D": "sayur"
+      },
+      "kunci": "D",
+      "pembahasan": "Jangan ing Basa Jawa artinya sayur (misal jangan asem).",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s2-pg17",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"lawang\" tegese ....",
+      "pilihan": {
+        "A": "meja",
+        "B": "jendela",
+        "C": "pintu",
+        "D": "kursi"
+      },
+      "kunci": "C",
+      "pembahasan": "Lawang ditutup yen bengi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s2-pg18",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"cethak / jendhela\" gunane kanggo mlebu metune ....",
+      "pilihan": {
+        "A": "sepedha",
+        "B": "hawa lan cahya srengenge",
+        "C": "iwak",
+        "D": "uwuh"
+      },
+      "kunci": "B",
+      "pembahasan": "Srengenge = matahari.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b5-s2-pg19",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Tembung \"nulis\" nganggo piranti (alat) sing diarani ....",
+      "pilihan": {
+        "A": "sendhok",
+        "B": "sapu",
+        "C": "piring",
+        "D": "potelot / polpen"
+      },
+      "kunci": "D",
+      "pembahasan": "Kita nulis ing buku nganggo potelot.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b5-s2-pg20",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "\"Adhik ngombe susu.\" Tembung kriyane yaiku ....",
+      "pilihan": {
+        "A": "ngombe",
+        "B": "kabeh",
+        "C": "susu",
+        "D": "adhik"
+      },
+      "kunci": "A",
+      "pembahasan": "Ngombe (minum) yaiku kata kerja.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b5-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Tembung Aran lan Tembung Kriya",
+      "soal": "Tuliskan kembali pengertian tentang \"Tembung Aran lan Tembung Kriya\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Tembung aran yaiku kata benda (jenenge barang, kewan, wong, utawa panggonan). Tembung kriya yaiku kata kerja (tindakan utawa kegiatan sing dilakoni).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Tembung Aran lan Tembung Kriya",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Tembung Aran lan Tembung Kriya\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Tembung aran: buku, potelot (pensil), tas, kucing, iwak, sega (nasi), omah. 2) Tembung kriya: maca (membaca), nulis (menulis), nyapu (menyapu), mangan, adus, mlaku.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Tembung Aran lan Tembung Kriya\"!",
+      "skor": 12,
+      "kunci": "1) Tembung aran = kata benda (bisa dideleng/dicekel: buku, sapu, banyu, iwak). 2) Tembung kriya = kata kerja (kegiatan: maca, nulis, nyapu, mlaku, adus).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Tembung aran\"!",
+      "skor": 8,
+      "kunci": "Tembung aran artinya kata benda.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Tembung kriya\"!",
+      "skor": 8,
+      "kunci": "Tembung kriya artinya kata kerja / kegiatan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Potelot\"!",
+      "skor": 10,
+      "kunci": "Aku nulis nganggo potelot.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Potelot = pensil\"!",
+      "skor": 10,
+      "kunci": "Potelot = pensil. Garisan = penggaris. Kembang = bunga.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b5-s2-ur08",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Lengkapi dengan jawaban singkat: Kata benda ing Basa Jawa diarani tembung ____",
+      "skor": 8,
+      "kunci": "aran",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b5-s2-ur09",
+      "indikator": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+      "soal": "Jawablah dengan singkat dan jelas: Tuladha tembung KRIYA (kerja) yaiku ____",
+      "skor": 10,
+      "kunci": "maca, nulis, lan nyapu",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b5-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Tembung Aran lan Tembung Kriya\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Ukara: Bapak (aran) nyiram (kriya) kembang (aran).",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "id": "pai-bab9-sub1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 9,
+  "babJudul": "Membiasakan Hidup Bersih",
+  "subBabNo": 1,
+  "subBabJudul": "Bersuci (Taharah) dan Hidup Bersih",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Fikih: Mengenal konsep bersuci (taharah) dan mempraktikkan tata cara wudu dengan tertib."
+  ],
+  "atp": [
+    "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 129–144",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Taharah",
+      "arti": "Bersuci dari najis dan hadas",
+      "contohKalimat": "Sebelum salat kita melakukan taharah."
+    },
+    {
+      "istilah": "Najis",
+      "arti": "Kotoran yang menghalangi sahnya ibadah",
+      "contohKalimat": "Pakaian salat harus bersih dari najis."
+    },
+    {
+      "istilah": "Tayamum",
+      "arti": "Bersuci memakai debu suci pengganti wudu",
+      "contohKalimat": "Jika tidak ada air, kita boleh tayamum."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mengapa Islam menyukai kebersihan?",
+    "Air apa saja yang boleh dipakai untuk bersuci?"
+  ],
+  "pengertian": "Bersuci (taharah) adalah membersihkan diri, pakaian, dan tempat ibadah dari kotoran, hadas, dan najis agar sah beribadah.",
+  "contoh": [
+    "Mandi dua kali sehari memakai air bersih dan sabun.",
+    "Mencuci tangan sebelum makan dan sesudah dari kamar mandi.",
+    "Berwudu memakai air suci dan menyucikan.",
+    "Tayamum memakai debu yang suci jika tidak ada air."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+        "Ayo pikirkan sejenak: Mengapa Islam menyukai kebersihan? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Bersuci (Taharah) dan Hidup Bersih! Bersuci (taharah) adalah membersihkan diri, pakaian, dan tempat ibadah dari kotoran, hadas, dan najis agar sah beribadah.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Mandi dua kali sehari memakai air bersih dan sabun.",
+        "Mencuci tangan sebelum makan dan sesudah dari kamar mandi.",
+        "Berwudu memakai air suci dan menyucikan.",
+        "Tayamum memakai debu yang suci jika tidak ada air."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Alat untuk Bersuci)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Bersuci (Taharah) dan Hidup Bersih. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Alat untuk Bersuci",
+        "headers": [
+          "Jenis Alat",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "Air suci menyucikan",
+            "Air sumur, air keran (PDAM), air hujan, air sungai yang bersih, air laut"
+          ],
+          [
+            "Pengganti air (saat darurat)",
+            "Debu/tanah yang suci untuk tayamum"
+          ],
+          [
+            "Untuk istinja (cebok)",
+            "Air bersih (utama), atau tisu/batu bersih jika tidak ada air"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Bersuci (Taharah) dan Hidup Bersih\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Kebersihan adalah sebagian dari iman.",
+    "Taharah artinya bersuci dari najis dan hadas.",
+    "Alat bersuci yang paling utama adalah air bersih yang suci.",
+    "Contoh air suci: air hujan, air sumur, air PDAM, air laut.",
+    "Air teh, kopi, dan sirup tidak boleh dipakai berwudu.",
+    "Jika tidak ada air, pengganti wudu adalah tayamum dengan debu suci."
+  ],
+  "tahukahKamu": "Allah Swt. sangat mencintai orang yang bertaubat dan orang yang menyucikan diri (QS. Al-Baqarah: 222).",
+  "rangkuman": [
+    "Bersuci (taharah) adalah membersihkan diri, pakaian, dan tempat ibadah dari kotoran, hadas, dan najis agar sah beribadah.",
+    "Kebersihan adalah sebagian dari iman.",
+    "Taharah artinya bersuci dari najis dan hadas.",
+    "Alat bersuci yang paling utama adalah air bersih yang suci."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_masjid_wudu_1796681935034.jpg",
+      "caption": "Air bersih yang mengalir digunakan untuk bersuci sebelum ibadah (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Bersuci (Taharah) dan Hidup Bersih untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, sparkling clean water taps for ablution outside a small bright mosque, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 9, tentang Bersuci (Taharah) dan Hidup Bersih. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-9-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b9-s1-pg01",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Arti kata taharah adalah ....",
+      "pilihan": {
+        "A": "bersuci",
+        "B": "berdagang",
+        "C": "bernyanyi",
+        "D": "berlari"
+      },
+      "kunci": "A",
+      "pembahasan": "Taharah berarti membersihkan diri dari hadas dan najis.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg02",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Kebersihan adalah sebagian dari ....",
+      "pilihan": {
+        "A": "iman",
+        "B": "tidur",
+        "C": "hobi",
+        "D": "permainan"
+      },
+      "kunci": "A",
+      "pembahasan": "Hadis Nabi mengajarkan bahwa kebersihan sebagian dari iman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg03",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Alat bersuci yang paling utama adalah ....",
+      "pilihan": {
+        "A": "susu cair",
+        "B": "air bersih yang suci",
+        "C": "sirup merah",
+        "D": "minyak goreng"
+      },
+      "kunci": "B",
+      "pembahasan": "Air mutlak (suci dan menyucikan) adalah alat utama bersuci.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg04",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Air berikut yang BOLEH dipakai berwudu adalah ....",
+      "pilihan": {
+        "A": "air kopi",
+        "B": "air sabun",
+        "C": "air sumur yang jernih",
+        "D": "air teh manis"
+      },
+      "kunci": "C",
+      "pembahasan": "Air teh, kopi, dan sabun sudah berubah sehingga tidak sah untuk wudu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg05",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Kotoran yang membuat salat tidak sah disebut ....",
+      "pilihan": {
+        "A": "wangi",
+        "B": "najis",
+        "C": "hiasan",
+        "D": "sabun"
+      },
+      "kunci": "B",
+      "pembahasan": "Badan, pakaian, dan tempat salat harus bebas dari najis.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg06",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Jika sama sekali tidak ada air, kita bersuci dengan cara ....",
+      "pilihan": {
+        "A": "tidak salat",
+        "B": "mandi susu",
+        "C": "tayamum",
+        "D": "berlari"
+      },
+      "kunci": "C",
+      "pembahasan": "Tayamum adalah keringanan bersuci memakai debu suci.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg07",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Tayamum dilakukan menggunakan ....",
+      "pilihan": {
+        "A": "debu yang suci dan bersih",
+        "B": "lumpur kotor",
+        "C": "cat tembok",
+        "D": "pasir bercampur sampah"
+      },
+      "kunci": "A",
+      "pembahasan": "Debu tayamum harus kering, bersih, dan suci.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg08",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Kita mandi sebaiknya minimal ... kali sehari ....",
+      "pilihan": {
+        "A": "sebulan sekali",
+        "B": "lima jam sekali",
+        "C": "satu minggu sekali",
+        "D": "dua"
+      },
+      "kunci": "D",
+      "pembahasan": "Mandi pagi dan sore menjaga tubuh tetap bersih dan segar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg09",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Membersihkan gigi dilakukan menggunakan sikat dan ....",
+      "pilihan": {
+        "A": "pasta gigi",
+        "B": "sabun cuci piring",
+        "C": "minyak rambut",
+        "D": "sampo"
+      },
+      "kunci": "A",
+      "pembahasan": "Menggosok gigi mencegah gigi berlubang dan bau mulut.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg10",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Membersihkan kotoran setelah buang air kecil/besar disebut ....",
+      "pilihan": {
+        "A": "rukuk",
+        "B": "istinja",
+        "C": "sujud",
+        "D": "azan"
+      },
+      "kunci": "B",
+      "pembahasan": "Istinja adalah membersihkan diri setelah buang air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg11",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Air hujan yang turun langsung dari langit hukumnya ....",
+      "pilihan": {
+        "A": "tidak boleh disentuh",
+        "B": "najis",
+        "C": "suci dan menyucikan",
+        "D": "kotor sekali"
+      },
+      "kunci": "C",
+      "pembahasan": "Air hujan termasuk air suci menyucikan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg12",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Agar kuku tidak menyimpan kuman, kuku panjang harus ....",
+      "pilihan": {
+        "A": "dibiarkan panjang",
+        "B": "diwarnai tanah",
+        "C": "dipotong rapi",
+        "D": "digigit terus"
+      },
+      "kunci": "C",
+      "pembahasan": "Kuku pendek dan bersih mencegah kuman masuk ke perut.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b9-s1-pg13",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Mencuci rambut agar bersih dan wangi menggunakan ....",
+      "pilihan": {
+        "A": "garam",
+        "B": "sampo",
+        "C": "odol",
+        "D": "bedak"
+      },
+      "kunci": "B",
+      "pembahasan": "Sampo membersihkan kulit kepala dan rambut.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg14",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Sebelum makan nasi, kita harus ....",
+      "pilihan": {
+        "A": "langsung mengambil",
+        "B": "meniup tangan",
+        "C": "mengelap ke baju",
+        "D": "mencuci tangan dengan sabun"
+      },
+      "kunci": "D",
+      "pembahasan": "Sabun membunuh kuman di tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg15",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Pakaian untuk salat harus dalam keadaan ....",
+      "pilihan": {
+        "A": "bersih dan suci",
+        "B": "basah kuyup",
+        "C": "mahal dan baru",
+        "D": "berlumpur"
+      },
+      "kunci": "A",
+      "pembahasan": "Tidak harus baru, yang penting bersih dan suci dari najis.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg16",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Masuk ke kamar mandi sebaiknya mendahulukan kaki ....",
+      "pilihan": {
+        "A": "kanan",
+        "B": "dua kaki lompat",
+        "C": "mundur",
+        "D": "kiri"
+      },
+      "kunci": "D",
+      "pembahasan": "Adab masuk kamar mandi adalah membaca doa dan kaki kiri dahulu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg17",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Keluar dari kamar mandi mendahulukan kaki ....",
+      "pilihan": {
+        "A": "berlari",
+        "B": "kiri",
+        "C": "kanan",
+        "D": "melompat"
+      },
+      "kunci": "C",
+      "pembahasan": "Keluar kamar mandi dengan kaki kanan lalu mengucap Ghufranaka.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg18",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Tiga hal yang harus bersih saat salat: badan, pakaian, dan ....",
+      "pilihan": {
+        "A": "sepeda",
+        "B": "tas belanja",
+        "C": "televisi",
+        "D": "tempat salat"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebersihan badan, baju, dan sajadah/tempat salat syarat sah salat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b9-s1-pg19",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Anak yang rajin menjaga kebersihan tubuhnya akan ....",
+      "pilihan": {
+        "A": "gatal-gatal",
+        "B": "dijauhi teman",
+        "C": "mudah sakit perut",
+        "D": "sehat dan terhindar dari penyakit"
+      },
+      "kunci": "D",
+      "pembahasan": "Kebersihan pangkal kesehatan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b9-s1-pg20",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Air di gelas yang terkena air kencing tikus hukumnya menjadi ....",
+      "pilihan": {
+        "A": "tetap boleh diminum",
+        "B": "najis (tidak boleh untuk wudu)",
+        "C": "suci menyucikan",
+        "D": "harum"
+      },
+      "kunci": "B",
+      "pembahasan": "Air sedikit yang terkena najis tidak boleh dipakai bersuci.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b9-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Bersuci (Taharah) dan Hidup Bersih",
+      "soal": "Tuliskan kembali pengertian tentang \"Bersuci (Taharah) dan Hidup Bersih\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Bersuci (taharah) adalah membersihkan diri, pakaian, dan tempat ibadah dari kotoran, hadas, dan najis agar sah beribadah.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Bersuci (Taharah) dan Hidup Bersih",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Bersuci (Taharah) dan Hidup Bersih\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Mandi dua kali sehari memakai air bersih dan sabun. 2) Mencuci tangan sebelum makan dan sesudah dari kamar mandi.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Bersuci (Taharah) dan Hidup Bersih\"!",
+      "skor": 12,
+      "kunci": "1) Kebersihan adalah sebagian dari iman. 2) Taharah artinya bersuci dari najis dan hadas.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Taharah\"!",
+      "skor": 8,
+      "kunci": "Taharah artinya bersuci dari najis dan hadas.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Najis\"!",
+      "skor": 8,
+      "kunci": "Najis artinya kotoran yang menghalangi sahnya ibadah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tayamum\"!",
+      "skor": 10,
+      "kunci": "Jika tidak ada air, kita boleh tayamum.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Alat bersuci yang paling utama adalah air bersih yang suci\"!",
+      "skor": 10,
+      "kunci": "Alat bersuci yang paling utama adalah air bersih yang suci.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b9-s1-ur08",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Lengkapi dengan jawaban singkat: Arti kata taharah adalah ____",
+      "skor": 8,
+      "kunci": "bersuci",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b9-s1-ur09",
+      "indikator": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+      "soal": "Jawablah dengan singkat dan jelas: Air berikut yang BOLEH dipakai berwudu adalah ____",
+      "skor": 10,
+      "kunci": "air sumur yang jernih",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b9-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Bersuci (Taharah) dan Hidup Bersih\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Tayamum memakai debu yang suci jika tidak ada air.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

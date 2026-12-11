@@ -1,0 +1,553 @@
+{
+  "id": "bing-bab12-sub2",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 12,
+  "babJudul": "She Has Some Fruits",
+  "subBabNo": 2,
+  "subBabJudul": "Using Have and Has",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Mengenal nama buah-buahan dan membedakan penggunaan \"have\" dan \"has\"."
+  ],
+  "atp": [
+    "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\"."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 12, hlm. 109–118",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Have",
+      "arti": "Punya (untuk I, You, We, They)",
+      "contohKalimat": "I have a banana."
+    },
+    {
+      "istilah": "Has",
+      "arti": "Punya (untuk He, She, 1 nama)",
+      "contohKalimat": "He has a mango."
+    },
+    {
+      "istilah": "Basket",
+      "arti": "Keranjang",
+      "contohKalimat": "Fruits are in the basket."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mana yang benar: \"She have\" atau \"She has\"?",
+    "Jika subjeknya \"I\" (saya), pakai have atau has?"
+  ],
+  "pengertian": "\"Have\" dan \"has\" artinya sama, yaitu MEMPUNYAI. Bedanya: \"I / You / We / They\" memakai HAVE, sedangkan \"He / She / 1 nama orang\" memakai HAS.",
+  "contoh": [
+    "I have two apples. (Saya punya dua apel.)",
+    "You have three bananas. (Kamu punya tiga pisang.)",
+    "She has some fruits. (Dia perempuan punya beberapa buah.)",
+    "He has four oranges. (Dia laki-laki punya empat jeruk.)",
+    "Cici has a mango. (Cici punya satu mangga.)"
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+        "Ayo pikirkan sejenak: Mana yang benar: \"She have\" atau \"She has\"? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Using Have and Has! \"Have\" dan \"has\" artinya sama, yaitu MEMPUNYAI. Bedanya: \"I / You / We / They\" memakai HAVE, sedangkan \"He / She / 1 nama orang\" memakai HAS.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "I have two apples. (Saya punya dua apel.)",
+        "You have three bananas. (Kamu punya tiga pisang.)",
+        "She has some fruits. (Dia perempuan punya beberapa buah.)",
+        "He has four oranges. (Dia laki-laki punya empat jeruk.)",
+        "Cici has a mango. (Cici punya satu mangga.)"
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Pasangan Subjek: Have vs Has)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Using Have and Has. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Pasangan Subjek: Have vs Has",
+        "headers": [
+          "Pakai HAVE",
+          "Pakai HAS"
+        ],
+        "rows": [
+          [
+            "I have ...",
+            "He has ..."
+          ],
+          [
+            "You have ...",
+            "She has ..."
+          ],
+          [
+            "We have ...",
+            "Cici has ... (1 nama)"
+          ],
+          [
+            "They have ...",
+            "Made has ... (1 nama)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Using Have and Has\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "I → have (I have...).",
+    "You → have (You have...).",
+    "He → has (He has...).",
+    "She → has (She has...).",
+    "1 nama orang (Cici, Made, Mother, Father) → has."
+  ],
+  "tahukahKamu": "Cara mudah mengingat: He, She, dan satu nama suka huruf S → jadi pakai haS!",
+  "rangkuman": [
+    "\"Have\" dan \"has\" artinya sama, yaitu MEMPUNYAI. Bedanya: \"I / You / We / They\" memakai HAVE, sedangkan \"He / She / 1 nama orang\" memakai HAS.",
+    "I → have (I have...).",
+    "You → have (You have...).",
+    "He → has (He has...)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "She has some fruits! He has two bananas! (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Using Have and Has untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, fresh tropical fruits basket apple mango banana orange, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 12, tentang Using Have and Has. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-12-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b12-s2-pg01",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "I ... two apples.",
+      "pilihan": {
+        "A": "is",
+        "B": "am",
+        "C": "have",
+        "D": "has"
+      },
+      "kunci": "C",
+      "pembahasan": "Subjek I selalu memakai have.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg02",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "She ... some fruits.",
+      "pilihan": {
+        "A": "are",
+        "B": "has",
+        "C": "am",
+        "D": "have"
+      },
+      "kunci": "B",
+      "pembahasan": "Subjek She selalu memakai has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg03",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "He ... three bananas.",
+      "pilihan": {
+        "A": "has",
+        "B": "am",
+        "C": "have",
+        "D": "are"
+      },
+      "kunci": "A",
+      "pembahasan": "Subjek He selalu memakai has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg04",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "You ... four oranges.",
+      "pilihan": {
+        "A": "have",
+        "B": "has",
+        "C": "is",
+        "D": "am"
+      },
+      "kunci": "A",
+      "pembahasan": "Subjek You selalu memakai have.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg05",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Cici ... one watermelon.",
+      "pilihan": {
+        "A": "has",
+        "B": "are",
+        "C": "have",
+        "D": "am"
+      },
+      "kunci": "A",
+      "pembahasan": "Cici (1 nama orang) memakai has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg06",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Made ... five mangoes.",
+      "pilihan": {
+        "A": "are",
+        "B": "has",
+        "C": "am",
+        "D": "have"
+      },
+      "kunci": "B",
+      "pembahasan": "Made (1 nama orang) memakai has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg07",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Mother ... a papaya.",
+      "pilihan": {
+        "A": "am",
+        "B": "are",
+        "C": "have",
+        "D": "has"
+      },
+      "kunci": "D",
+      "pembahasan": "Mother = She → has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg08",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Father ... two avocados.",
+      "pilihan": {
+        "A": "are",
+        "B": "am",
+        "C": "has",
+        "D": "have"
+      },
+      "kunci": "C",
+      "pembahasan": "Father = He → has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg09",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "We ... some grapes.",
+      "pilihan": {
+        "A": "am",
+        "B": "has",
+        "C": "have",
+        "D": "is"
+      },
+      "kunci": "C",
+      "pembahasan": "We (kami) memakai have.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg10",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "They ... six strawberries.",
+      "pilihan": {
+        "A": "has",
+        "B": "am",
+        "C": "is",
+        "D": "have"
+      },
+      "kunci": "D",
+      "pembahasan": "They (mereka) memakai have.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg11",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Arti kata \"have\" dan \"has\" adalah ....",
+      "pilihan": {
+        "A": "makan",
+        "B": "tidur",
+        "C": "mempunyai",
+        "D": "berlari"
+      },
+      "kunci": "C",
+      "pembahasan": "Keduanya berarti punya/memiliki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg12",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Manakah kalimat yang BENAR?",
+      "pilihan": {
+        "A": "I has an apple.",
+        "B": "He have an apple.",
+        "C": "She have an apple.",
+        "D": "She has an apple."
+      },
+      "kunci": "D",
+      "pembahasan": "She berpasangan dengan has.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s2-pg13",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Pilih kalimat \"have\" yang tepat berikut ini:",
+      "pilihan": {
+        "A": "He have bananas.",
+        "B": "Cici have bananas.",
+        "C": "I have some bananas.",
+        "D": "I has some bananas."
+      },
+      "kunci": "C",
+      "pembahasan": "I berpasangan dengan have.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s2-pg14",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Manakah kalimat yang SALAH?",
+      "pilihan": {
+        "A": "I have two oranges.",
+        "B": "You have two oranges.",
+        "C": "He has two oranges.",
+        "D": "He have two oranges."
+      },
+      "kunci": "D",
+      "pembahasan": "He seharusnya memakai has.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s2-pg15",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "\"Aisyah has four bananas\" artinya Aisyah punya ....",
+      "pilihan": {
+        "A": "tiga mangga",
+        "B": "empat pisang",
+        "C": "empat apel",
+        "D": "lima pisang"
+      },
+      "kunci": "B",
+      "pembahasan": "Four = 4, bananas = pisang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s2-pg16",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "\"Joshua has two apples\" artinya Joshua punya ....",
+      "pilihan": {
+        "A": "dua apel",
+        "B": "tiga apel",
+        "C": "dua jeruk",
+        "D": "satu apel"
+      },
+      "kunci": "A",
+      "pembahasan": "Two = 2, apples = apel.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s2-pg17",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "\"My sister ... a mango.\" Kata yang tepat adalah ....",
+      "pilihan": {
+        "A": "have",
+        "B": "has",
+        "C": "am",
+        "D": "are"
+      },
+      "kunci": "B",
+      "pembahasan": "My sister = She → has.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s2-pg18",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "\"My brother ... three oranges.\" Kata yang tepat adalah ....",
+      "pilihan": {
+        "A": "has",
+        "B": "am",
+        "C": "have",
+        "D": "are"
+      },
+      "kunci": "A",
+      "pembahasan": "My brother = He → has.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s2-pg19",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Lengkapi: ... has five grapes. (subjek yang cocok) ....",
+      "pilihan": {
+        "A": "I",
+        "B": "They",
+        "C": "You",
+        "D": "She"
+      },
+      "kunci": "D",
+      "pembahasan": "Karena pakai has, subjek yang cocok adalah She.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b12-s2-pg20",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Lengkapi: ... have two mangoes. (subjek yang cocok) ....",
+      "pilihan": {
+        "A": "Cici",
+        "B": "I",
+        "C": "She",
+        "D": "He"
+      },
+      "kunci": "B",
+      "pembahasan": "Karena pakai have, subjek yang cocok adalah I.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b12-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Using Have and Has",
+      "soal": "Tuliskan kembali pengertian tentang \"Using Have and Has\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "\"Have\" dan \"has\" artinya sama, yaitu MEMPUNYAI. Bedanya: \"I / You / We / They\" memakai HAVE, sedangkan \"He / She / 1 nama orang\" memakai HAS.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Using Have and Has",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Using Have and Has\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) I have two apples. (Saya punya dua apel.) 2) You have three bananas. (Kamu punya tiga pisang.)",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Using Have and Has\"!",
+      "skor": 12,
+      "kunci": "1) I → have (I have...). 2) You → have (You have...).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Have\"!",
+      "skor": 8,
+      "kunci": "Have artinya punya (untuk i, you, we, they).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Has\"!",
+      "skor": 8,
+      "kunci": "Has artinya punya (untuk he, she, 1 nama).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Basket\"!",
+      "skor": 10,
+      "kunci": "Fruits are in the basket.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"He → has (He has\"!",
+      "skor": 10,
+      "kunci": "He → has (He has...).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s2-ur08",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Lengkapi dengan jawaban singkat: I ... two apples. ____",
+      "skor": 8,
+      "kunci": "have",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b12-s2-ur09",
+      "indikator": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+      "soal": "Jawablah dengan singkat dan jelas: You ... four oranges. ____",
+      "skor": 10,
+      "kunci": "have",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b12-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Using Have and Has\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Cici has a mango. (Cici punya satu mangga.)",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

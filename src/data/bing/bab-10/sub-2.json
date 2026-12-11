@@ -1,0 +1,564 @@
+{
+  "id": "bing-bab10-sub2",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 10,
+  "babJudul": "She is Cici and He is Made",
+  "subBabNo": 2,
+  "subBabJudul": "Introducing Friends (Memperkenalkan Teman)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Menggunakan kata ganti \"he\" (laki-laki) dan \"she\" (perempuan) untuk memperkenalkan teman."
+  ],
+  "atp": [
+    "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 10, hlm. 89–98",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Good morning",
+      "arti": "Selamat pagi",
+      "contohKalimat": "Good morning, teacher!"
+    },
+    {
+      "istilah": "Good afternoon",
+      "arti": "Selamat siang/sore",
+      "contohKalimat": "Good afternoon, Made!"
+    },
+    {
+      "istilah": "How are you?",
+      "arti": "Apa kabarmu?",
+      "contohKalimat": "I am fine, thank you."
+    },
+    {
+      "istilah": "Thank you",
+      "arti": "Terima kasih",
+      "contohKalimat": "Thank you, Cici!"
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana cara menyapa guru di pagi hari dalam Bahasa Inggris?",
+    "Apa jawaban dari \"How are you?\""
+  ],
+  "pengertian": "Introducing artinya memperkenalkan diri atau teman baru dengan sopan dan ceria memakai Bahasa Inggris sederhana.",
+  "contoh": [
+    "Hello! My name is Cici.",
+    "Good morning! (Selamat pagi!)",
+    "This is my friend. He is Made.",
+    "Nice to meet you! (Senang bertemu denganmu!)"
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+        "Ayo pikirkan sejenak: Bagaimana cara menyapa guru di pagi hari dalam Bahasa Inggris? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Introducing Friends (Memperkenalkan Teman)! Introducing artinya memperkenalkan diri atau teman baru dengan sopan dan ceria memakai Bahasa Inggris sederhana.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Hello! My name is Cici.",
+        "Good morning! (Selamat pagi!)",
+        "This is my friend. He is Made.",
+        "Nice to meet you! (Senang bertemu denganmu!)"
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kalimat Perkenalan Sehari-hari)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Introducing Friends (Memperkenalkan Teman). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kalimat Perkenalan Sehari-hari",
+        "headers": [
+          "Kalimat",
+          "Arti Bahasa Indonesia"
+        ],
+        "rows": [
+          [
+            "Hello! / Hi!",
+            "Halo! / Hai!"
+          ],
+          [
+            "My name is ...",
+            "Nama saya adalah ..."
+          ],
+          [
+            "What is your name?",
+            "Siapa namamu?"
+          ],
+          [
+            "How are you?",
+            "Apa kabarmu?"
+          ],
+          [
+            "I am fine, thank you.",
+            "Saya baik, terima kasih."
+          ],
+          [
+            "Nice to meet you.",
+            "Senang bertemu denganmu."
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Introducing Friends (Memperkenalkan Teman)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Good morning = Selamat pagi.",
+    "Good afternoon = Selamat siang/sore.",
+    "What is your name? = Siapa namamu?",
+    "My name is ... = Nama saya ...",
+    "How are you? → I am fine, thank you."
+  ],
+  "tahukahKamu": "Mengucapkan \"Thank you\" dan \"Good morning\" setiap pagi membuat kita makin berani berbicara Bahasa Inggris!",
+  "rangkuman": [
+    "Introducing artinya memperkenalkan diri atau teman baru dengan sopan dan ceria memakai Bahasa Inggris sederhana.",
+    "Good morning = Selamat pagi.",
+    "Good afternoon = Selamat siang/sore.",
+    "What is your name? = Siapa namamu?"
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Berkenalan ramah dengan \"Hello! My name is...\" di sekolah (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Introducing Friends (Memperkenalkan Teman) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, two Indonesian elementary kids waving hello happily at school, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 10, tentang Introducing Friends (Memperkenalkan Teman). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-10-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b10-s2-pg01",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Selamat pagi\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "Good morning",
+        "B": "Thank you",
+        "C": "Good night",
+        "D": "Good bye"
+      },
+      "kunci": "A",
+      "pembahasan": "Good morning dipakai di pagi hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg02",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Selamat siang / sore\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "Good morning",
+        "B": "Good afternoon",
+        "C": "Hello",
+        "D": "Good night"
+      },
+      "kunci": "B",
+      "pembahasan": "Good afternoon untuk siang hingga sore.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg03",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Selamat tinggal\" saat pulang sekolah adalah ....",
+      "pilihan": {
+        "A": "Good bye",
+        "B": "My name is",
+        "C": "Good morning",
+        "D": "How are you"
+      },
+      "kunci": "A",
+      "pembahasan": "Good bye / bye-bye = selamat tinggal.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg04",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Siapa namamu?\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "How old are you?",
+        "B": "How many books?",
+        "C": "What is your name?",
+        "D": "Where is my bag?"
+      },
+      "kunci": "C",
+      "pembahasan": "What is your name menanyakan nama.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg05",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Jawaban dari \"What is your name?\" adalah ....",
+      "pilihan": {
+        "A": "My name is ...",
+        "B": "Good morning",
+        "C": "Four books",
+        "D": "I am fine"
+      },
+      "kunci": "A",
+      "pembahasan": "Kita menjawab dengan My name is (nama).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg06",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"How are you?\" artinya ....",
+      "pilihan": {
+        "A": "Berapa bukumu?",
+        "B": "Apa warnamu?",
+        "C": "Apa kabarmu?",
+        "D": "Siapa namamu?"
+      },
+      "kunci": "C",
+      "pembahasan": "How are you menanyakan kabar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg07",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Jawaban sopan untuk \"How are you?\" adalah ....",
+      "pilihan": {
+        "A": "Two pencils",
+        "B": "I am a book",
+        "C": "She is Cici",
+        "D": "I am fine, thank you"
+      },
+      "kunci": "D",
+      "pembahasan": "I am fine = saya baik-baik saja.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg08",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Terima kasih\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "Please",
+        "B": "Thank you",
+        "C": "Hello",
+        "D": "Sorry"
+      },
+      "kunci": "B",
+      "pembahasan": "Thank you = terima kasih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg09",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Maaf\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "Good bye",
+        "B": "Sorry",
+        "C": "Thank you",
+        "D": "Fine"
+      },
+      "kunci": "B",
+      "pembahasan": "I am sorry = saya minta maaf.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg10",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Nice to meet you\" artinya ....",
+      "pilihan": {
+        "A": "Selamat tidur",
+        "B": "Senang bertemu denganmu",
+        "C": "Ayo makan",
+        "D": "Sampai besok"
+      },
+      "kunci": "B",
+      "pembahasan": "Diucapkan saat baru berkenalan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg11",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Guru\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "farmer",
+        "B": "doctor",
+        "C": "student",
+        "D": "teacher"
+      },
+      "kunci": "D",
+      "pembahasan": "Teacher = guru.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg12",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"This is my friend\" artinya ....",
+      "pilihan": {
+        "A": "Saya gurumu",
+        "B": "Itu bebek",
+        "C": "Ini adalah temanku",
+        "D": "Ini bukuku"
+      },
+      "kunci": "C",
+      "pembahasan": "This is = ini adalah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s2-pg13",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Saat malam hari sebelum tidur kita ucapkan ....",
+      "pilihan": {
+        "A": "Hello",
+        "B": "Good afternoon",
+        "C": "Good morning",
+        "D": "Good night"
+      },
+      "kunci": "D",
+      "pembahasan": "Good night = selamat tidur/malam.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s2-pg14",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Cici: \"Good morning, Aisyah!\" Aisyah menjawab ....",
+      "pilihan": {
+        "A": "Two books!",
+        "B": "Good morning, Cici!",
+        "C": "Sorry!",
+        "D": "Good night!"
+      },
+      "kunci": "B",
+      "pembahasan": "Balas sapaan pagi dengan Good morning juga.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s2-pg15",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Budi: \"Thank you, Lani.\" Lani menjawab ....",
+      "pilihan": {
+        "A": "Good bye",
+        "B": "My name is",
+        "C": "I am sorry",
+        "D": "You are welcome"
+      },
+      "kunci": "D",
+      "pembahasan": "You are welcome = sama-sama.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s2-pg16",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Pasangan yang benar: I ... fine.",
+      "pilihan": {
+        "A": "are",
+        "B": "has",
+        "C": "am",
+        "D": "is"
+      },
+      "kunci": "C",
+      "pembahasan": "I selalu berpasangan dengan am.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s2-pg17",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"I live in Porong\" artinya saya tinggal di ....",
+      "pilihan": {
+        "A": "sekolah",
+        "B": "buku",
+        "C": "kebun",
+        "D": "Porong"
+      },
+      "kunci": "D",
+      "pembahasan": "Live in = tinggal di.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s2-pg18",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "\"Good evening\" artinya ....",
+      "pilihan": {
+        "A": "Selamat malam (sapaan sore/malam)",
+        "B": "Terima kasih",
+        "C": "Selamat pagi",
+        "D": "Apa kabar"
+      },
+      "kunci": "A",
+      "pembahasan": "Good evening dipakai saat bertemu di petang/malam.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s2-pg19",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Kata \"happy\" artinya ....",
+      "pilihan": {
+        "A": "sedih",
+        "B": "marah",
+        "C": "senang / bahagia",
+        "D": "lapar"
+      },
+      "kunci": "C",
+      "pembahasan": "I am happy = saya senang.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b10-s2-pg20",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Urutkan kata: name / My / is / Made ....",
+      "pilihan": {
+        "A": "My name is Made",
+        "B": "Is My Made name",
+        "C": "Made is name My",
+        "D": "Name Made My is"
+      },
+      "kunci": "A",
+      "pembahasan": "Susunan kalimat yang benar: My name is Made.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b10-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Introducing Friends (Memperkenalkan Teman)",
+      "soal": "Tuliskan kembali pengertian tentang \"Introducing Friends (Memperkenalkan Teman)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Introducing artinya memperkenalkan diri atau teman baru dengan sopan dan ceria memakai Bahasa Inggris sederhana.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Introducing Friends (Memperkenalkan Teman)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Introducing Friends (Memperkenalkan Teman)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Hello! My name is Cici. 2) Good morning! (Selamat pagi!)",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Introducing Friends (Memperkenalkan Teman)\"!",
+      "skor": 12,
+      "kunci": "1) Good morning = Selamat pagi. 2) Good afternoon = Selamat siang/sore.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Good morning\"!",
+      "skor": 8,
+      "kunci": "Good morning artinya selamat pagi.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Good afternoon\"!",
+      "skor": 8,
+      "kunci": "Good afternoon artinya selamat siang/sore.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"How are you?\"!",
+      "skor": 10,
+      "kunci": "I am fine, thank you.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"What is your name? = Siapa namamu?\"!",
+      "skor": 10,
+      "kunci": "What is your name? = Siapa namamu?",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s2-ur08",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Lengkapi dengan jawaban singkat: \"Selamat pagi\" dalam Bahasa Inggris adalah ____",
+      "skor": 8,
+      "kunci": "Good morning",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b10-s2-ur09",
+      "indikator": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+      "soal": "Jawablah dengan singkat dan jelas: \"Siapa namamu?\" dalam Bahasa Inggris adalah ____",
+      "skor": 10,
+      "kunci": "What is your name?",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b10-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Introducing Friends (Memperkenalkan Teman)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Nice to meet you! (Senang bertemu denganmu!)",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

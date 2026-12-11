@@ -1,0 +1,556 @@
+{
+  "id": "pancasila-bab4-sub1",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Aku dan Lingkunganku",
+  "subBabNo": 1,
+  "subBabJudul": "Lingkungan Tempat Tinggalku & Gotong Royong",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen NKRI & Bhinneka Tunggal Ika: Mengenal lingkungan tempat tinggal dan sekolah serta membiasakan sikap peduli lingkungan dan kerja sama (gotong royong)."
+  ],
+  "atp": [
+    "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas I (Edisi Revisi) (Canny Ilmiati, Etika Indah Febriani, & Elisa Seftriyana)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 4 (SIBI Edisi Revisi 2023)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tetangga",
+      "arti": "Orang yang tinggal di dekat rumah kita",
+      "contohKalimat": "Kita harus menyapa tetangga dengan ramah."
+    },
+    {
+      "istilah": "Gotong royong",
+      "arti": "Bekerja bersama-sama secara sukarela",
+      "contohKalimat": "Gotong royong membuat pekerjaan berat jadi ringan."
+    },
+    {
+      "istilah": "Kota Delta",
+      "arti": "Julukan Kabupaten Sidoarjo karena diapit dua sungai",
+      "contohKalimat": "Sidoarjo dijuluki Kota Delta."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa gunanya jendela dan ventilasi udara di rumahmu?",
+    "Bagaimana cara kamu membantu orang tua dan tetangga di sekitar rumah?"
+  ],
+  "pengertian": "Lingkungan tempat tinggal adalah rumah kita beserta tetangga dan alam di sekitarnya. Kita harus mengenal alamat rumah, rukun bertetangga, dan bergotong royong merawat lingkungan.",
+  "contoh": [
+    "Bagian rumah: atap, dinding, pintu, jendela (udara/cahaya), kamar tidur, dapur, ruang tamu.",
+    "Tetangga adalah orang yang tinggal di sebelah kanan, kiri, depan, dan belakang rumah.",
+    "Di Porong, Sidoarjo terdapat Candi Pari dari bata merah, Sungai Porong, sawah, dan tambak bandeng.",
+    "Gotong royong di rumah: ayah, ibu, dan anak bekerja sama membersihkan halaman agar cepat selesai."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+        "Ayo pikirkan sejenak: Apa gunanya jendela dan ventilasi udara di rumahmu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Lingkungan Tempat Tinggalku & Gotong Royong! Lingkungan tempat tinggal adalah rumah kita beserta tetangga dan alam di sekitarnya. Kita harus mengenal alamat rumah, rukun bertetangga, dan bergotong royong merawat lingkungan.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Bagian rumah: atap, dinding, pintu, jendela (udara/cahaya), kamar tidur, dapur, ruang tamu.",
+        "Tetangga adalah orang yang tinggal di sebelah kanan, kiri, depan, dan belakang rumah.",
+        "Di Porong, Sidoarjo terdapat Candi Pari dari bata merah, Sungai Porong, sawah, dan tambak bandeng.",
+        "Gotong royong di rumah: ayah, ibu, dan anak bekerja sama membersihkan halaman agar cepat selesai."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Mengenal Rumah, Tetangga, & Sidoarjo–Porong)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Pancasila sub bab Lingkungan Tempat Tinggalku & Gotong Royong. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Mengenal Rumah, Tetangga, & Sidoarjo–Porong",
+        "headers": [
+          "Bagian / Tempat",
+          "Kegunaan / Keterangan"
+        ],
+        "rows": [
+          [
+            "Ruang tamu & Kamar tidur",
+            "Menerima tamu & tempat istirahat nyaman"
+          ],
+          [
+            "Jendela & Ventilasi",
+            "Jalan masuk sinar matahari pagi & udara segar"
+          ],
+          [
+            "Tetangga & Kampung",
+            "Saling menyapa, kerja bakti membersihkan selokan"
+          ],
+          [
+            "Candi Pari & Sungai Porong",
+            "Cagar budaya bata merah & sungai besar di selatan Sidoarjo"
+          ],
+          [
+            "Tambak Bandeng & Tanggulangin",
+            "Budidaya ikan bandeng/udang & sentra kerajinan kulit Sidoarjo"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Lingkungan Tempat Tinggalku & Gotong Royong\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Rumah melindungi kita dari panas matahari, hujan, dan angin.",
+    "Jendela dibuka pagi hari agar udara segar dan sinar matahari masuk.",
+    "Tetangga adalah orang terdekat di sekitar rumah; kita harus hidup rukun.",
+    "Gotong royong membuat pekerjaan berat menjadi ringan dan cepat selesai.",
+    "Kabupaten Sidoarjo dijuluki Kota Delta; di Porong terdapat Candi Pari.",
+    "Menjaga lingkungan sekitar dengan tidak membuang sampah ke selokan atau sungai."
+  ],
+  "tahukahKamu": "Sidoarjo dijuluki Kota Delta karena diapit dua aliran sungai besar: Kali Surabaya di utara dan Kali Porong di selatan!",
+  "rangkuman": [
+    "Lingkungan tempat tinggal adalah rumah kita beserta tetangga dan alam di sekitarnya. Kita harus mengenal alamat rumah, rukun bertetangga, dan bergotong royong merawat lingkungan.",
+    "Rumah melindungi kita dari panas matahari, hujan, dan angin.",
+    "Jendela dibuka pagi hari agar udara segar dan sinar matahari masuk.",
+    "Tetangga adalah orang terdekat di sekitar rumah; kita harus hidup rukun."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Lingkungan tempat tinggal di Sidoarjo–Porong dengan rumah rapi, Candi Pari, sungai, dan tambak (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Lingkungan Tempat Tinggalku & Gotong Royong untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, neat Indonesian East Java neighborhood with tidy tiled-roof house, red brick temple, calm river and pond, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 4, tentang Lingkungan Tempat Tinggalku & Gotong Royong. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pancasila/bab-4-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pancasila-b4-s1-pg01",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Tempat tinggal keluarga yang melindungi dari panas dan hujan adalah ....",
+      "pilihan": {
+        "A": "stasiun",
+        "B": "pasar",
+        "C": "rumah",
+        "D": "jalan raya"
+      },
+      "kunci": "C",
+      "pembahasan": "Rumah adalah tempat tinggal dan berlindung keluarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg02",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Ruangan di rumah untuk menerima tamu yang berkunjung adalah ....",
+      "pilihan": {
+        "A": "kamar mandi",
+        "B": "ruang tamu",
+        "C": "dapur",
+        "D": "gudang"
+      },
+      "kunci": "B",
+      "pembahasan": "Tamu disambut dengan sopan di ruang tamu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg03",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Bagian rumah yang berguna sebagai jalan keluar masuk udara dan cahaya adalah ....",
+      "pilihan": {
+        "A": "lantai keramik",
+        "B": "atap genteng",
+        "C": "jendela",
+        "D": "pagar besi"
+      },
+      "kunci": "C",
+      "pembahasan": "Membuka jendela pagi membuat rumah sehat dan tidak pengap.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg04",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Ruangan tempat ibu menyiapkan dan memasak makanan adalah ....",
+      "pilihan": {
+        "A": "ruang tamu",
+        "B": "kamar tidur",
+        "C": "dapur",
+        "D": "teras"
+      },
+      "kunci": "C",
+      "pembahasan": "Dapur adalah tempat memasak keluarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg05",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Orang yang tinggal di sebelah kanan, kiri, depan, dan belakang rumah disebut ....",
+      "pilihan": {
+        "A": "tetangga",
+        "B": "penumpang bus",
+        "C": "tamu jauh",
+        "D": "turis asing"
+      },
+      "kunci": "A",
+      "pembahasan": "Tetangga adalah kerabat terdekat di lingkungan rumah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg06",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Bekerja bersama-sama secara sukarela untuk kepentingan bersama disebut ....",
+      "pilihan": {
+        "A": "gotong royong",
+        "B": "bermain sendiri",
+        "C": "bertengkar",
+        "D": "tidur siang"
+      },
+      "kunci": "A",
+      "pembahasan": "Gotong royong membuat pekerjaan cepat selesai dan mempererat persatuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg07",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Pekerjaan berat jika dikerjakan bergotong royong akan terasa ....",
+      "pilihan": {
+        "A": "ringan dan cepat selesai",
+        "B": "sangat lama",
+        "C": "rusak semua",
+        "D": "makin berat"
+      },
+      "kunci": "A",
+      "pembahasan": "Banyak tangan bekerja bersama meringankan beban.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg08",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Contoh tugas ringan anak kelas 1 saat bekerja sama di rumah adalah ....",
+      "pilihan": {
+        "A": "merapikan mainan dan menyapu teras",
+        "B": "menyetir mobil",
+        "C": "mengangkat lemari besar",
+        "D": "memperbaiki genteng tinggi"
+      },
+      "kunci": "A",
+      "pembahasan": "Anak kelas 1 membantu pekerjaan yang aman sesuai usia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg09",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Saat bertamu ke rumah tetangga, sebelum masuk kita harus ....",
+      "pilihan": {
+        "A": "berteriak keras",
+        "B": "mengetuk pintu dan mengucap salam",
+        "C": "mengintip jendela",
+        "D": "langsung membuka pintu"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengetuk pintu dan mengucap salam adalah adab bertamu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg10",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Bangunan candi bata merah bersejarah di Kecamatan Porong adalah ....",
+      "pilihan": {
+        "A": "Candi Mendut",
+        "B": "Candi Prambanan",
+        "C": "Candi Pari",
+        "D": "Candi Borobudur"
+      },
+      "kunci": "C",
+      "pembahasan": "Candi Pari adalah peninggalan sejarah di Porong, Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg11",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Kabupaten Sidoarjo dikenal dengan julukan Kota ....",
+      "pilihan": {
+        "A": "Hujan",
+        "B": "Bunga",
+        "C": "Gunung",
+        "D": "Delta"
+      },
+      "kunci": "D",
+      "pembahasan": "Sidoarjo diapit aliran Kali Surabaya dan Kali Porong.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg12",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Ikan khas hasil tambak dari Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "hiu",
+        "B": "paus biru",
+        "C": "salmon",
+        "D": "bandeng dan udang"
+      },
+      "kunci": "D",
+      "pembahasan": "Bandeng asap dan kerupuk udang khas dari Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s1-pg13",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Daerah dekat Porong yang terkenal sebagai sentra kerajinan tas dan sepatu adalah ....",
+      "pilihan": {
+        "A": "Batu",
+        "B": "Tanggulangin",
+        "C": "Malang",
+        "D": "Jogja"
+      },
+      "kunci": "B",
+      "pembahasan": "Sentra kerajinan kulit Tanggulangin berada di Sidoarjo.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s1-pg14",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Agar Sungai Porong tetap bersih dan tidak banjir, warga tidak boleh ....",
+      "pilihan": {
+        "A": "membersihkan parit",
+        "B": "menanam pohon",
+        "C": "memakai tempat sampah",
+        "D": "membuang sampah ke sungai dan selokan"
+      },
+      "kunci": "D",
+      "pembahasan": "Sampah di sungai menyumbat air dan mencemari lingkungan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s1-pg15",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Keset di depan pintu rumah berguna untuk ....",
+      "pilihan": {
+        "A": "membersihkan debu dan air di telapak kaki",
+        "B": "menutup jendela",
+        "C": "bantal tidur",
+        "D": "alas makan"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengelap kaki di keset menjaga lantai rumah tetap bersih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s1-pg16",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Lawan dari arah depan rumah adalah arah ....",
+      "pilihan": {
+        "A": "kiri",
+        "B": "samping",
+        "C": "belakang",
+        "D": "kanan"
+      },
+      "kunci": "C",
+      "pembahasan": "Arah depan berlawanan dengan belakang.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s1-pg17",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Gambar sederhana yang menunjukkan letak rumah dan jalan sekitar disebut ....",
+      "pilihan": {
+        "A": "kalender",
+        "B": "denah",
+        "C": "jadwal",
+        "D": "poster"
+      },
+      "kunci": "B",
+      "pembahasan": "Denah membantu mencari alamat rumah atau sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s1-pg18",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Jika melihat tetangga kesulitan membawa barang belanjaan yang jatuh, kita ....",
+      "pilihan": {
+        "A": "lari meninggalkannya",
+        "B": "diam saja",
+        "C": "menertawakannya",
+        "D": "segera membantu memungutnya"
+      },
+      "kunci": "D",
+      "pembahasan": "Tolong-menolong membuat kampung rukun dan damai.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s1-pg19",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Kita wajib menghafal alamat lengkap rumah dan nama orang tua untuk ....",
+      "pilihan": {
+        "A": "lomba mewarnai",
+        "B": "menjahit baju",
+        "C": "bermain game",
+        "D": "keamanan diri jika tersesat"
+      },
+      "kunci": "D",
+      "pembahasan": "Pengetahuan alamat membantu jika anak terpisah dari keluarga.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-b4-s1-pg20",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Rumah dan halaman yang bersih dirawat bersama akan membuat keluarga ....",
+      "pilihan": {
+        "A": "bau tidak sedap",
+        "B": "sehat dan nyaman",
+        "C": "mudah sakit",
+        "D": "banyak nyamuk"
+      },
+      "kunci": "B",
+      "pembahasan": "Lingkungan bersih pangkal kesehatan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b4-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Lingkungan Tempat Tinggalku & Gotong Royong",
+      "soal": "Tuliskan kembali pengertian tentang \"Lingkungan Tempat Tinggalku & Gotong Royong\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Lingkungan tempat tinggal adalah rumah kita beserta tetangga dan alam di sekitarnya. Kita harus mengenal alamat rumah, rukun bertetangga, dan bergotong royong merawat lingkungan.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Lingkungan Tempat Tinggalku & Gotong Royong",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Lingkungan Tempat Tinggalku & Gotong Royong\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Bagian rumah: atap, dinding, pintu, jendela (udara/cahaya), kamar tidur, dapur, ruang tamu. 2) Tetangga adalah orang yang tinggal di sebelah kanan, kiri, depan, dan belakang rumah.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Lingkungan Tempat Tinggalku & Gotong Royong\"!",
+      "skor": 12,
+      "kunci": "1) Rumah melindungi kita dari panas matahari, hujan, dan angin. 2) Jendela dibuka pagi hari agar udara segar dan sinar matahari masuk.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Tetangga\"!",
+      "skor": 8,
+      "kunci": "Tetangga artinya orang yang tinggal di dekat rumah kita.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Gotong royong\"!",
+      "skor": 8,
+      "kunci": "Gotong royong artinya bekerja bersama-sama secara sukarela.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Kota Delta\"!",
+      "skor": 10,
+      "kunci": "Sidoarjo dijuluki Kota Delta.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Tetangga adalah orang terdekat di sekitar rumah; kita harus hidup rukun\"!",
+      "skor": 10,
+      "kunci": "Tetangga adalah orang terdekat di sekitar rumah; kita harus hidup rukun.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s1-ur08",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Lengkapi dengan jawaban singkat: Tempat tinggal keluarga yang melindungi dari panas dan hujan adalah ____",
+      "skor": 8,
+      "kunci": "rumah",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b4-s1-ur09",
+      "indikator": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+      "soal": "Jawablah dengan singkat dan jelas: Ruangan tempat ibu menyiapkan dan memasak makanan adalah ____",
+      "skor": 10,
+      "kunci": "dapur",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b4-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Lingkungan Tempat Tinggalku & Gotong Royong\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Gotong royong di rumah: ayah, ibu, dan anak bekerja sama membersihkan halaman agar cepat selesai.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "id": "pjok-bab5-sub1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 5,
+  "babJudul": "Aktivitas Gerak Berirama",
+  "subBabNo": 1,
+  "subBabJudul": "Gerak Langkah Kaki Berirama",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Keterampilan Gerak: Mempraktikkan pola gerak dasar langkah kaki dan ayunan lengan mengikuti irama (ketukan/lagu)."
+  ],
+  "atp": [
+    "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 5, hlm. 131–154",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Irama",
+      "arti": "Bunyi ketukan yang teratur",
+      "contohKalimat": "Kita melangkah mengikuti irama lagu."
+    },
+    {
+      "istilah": "Pemanasan",
+      "arti": "Gerakan ringan sebelum olahraga",
+      "contohKalimat": "Pemanasan mencegah otot cedera."
+    },
+    {
+      "istilah": "Kompak",
+      "arti": "Serempak dan rapi bersama-sama",
+      "contohKalimat": "Regu senam bergerak sangat kompak."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pernahkah kamu ikut senam pagi di sekolah?",
+    "Apa saja yang bisa dipakai sebagai pengiring gerak berirama?"
+  ],
+  "pengertian": "Gerak berirama adalah gerakan tubuh yang dilakukan mengikuti irama, seperti hitungan (1–8), tepuk tangan, peluit, atau musik lagu anak.",
+  "contoh": [
+    "Jalan di tempat sambil menghitung 1 sampai 8.",
+    "Melangkah ke depan dan ke belakang dengan kompak.",
+    "Melangkah ke samping kanan dan kiri.",
+    "Senam pagi hari Jumat di lapangan SD Porong."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+        "Ayo pikirkan sejenak: Pernahkah kamu ikut senam pagi di sekolah? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Gerak Langkah Kaki Berirama! Gerak berirama adalah gerakan tubuh yang dilakukan mengikuti irama, seperti hitungan (1–8), tepuk tangan, peluit, atau musik lagu anak.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Jalan di tempat sambil menghitung 1 sampai 8.",
+        "Melangkah ke depan dan ke belakang dengan kompak.",
+        "Melangkah ke samping kanan dan kiri.",
+        "Senam pagi hari Jumat di lapangan SD Porong."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Pengiring Gerak Berirama)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Gerak Langkah Kaki Berirama. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Pengiring Gerak Berirama",
+        "headers": [
+          "Jenis Pengiring",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "Tanpa musik",
+            "Hitungan 1–8, tepuk tangan, ketukan meja"
+          ],
+          [
+            "Dengan alat sederhana",
+            "Peluit guru, tamborin, kendang"
+          ],
+          [
+            "Dengan musik",
+            "Lagu anak Indonesia (misal: Naik Delman, Gundul Pacul)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Gerak Langkah Kaki Berirama\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Gerak berirama adalah gerak mengikuti irama/ketukan teratur.",
+    "Nama lain gerak berirama adalah senam irama.",
+    "Pengiring gerak berirama: musik, hitungan, tepuk tangan, nyanyian.",
+    "Sebelum olahraga wajib melakukan pemanasan.",
+    "Setelah olahraga lakukan pendinginan dan minum air putih."
+  ],
+  "tahukahKamu": "Senam irama bisa membuat jantung sehat, tubuh lentur, dan hati gembira!",
+  "rangkuman": [
+    "Gerak berirama adalah gerakan tubuh yang dilakukan mengikuti irama, seperti hitungan (1–8), tepuk tangan, peluit, atau musik lagu anak.",
+    "Gerak berirama adalah gerak mengikuti irama/ketukan teratur.",
+    "Nama lain gerak berirama adalah senam irama.",
+    "Pengiring gerak berirama: musik, hitungan, tepuk tangan, nyanyian."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Siswa kelas 1 melakukan senam gerak berirama dengan ceria di lapangan (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Gerak Langkah Kaki Berirama untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, two happy Indonesian elementary students doing morning rhythmic exercise on grass, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 5, tentang Gerak Langkah Kaki Berirama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-5-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b5-s1-pg01",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Gerakan tubuh yang mengikuti ketukan atau musik disebut ....",
+      "pilihan": {
+        "A": "duduk diam",
+        "B": "gerak berirama",
+        "C": "berenang",
+        "D": "tidur siang"
+      },
+      "kunci": "B",
+      "pembahasan": "Gerak berirama selalu selaras dengan irama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg02",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Nama lain dari gerak berirama adalah ....",
+      "pilihan": {
+        "A": "senam irama",
+        "B": "bulu tangkis",
+        "C": "catur",
+        "D": "sepak bola"
+      },
+      "kunci": "A",
+      "pembahasan": "Gerak berirama dikenal juga sebagai senam irama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg03",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Sebelum memulai olahraga, kita wajib melakukan ....",
+      "pilihan": {
+        "A": "makan banyak",
+        "B": "lari sekuat tenaga",
+        "C": "pemanasan",
+        "D": "tidur"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemanasan menyiapkan otot agar tidak cedera.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg04",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Setelah selesai berolahraga, kita melakukan ....",
+      "pilihan": {
+        "A": "pendinginan",
+        "B": "berkelahi",
+        "C": "lompat tinggi",
+        "D": "makan pedas"
+      },
+      "kunci": "A",
+      "pembahasan": "Pendinginan menormalkan napas dan detak jantung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg05",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Hitungan yang biasa dipakai dalam senam irama adalah ....",
+      "pilihan": {
+        "A": "1 sampai 2",
+        "B": "0 saja",
+        "C": "1 sampai 8",
+        "D": "10 sampai 100"
+      },
+      "kunci": "C",
+      "pembahasan": "Hitungan 1–8 membuat gerakan mudah diingat dan kompak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg06",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Contoh pengiring gerak berirama tanpa musik adalah ....",
+      "pilihan": {
+        "A": "tidur",
+        "B": "tepuk tangan dan hitungan",
+        "C": "diam saja",
+        "D": "menulis"
+      },
+      "kunci": "B",
+      "pembahasan": "Tepuk tangan menghasilkan ketukan teratur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg07",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Saat jalan di tempat, pandangan mata mengarah ke ....",
+      "pilihan": {
+        "A": "belakang",
+        "B": "depan",
+        "C": "langit terus",
+        "D": "sepatu terus"
+      },
+      "kunci": "B",
+      "pembahasan": "Pandangan ke depan menjaga keseimbangan tubuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg08",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Saat melangkah ke depan dalam senam, posisi badan harus ....",
+      "pilihan": {
+        "A": "miring ke tanah",
+        "B": "membungkuk jauh",
+        "C": "tegak dan rileks",
+        "D": "jongkok"
+      },
+      "kunci": "C",
+      "pembahasan": "Sikap tegak membuat gerakan indah dan sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg09",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Gerak melangkah ke kanan dan ke kiri melatih otot ....",
+      "pilihan": {
+        "A": "rambut",
+        "B": "telinga",
+        "C": "kuku",
+        "D": "kaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Langkah kaki menguatkan otot tungkai dan kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg10",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Berolahraga senam pagi sebaiknya memakai ....",
+      "pilihan": {
+        "A": "sandal jepit licin",
+        "B": "baju tidur",
+        "C": "jas hujan",
+        "D": "baju olahraga dan sepatu"
+      },
+      "kunci": "D",
+      "pembahasan": "Pakaian olahraga menyerap keringat dan sepatu melindungi kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg11",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Jika gerak berirama dilakukan bersama teman, gerakan harus ....",
+      "pilihan": {
+        "A": "kompak dan serempak",
+        "B": "saling dorong",
+        "C": "beda-beda sendiri",
+        "D": "asal-asalan"
+      },
+      "kunci": "A",
+      "pembahasan": "Kekompakan membuat senam terlihat indah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg12",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Lagu daerah Jawa yang ceria untuk gerak berirama adalah ....",
+      "pilihan": {
+        "A": "lagu sedih pelan",
+        "B": "suara petir",
+        "C": "suara sirine",
+        "D": "Gundul-Gundul Pacul"
+      },
+      "kunci": "D",
+      "pembahasan": "Lagu dolanan anak ceria cocok untuk senam kelas 1.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s1-pg13",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Manfaat melakukan pemanasan sebelum olahraga adalah ....",
+      "pilihan": {
+        "A": "menambah berat tas",
+        "B": "membuat cepat sakit",
+        "C": "membuat mengantuk",
+        "D": "mencegah cedera otot"
+      },
+      "kunci": "D",
+      "pembahasan": "Otot yang lentur tidak mudah terkilir.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg14",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Saat haus setelah senam pagi, minuman terbaik adalah ....",
+      "pilihan": {
+        "A": "air es manis berlebihan",
+        "B": "kopi",
+        "C": "air putih bersih",
+        "D": "minuman bersoda"
+      },
+      "kunci": "C",
+      "pembahasan": "Air putih menggantikan cairan tubuh yang keluar lewat keringat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg15",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Lawan arah langkah ke depan adalah langkah ke ....",
+      "pilihan": {
+        "A": "kanan",
+        "B": "belakang",
+        "C": "kiri",
+        "D": "atas"
+      },
+      "kunci": "B",
+      "pembahasan": "Maju (depan) berlawanan dengan mundur (belakang).",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg16",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Gerak berpindah tempat seperti melangkah dan berlari disebut gerak ....",
+      "pilihan": {
+        "A": "lokomotor",
+        "B": "makan",
+        "C": "tidur",
+        "D": "diam"
+      },
+      "kunci": "A",
+      "pembahasan": "Lokomotor artinya gerak berpindah tempat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg17",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Gerak jalan di tempat tidak berpindah posisi, dilakukan dengan ....",
+      "pilihan": {
+        "A": "mengangkat lutut bergantian",
+        "B": "meloncat ke jalan",
+        "C": "berbaring",
+        "D": "duduk di kursi"
+      },
+      "kunci": "A",
+      "pembahasan": "Kaki kanan dan kiri diangkat bergantian sesuai ketukan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg18",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Alat yang ditiup guru PJOK untuk memberi aba-aba adalah ....",
+      "pilihan": {
+        "A": "sapu",
+        "B": "penggaris",
+        "C": "pensil",
+        "D": "peluit"
+      },
+      "kunci": "D",
+      "pembahasan": "Peluit memberi tanda mulai dan berhenti.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s1-pg19",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Senam irama membuat tubuh menjadi ....",
+      "pilihan": {
+        "A": "sering demam",
+        "B": "lemas terus",
+        "C": "sehat, bugar, dan gembira",
+        "D": "kaku"
+      },
+      "kunci": "C",
+      "pembahasan": "Olahraga teratur meningkatkan kebugaran jasmani.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b5-s1-pg20",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Berapa kali minimal kita dianjurkan bergerak aktif setiap minggu?",
+      "pilihan": {
+        "A": "setahun sekali",
+        "B": "secara rutin beberapa kali seminggu",
+        "C": "tidak pernah",
+        "D": "sebulan sekali"
+      },
+      "kunci": "B",
+      "pembahasan": "Bergerak rutin menjaga kesehatan anak.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b5-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Gerak Langkah Kaki Berirama",
+      "soal": "Tuliskan kembali pengertian tentang \"Gerak Langkah Kaki Berirama\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Gerak berirama adalah gerakan tubuh yang dilakukan mengikuti irama, seperti hitungan (1–8), tepuk tangan, peluit, atau musik lagu anak.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Gerak Langkah Kaki Berirama",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Gerak Langkah Kaki Berirama\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Jalan di tempat sambil menghitung 1 sampai 8. 2) Melangkah ke depan dan ke belakang dengan kompak.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Gerak Langkah Kaki Berirama\"!",
+      "skor": 12,
+      "kunci": "1) Gerak berirama adalah gerak mengikuti irama/ketukan teratur. 2) Nama lain gerak berirama adalah senam irama.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Irama\"!",
+      "skor": 8,
+      "kunci": "Irama artinya bunyi ketukan yang teratur.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Pemanasan\"!",
+      "skor": 8,
+      "kunci": "Pemanasan artinya gerakan ringan sebelum olahraga.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Kompak\"!",
+      "skor": 10,
+      "kunci": "Regu senam bergerak sangat kompak.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Pengiring gerak berirama\"!",
+      "skor": 10,
+      "kunci": "Pengiring gerak berirama: musik, hitungan, tepuk tangan, nyanyian.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s1-ur08",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Lengkapi dengan jawaban singkat: Gerakan tubuh yang mengikuti ketukan atau musik disebut ____",
+      "skor": 8,
+      "kunci": "gerak berirama",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b5-s1-ur09",
+      "indikator": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+      "soal": "Jawablah dengan singkat dan jelas: Setelah selesai berolahraga, kita melakukan ____",
+      "skor": 10,
+      "kunci": "pendinginan",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b5-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Gerak Langkah Kaki Berirama\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Senam pagi hari Jumat di lapangan SD Porong.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

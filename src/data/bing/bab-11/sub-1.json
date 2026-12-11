@@ -1,0 +1,581 @@
+{
+  "id": "bing-bab11-sub1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 11,
+  "babJudul": "Aisyah’s Family",
+  "subBabNo": 1,
+  "subBabJudul": "Family Members (Anggota Keluarga)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Menyebutkan nama anggota keluarga inti dan besar dalam Bahasa Inggris sederhana."
+  ],
+  "atp": [
+    "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 11, hlm. 99–108",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Father",
+      "arti": "Ayah",
+      "contohKalimat": "He is my father."
+    },
+    {
+      "istilah": "Mother",
+      "arti": "Ibu",
+      "contohKalimat": "She is my mother."
+    },
+    {
+      "istilah": "Brother",
+      "arti": "Saudara laki-laki",
+      "contohKalimat": "I have one brother."
+    },
+    {
+      "istilah": "Sister",
+      "arti": "Saudara perempuan",
+      "contohKalimat": "She is my sister."
+    },
+    {
+      "istilah": "Grandfather",
+      "arti": "Kakek",
+      "contohKalimat": "He is my grandfather."
+    },
+    {
+      "istilah": "Grandmother",
+      "arti": "Nenek",
+      "contohKalimat": "She is my grandmother."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa saja yang tinggal di rumahmu?",
+    "Apa Bahasa Inggrisnya ayah dan ibu?"
+  ],
+  "pengertian": "Family artinya keluarga. Keluarga inti terdiri dari ayah (father), ibu (mother), saudara laki-laki (brother), dan saudara perempuan (sister).",
+  "contoh": [
+    "Father = ayah; Mother = ibu.",
+    "Brother = kakak/adik laki-laki; Sister = kakak/adik perempuan.",
+    "Grandfather = kakek; Grandmother = nenek.",
+    "He is my father. She is my mother."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+        "Ayo pikirkan sejenak: Siapa saja yang tinggal di rumahmu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Family Members (Anggota Keluarga)! Family artinya keluarga. Keluarga inti terdiri dari ayah (father), ibu (mother), saudara laki-laki (brother), dan saudara perempuan (sister).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Father = ayah; Mother = ibu.",
+        "Brother = kakak/adik laki-laki; Sister = kakak/adik perempuan.",
+        "Grandfather = kakek; Grandmother = nenek.",
+        "He is my father. She is my mother."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Anggota Keluarga (Family))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Family Members (Anggota Keluarga). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Anggota Keluarga (Family)",
+        "headers": [
+          "English",
+          "Indonesia",
+          "Kata Ganti"
+        ],
+        "rows": [
+          [
+            "Father",
+            "Ayah",
+            "He"
+          ],
+          [
+            "Mother",
+            "Ibu",
+            "She"
+          ],
+          [
+            "Brother",
+            "Saudara laki-laki",
+            "He"
+          ],
+          [
+            "Sister",
+            "Saudara perempuan",
+            "She"
+          ],
+          [
+            "Grandfather",
+            "Kakek",
+            "He"
+          ],
+          [
+            "Grandmother",
+            "Nenek",
+            "She"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Family Members (Anggota Keluarga)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Family = keluarga. Parents = orang tua.",
+    "Father = ayah (He). Mother = ibu (She).",
+    "Brother = saudara laki-laki (He). Sister = saudara perempuan (She).",
+    "Grandfather = kakek (He). Grandmother = nenek (She).",
+    "I love my family = Aku sayang keluargaku."
+  ],
+  "tahukahKamu": "Panggilan singkat yang akrab untuk father adalah \"dad\" dan untuk mother adalah \"mom\"!",
+  "rangkuman": [
+    "Family artinya keluarga. Keluarga inti terdiri dari ayah (father), ibu (mother), saudara laki-laki (brother), dan saudara perempuan (sister).",
+    "Family = keluarga. Parents = orang tua.",
+    "Father = ayah (He). Mother = ibu (She).",
+    "Brother = saudara laki-laki (He). Sister = saudara perempuan (She)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Belajar menyebut anggota keluarga dengan penuh kasih sayang (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Family Members (Anggota Keluarga) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, warm smiling Indonesian family style kids standing neatly, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 11, tentang Family Members (Anggota Keluarga). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-11-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b11-s1-pg01",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"keluarga\" adalah ....",
+      "pilihan": {
+        "A": "family",
+        "B": "friend",
+        "C": "fruit",
+        "D": "farm"
+      },
+      "kunci": "A",
+      "pembahasan": "Family = keluarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg02",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"ayah\" adalah ....",
+      "pilihan": {
+        "A": "aunt",
+        "B": "sister",
+        "C": "father",
+        "D": "mother"
+      },
+      "kunci": "C",
+      "pembahasan": "Father = ayah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg03",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"ibu\" adalah ....",
+      "pilihan": {
+        "A": "brother",
+        "B": "father",
+        "C": "uncle",
+        "D": "mother"
+      },
+      "kunci": "D",
+      "pembahasan": "Mother = ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg04",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"saudara laki-laki\" adalah ....",
+      "pilihan": {
+        "A": "sister",
+        "B": "brother",
+        "C": "mother",
+        "D": "grandmother"
+      },
+      "kunci": "B",
+      "pembahasan": "Brother = kakak/adik laki-laki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg05",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"saudara perempuan\" adalah ....",
+      "pilihan": {
+        "A": "sister",
+        "B": "grandfather",
+        "C": "brother",
+        "D": "father"
+      },
+      "kunci": "A",
+      "pembahasan": "Sister = kakak/adik perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg06",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"kakek\" adalah ....",
+      "pilihan": {
+        "A": "grandmother",
+        "B": "grandfather",
+        "C": "uncle",
+        "D": "brother"
+      },
+      "kunci": "B",
+      "pembahasan": "Grandfather = kakek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg07",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"nenek\" adalah ....",
+      "pilihan": {
+        "A": "sister",
+        "B": "mother",
+        "C": "grandmother",
+        "D": "grandfather"
+      },
+      "kunci": "C",
+      "pembahasan": "Grandmother = nenek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg08",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "... is my father.",
+      "pilihan": {
+        "A": "They",
+        "B": "It",
+        "C": "He",
+        "D": "She"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayah laki-laki → He.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg09",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "... is my mother.",
+      "pilihan": {
+        "A": "It",
+        "B": "She",
+        "C": "He",
+        "D": "We"
+      },
+      "kunci": "B",
+      "pembahasan": "Ibu perempuan → She.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg10",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "... is my sister.",
+      "pilihan": {
+        "A": "He",
+        "B": "Am",
+        "C": "It",
+        "D": "She"
+      },
+      "kunci": "D",
+      "pembahasan": "Sister perempuan → She.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg11",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "... is my brother.",
+      "pilihan": {
+        "A": "He",
+        "B": "She",
+        "C": "Are",
+        "D": "It"
+      },
+      "kunci": "A",
+      "pembahasan": "Brother laki-laki → He.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg12",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "... is my grandfather.",
+      "pilihan": {
+        "A": "We",
+        "B": "She",
+        "C": "It",
+        "D": "He"
+      },
+      "kunci": "D",
+      "pembahasan": "Grandfather laki-laki → He.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b11-s1-pg13",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "... is my grandmother.",
+      "pilihan": {
+        "A": "She",
+        "B": "He",
+        "C": "They",
+        "D": "It"
+      },
+      "kunci": "A",
+      "pembahasan": "Grandmother perempuan → She.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s1-pg14",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Arti kalimat \"I love my family\" adalah ....",
+      "pilihan": {
+        "A": "Selamat pagi",
+        "B": "Aku punya buku",
+        "C": "Ini sekolahku",
+        "D": "Aku sayang keluargaku"
+      },
+      "kunci": "D",
+      "pembahasan": "Love = sayang/cinta.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s1-pg15",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Ayah dan ibu bersama-sama disebut ....",
+      "pilihan": {
+        "A": "parents",
+        "B": "students",
+        "C": "fruits",
+        "D": "animals"
+      },
+      "kunci": "A",
+      "pembahasan": "Parents = orang tua.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s1-pg16",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Bahasa Inggris dari \"bayi\" adalah ....",
+      "pilihan": {
+        "A": "dad",
+        "B": "boy",
+        "C": "baby",
+        "D": "mom"
+      },
+      "kunci": "C",
+      "pembahasan": "Baby = bayi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s1-pg17",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Panggilan akrab untuk \"mother\" adalah ....",
+      "pilihan": {
+        "A": "dad",
+        "B": "mom",
+        "C": "bro",
+        "D": "son"
+      },
+      "kunci": "B",
+      "pembahasan": "Mom / mommy = ibu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s1-pg18",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Panggilan akrab untuk \"father\" adalah ....",
+      "pilihan": {
+        "A": "sis",
+        "B": "dad",
+        "C": "mom",
+        "D": "aunt"
+      },
+      "kunci": "B",
+      "pembahasan": "Dad / daddy = ayah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b11-s1-pg19",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Huruf yang hilang: f a t h _ r ....",
+      "pilihan": {
+        "A": "a",
+        "B": "i",
+        "C": "e",
+        "D": "o"
+      },
+      "kunci": "C",
+      "pembahasan": "Ejaan benar: father.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b11-s1-pg20",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Huruf yang hilang: m o t h _ r ....",
+      "pilihan": {
+        "A": "i",
+        "B": "u",
+        "C": "a",
+        "D": "e"
+      },
+      "kunci": "D",
+      "pembahasan": "Ejaan benar: mother.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b11-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Family Members (Anggota Keluarga)",
+      "soal": "Tuliskan kembali pengertian tentang \"Family Members (Anggota Keluarga)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Family artinya keluarga. Keluarga inti terdiri dari ayah (father), ibu (mother), saudara laki-laki (brother), dan saudara perempuan (sister).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Family Members (Anggota Keluarga)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Family Members (Anggota Keluarga)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Father = ayah; Mother = ibu. 2) Brother = kakak/adik laki-laki; Sister = kakak/adik perempuan.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Family Members (Anggota Keluarga)\"!",
+      "skor": 12,
+      "kunci": "1) Family = keluarga. Parents = orang tua. 2) Father = ayah (He). Mother = ibu (She).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Father\"!",
+      "skor": 8,
+      "kunci": "Father artinya ayah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Mother\"!",
+      "skor": 8,
+      "kunci": "Mother artinya ibu.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Brother\"!",
+      "skor": 10,
+      "kunci": "I have one brother.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Brother = saudara laki-laki (He)\"!",
+      "skor": 10,
+      "kunci": "Brother = saudara laki-laki (He). Sister = saudara perempuan (She).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b11-s1-ur08",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Lengkapi dengan jawaban singkat: Bahasa Inggris dari \"keluarga\" adalah ____",
+      "skor": 8,
+      "kunci": "family",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b11-s1-ur09",
+      "indikator": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+      "soal": "Jawablah dengan singkat dan jelas: Bahasa Inggris dari \"saudara laki-laki\" adalah ____",
+      "skor": 10,
+      "kunci": "brother",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b11-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Family Members (Anggota Keluarga)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: He is my father. She is my mother.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,556 @@
+{
+  "id": "pjok-bab5-sub2",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 5,
+  "babJudul": "Aktivitas Gerak Berirama",
+  "subBabNo": 2,
+  "subBabJudul": "Ayunan Lengan Berirama",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Keterampilan Gerak: Mempraktikkan pola gerak dasar langkah kaki dan ayunan lengan mengikuti irama (ketukan/lagu)."
+  ],
+  "atp": [
+    "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 5, hlm. 131–154",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Lentur",
+      "arti": "Mudah digerakkan, tidak kaku",
+      "contohKalimat": "Ayunan lengan dilakukan dengan lentur."
+    },
+    {
+      "istilah": "Nonlokomotor",
+      "arti": "Gerak di tempat tanpa berpindah",
+      "contohKalimat": "Mengayun lengan di tempat adalah gerak nonlokomotor."
+    },
+    {
+      "istilah": "Kombinasi",
+      "arti": "Gabungan dua gerakan atau lebih",
+      "contohKalimat": "Kombinasi jalan dan ayunan tangan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Gerakan alam apa yang mirip ayunan lengan ke kiri dan kanan?",
+    "Mengapa jarak antar teman tidak boleh terlalu rapat saat senam?"
+  ],
+  "pengertian": "Ayunan lengan adalah gerakan menggerakkan satu atau kedua lengan dengan lentur ke berbagai arah mengikuti hitungan atau musik.",
+  "contoh": [
+    "Mengayun kedua lengan ke depan dan ke belakang.",
+    "Mengayun kedua lengan ke samping kanan dan kiri seperti pohon tertiup angin.",
+    "Mengangkat kedua lengan ke atas lalu menurunkannya pelan.",
+    "Kombinasi jalan di tempat sambil mengayun lengan."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+        "Ayo pikirkan sejenak: Gerakan alam apa yang mirip ayunan lengan ke kiri dan kanan? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Ayunan Lengan Berirama! Ayunan lengan adalah gerakan menggerakkan satu atau kedua lengan dengan lentur ke berbagai arah mengikuti hitungan atau musik.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Mengayun kedua lengan ke depan dan ke belakang.",
+        "Mengayun kedua lengan ke samping kanan dan kiri seperti pohon tertiup angin.",
+        "Mengangkat kedua lengan ke atas lalu menurunkannya pelan.",
+        "Kombinasi jalan di tempat sambil mengayun lengan."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Variasi Ayunan Lengan Kelas 1)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Ayunan Lengan Berirama. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Variasi Ayunan Lengan Kelas 1",
+        "headers": [
+          "Gerakan",
+          "Arah Lengan",
+          "Manfaat"
+        ],
+        "rows": [
+          [
+            "Ayunan 1 lengan",
+            "Depan–belakang bergantian",
+            "Melenturkan bahu"
+          ],
+          [
+            "Ayunan 2 lengan",
+            "Kanan–kiri bersama",
+            "Melatih keseimbangan"
+          ],
+          [
+            "Meniru burung terbang",
+            "Naik–turun di samping",
+            "Menguatkan otot lengan"
+          ],
+          [
+            "Meniru pohon tertiup angin",
+            "Ke atas lalu miring kiri-kanan",
+            "Melenturkan pinggang"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Ayunan Lengan Berirama\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Ayunan lengan melatih kelenturan bahu dan kekuatan otot lengan.",
+    "Mengayun lengan di tempat termasuk gerak nonlokomotor.",
+    "Saat senam, rentangkan tangan untuk menjaga jarak aman dengan teman.",
+    "Gerakan meniru burung terbang: lengan dikebakkan naik-turun.",
+    "Gerakan dilakukan rileks, tidak kaku, dan mengikuti irama."
+  ],
+  "tahukahKamu": "Rentangan tangan saat baris (\"Lencang kanan / rentangkan tangan!\") bertujuan agar tangan kita tidak menabrak teman saat mengayun!",
+  "rangkuman": [
+    "Ayunan lengan adalah gerakan menggerakkan satu atau kedua lengan dengan lentur ke berbagai arah mengikuti hitungan atau musik.",
+    "Ayunan lengan melatih kelenturan bahu dan kekuatan otot lengan.",
+    "Mengayun lengan di tempat termasuk gerak nonlokomotor.",
+    "Saat senam, rentangkan tangan untuk menjaga jarak aman dengan teman."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Mengayun kedua lengan ke atas dan samping sesuai hitungan guru (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Ayunan Lengan Berirama untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian 1st grade kids stretching arms upward cheerfully outdoors, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 5, tentang Ayunan Lengan Berirama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-5-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b5-s2-pg01",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Mengayun lengan di tempat termasuk gerak ....",
+      "pilihan": {
+        "A": "berenang",
+        "B": "lokomotor",
+        "C": "nonlokomotor",
+        "D": "lari cepat"
+      },
+      "kunci": "C",
+      "pembahasan": "Nonlokomotor adalah gerak tanpa berpindah tempat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg02",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Ayunan lengan terutama melatih kelenturan otot ....",
+      "pilihan": {
+        "A": "kaki saja",
+        "B": "bahu dan lengan",
+        "C": "jari kaki",
+        "D": "leher saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Bahu dan lengan menjadi kuat dan lentur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg03",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Agar tangan tidak mengenai teman saat mengayun, kita harus ....",
+      "pilihan": {
+        "A": "berputar cepat",
+        "B": "menjaga jarak barisan",
+        "C": "berdiri sangat rapat",
+        "D": "menutup mata"
+      },
+      "kunci": "B",
+      "pembahasan": "Rentangkan tangan untuk mengatur jarak aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg04",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Mengepakkan kedua lengan naik dan turun menirukan gerak ....",
+      "pilihan": {
+        "A": "ikan berenang",
+        "B": "burung terbang",
+        "C": "batu diam",
+        "D": "ular melata"
+      },
+      "kunci": "B",
+      "pembahasan": "Sayap burung bergerak naik-turun.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg05",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Mengangkat kedua tangan lalu melenggok kiri-kanan menirukan ....",
+      "pilihan": {
+        "A": "pohon tertiup angin",
+        "B": "tembok",
+        "C": "sepeda parkir",
+        "D": "meja kayu"
+      },
+      "kunci": "A",
+      "pembahasan": "Dahan pohon bergoyang lembut saat tertiup angin.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg06",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Saat mengayun lengan, otot bahu sebaiknya ....",
+      "pilihan": {
+        "A": "rileks dan lentur",
+        "B": "dihentak kasar",
+        "C": "ditegangkan keras",
+        "D": "sangat kaku"
+      },
+      "kunci": "A",
+      "pembahasan": "Gerakan lentur terasa nyaman dan aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg07",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Sikap awal sebelum mengayun lengan adalah berdiri ....",
+      "pilihan": {
+        "A": "duduk bersila",
+        "B": "jongkok rendah",
+        "C": "tegak, kaki sedikit dibuka",
+        "D": "tiduran"
+      },
+      "kunci": "C",
+      "pembahasan": "Posisi berdiri tegak menjaga keseimbangan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg08",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Ketika kaki kiri melangkah ke depan, tangan yang diayun ke depan adalah tangan ....",
+      "pilihan": {
+        "A": "ditekuk ke belakang",
+        "B": "diam semua",
+        "C": "kanan",
+        "D": "kiri juga"
+      },
+      "kunci": "C",
+      "pembahasan": "Gerak silang (kaki kiri–tangan kanan) menjaga keseimbangan alami.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg09",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Memutar kedua lengan perlahan berbentuk lingkaran melatih sendi ....",
+      "pilihan": {
+        "A": "bahu",
+        "B": "tumit",
+        "C": "lutut",
+        "D": "jari kaki"
+      },
+      "kunci": "A",
+      "pembahasan": "Sendi bahu bisa berputar ke segala arah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg10",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Gabungan langkah kaki dan ayunan lengan disebut ....",
+      "pilihan": {
+        "A": "gerak kombinasi",
+        "B": "gerak diam",
+        "C": "gerak tidur",
+        "D": "istirahat"
+      },
+      "kunci": "A",
+      "pembahasan": "Kombinasi memadukan dua gerakan sekaligus.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg11",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Bertepuk tangan di atas kepala dilakukan saat lengan berada di ....",
+      "pilihan": {
+        "A": "bawah lutut",
+        "B": "saku celana",
+        "C": "belakang punggung",
+        "D": "atas"
+      },
+      "kunci": "D",
+      "pembahasan": "Tangan diangkat lurus ke atas lalu bertepuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg12",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Jika tangan mulai terasa lelah saat senam, kita ....",
+      "pilihan": {
+        "A": "menangis keras",
+        "B": "memaksa sampai sakit",
+        "C": "mendorong teman",
+        "D": "istirahat sejenak dan atur napas"
+      },
+      "kunci": "D",
+      "pembahasan": "Dengarkan kondisi tubuh dan ikuti arahan guru.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b5-s2-pg13",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Memegang pinggang lalu memiringkan badan kiri-kanan melatih kelenturan ....",
+      "pilihan": {
+        "A": "telinga",
+        "B": "rambut",
+        "C": "tumit",
+        "D": "pinggang"
+      },
+      "kunci": "D",
+      "pembahasan": "Otot pinggang menjadi lentur dan tidak mudah pegal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s2-pg14",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Meniru kupu-kupu terbang dilakukan dengan ayunan lengan yang ....",
+      "pilihan": {
+        "A": "kaku",
+        "B": "sangat kasar",
+        "C": "lembut dan ringan",
+        "D": "memukul teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Sayap kupu-kupu mengepak lembut.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s2-pg15",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Posisi telapak tangan saat mendorong ke depan menghadap ke ....",
+      "pilihan": {
+        "A": "wajah sendiri",
+        "B": "depan",
+        "C": "bawah tanah",
+        "D": "atas langit"
+      },
+      "kunci": "B",
+      "pembahasan": "Dorongan ke depan dengan telapak menghadap depan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s2-pg16",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Aba-aba \"Rentangkan tangan, gerak!\" bertujuan untuk ....",
+      "pilihan": {
+        "A": "pulang sekolah",
+        "B": "mulai berlari",
+        "C": "duduk bersama",
+        "D": "mengatur jarak antar siswa"
+      },
+      "kunci": "D",
+      "pembahasan": "Siswa tidak saling bersenggolan saat senam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s2-pg17",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Jika senam diiringi lagu cepat, ayunan lengan menjadi lebih ....",
+      "pilihan": {
+        "A": "berhenti",
+        "B": "tertidur",
+        "C": "bersemangat mengikuti tempo",
+        "D": "diam saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Tempo gerakan selalu menyesuaikan tempo irama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s2-pg18",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Gerakan menarik napas dalam sambil mengangkat tangan dilakukan saat ....",
+      "pilihan": {
+        "A": "pendinginan",
+        "B": "saat makan",
+        "C": "saat ulangan",
+        "D": "tengah berlari"
+      },
+      "kunci": "A",
+      "pembahasan": "Pendinginan menenangkan napas setelah olahraga.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b5-s2-pg19",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Mengayun lengan ke samping kanan lalu ke samping ....",
+      "pilihan": {
+        "A": "depan saja",
+        "B": "dalam tas",
+        "C": "bawah tanah",
+        "D": "kiri"
+      },
+      "kunci": "D",
+      "pembahasan": "Gerakan seimbang kanan dan kiri.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b5-s2-pg20",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Setelah berkeringat banyak seusai PJOK, kita sebaiknya ....",
+      "pilihan": {
+        "A": "minum air keran mentah",
+        "B": "mengelap keringat dan ganti baju kering",
+        "C": "tidak mandi",
+        "D": "tidur dengan baju basah"
+      },
+      "kunci": "B",
+      "pembahasan": "Baju basah keringat bisa memicu gatal dan masuk angin.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b5-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Ayunan Lengan Berirama",
+      "soal": "Tuliskan kembali pengertian tentang \"Ayunan Lengan Berirama\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Ayunan lengan adalah gerakan menggerakkan satu atau kedua lengan dengan lentur ke berbagai arah mengikuti hitungan atau musik.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Ayunan Lengan Berirama",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Ayunan Lengan Berirama\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Mengayun kedua lengan ke depan dan ke belakang. 2) Mengayun kedua lengan ke samping kanan dan kiri seperti pohon tertiup angin.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Ayunan Lengan Berirama\"!",
+      "skor": 12,
+      "kunci": "1) Ayunan lengan melatih kelenturan bahu dan kekuatan otot lengan. 2) Mengayun lengan di tempat termasuk gerak nonlokomotor.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Lentur\"!",
+      "skor": 8,
+      "kunci": "Lentur artinya mudah digerakkan, tidak kaku.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Nonlokomotor\"!",
+      "skor": 8,
+      "kunci": "Nonlokomotor artinya gerak di tempat tanpa berpindah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Kombinasi\"!",
+      "skor": 10,
+      "kunci": "Kombinasi jalan dan ayunan tangan.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Saat senam, rentangkan tangan untuk menjaga jarak aman dengan teman\"!",
+      "skor": 10,
+      "kunci": "Saat senam, rentangkan tangan untuk menjaga jarak aman dengan teman.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b5-s2-ur08",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Lengkapi dengan jawaban singkat: Mengayun lengan di tempat termasuk gerak ____",
+      "skor": 8,
+      "kunci": "nonlokomotor",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b5-s2-ur09",
+      "indikator": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+      "soal": "Jawablah dengan singkat dan jelas: Mengepakkan kedua lengan naik dan turun menirukan gerak ____",
+      "skor": 10,
+      "kunci": "burung terbang",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b5-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Ayunan Lengan Berirama\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Kombinasi jalan di tempat sambil mengayun lengan.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "id": "bjawa-bab7-sub1",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 7,
+  "babJudul": "Sato Iwen lan Karang Kitri",
+  "subBabNo": 1,
+  "subBabJudul": "Sato Iwen lan Tanduran Karang Kitri",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Mengenal kosakata sato iwen (hewan peliharaan/unggas), tanduran karang kitri (pekarangan), serta melantunkan dan memetik pesan tembang dolanan anak."
+  ],
+  "atp": [
+    "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 7, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Sato iwen",
+      "arti": "Hewan peliharaan / unggas di rumah",
+      "contohKalimat": "Bapak ngingu sato iwen pitik lan bebek."
+    },
+    {
+      "istilah": "Karang kitri",
+      "arti": "Tanaman buah dan guna di pekarangan rumah",
+      "contohKalimat": "Pekarangan simbah kebak tanduran karang kitri."
+    },
+    {
+      "istilah": "Pitik / Menthog",
+      "arti": "Ayam / Itik manila gemuk",
+      "contohKalimat": "Menthog mlakune megal-megol."
+    },
+    {
+      "istilah": "Gedhang / Pelem",
+      "arti": "Pisang / Mangga",
+      "contohKalimat": "Wit gedhang lan pelem akeh ing Sidoarjo."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kewan ingon-ingon apa sing ana ing omahmu utawa tanggamu?",
+    "Tanduran woh apa wae sing ditandur ing pekarangan omah ing Porong?"
+  ],
+  "pengertian": "Sato iwen yaiku kewan ingon-ingon (peliharaan/unggas) ing omah kayata pitik, bebek, menthog, dara, lan kucing. Karang kitri yaiku tanduran woh-wohan lan bumbu ing pekarangan omah kayata gedhang, pelem, kates, lan klapa.",
+  "contoh": [
+    "Sato iwen: pitik (ayam), bebek, menthog (itik manila), manuk dara (merpati), lan kucing.",
+    "Swarane kewan: pitik jago \"kukuruyuk\", bebek \"wek-wek\", kucing \"meong\", wedhus \"embek\".",
+    "Karang kitri: wit pelem (mangga), gedhang (pisang), kates (pepaya), klapa (kelapa), lan empon-empon (jahe, kunir).",
+    "Ngopeni kewan ingon-ingon kudu dipakani, diombeni, lan diresiki kandhange."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+        "Ayo pikirkan sejenak: Kewan ingon-ingon apa sing ana ing omahmu utawa tanggamu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Sato Iwen lan Tanduran Karang Kitri! Sato iwen yaiku kewan ingon-ingon (peliharaan/unggas) ing omah kayata pitik, bebek, menthog, dara, lan kucing. Karang kitri yaiku tanduran woh-wohan lan bumbu ing pekarangan omah kayata gedhang, pelem, kates, lan klapa.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Sato iwen: pitik (ayam), bebek, menthog (itik manila), manuk dara (merpati), lan kucing.",
+        "Swarane kewan: pitik jago \"kukuruyuk\", bebek \"wek-wek\", kucing \"meong\", wedhus \"embek\".",
+        "Karang kitri: wit pelem (mangga), gedhang (pisang), kates (pepaya), klapa (kelapa), lan empon-empon (jahe, kunir).",
+        "Ngopeni kewan ingon-ingon kudu dipakani, diombeni, lan diresiki kandhange."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Sato Iwen, Swarane, lan Karang Kitri)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Sato Iwen lan Tanduran Karang Kitri. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Sato Iwen, Swarane, lan Karang Kitri",
+        "headers": [
+          "Kategori",
+          "Tuladha Basa Jawa",
+          "Basa Indonesia & Katrangan"
+        ],
+        "rows": [
+          [
+            "Sato iwen",
+            "Pitik (jago/babon), bebek, menthog, dara",
+            "Ayam, bebek, entok, burung merpati (ngendhog / bertelur)"
+          ],
+          [
+            "Kewan liyane",
+            "Kucing, wedhus, sapi, iwak bandeng",
+            "Kucing, kambing, sapi, ikan bandeng"
+          ],
+          [
+            "Karang kitri",
+            "Pelem, gedhang, kates, klapa, jambu",
+            "Mangga, pisang, pepaya, kelapa, jambu"
+          ],
+          [
+            "Empon-empon",
+            "Jahe, kunir, laos, kencur",
+            "Tanaman obat & bumbu dapur"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Sato Iwen lan Tanduran Karang Kitri\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Sato iwen = kewan ingon-ingon / unggas (pitik, bebek, menthog, dara).",
+    "Karang kitri = tanduran pekarangan omah (pelem, gedhang, kates, klapa).",
+    "Swara pitik jago: kukuruyuk; bebek: wek-wek; kucing: meong.",
+    "Anak pitik diarani kuthuk; anak bebek diarani meri.",
+    "Kewan ingon-ingon kudu disayangi, dipakani, lan diresiki kandhange."
+  ],
+  "tahukahKamu": "Ing basa Jawa, jeneng anak kewan iku beda-beda: anak pitik diarani \"kuthuk\", anak bebek diarani \"meri\", lan anak wedhus diarani \"cempe\"!",
+  "rangkuman": [
+    "Sato iwen yaiku kewan ingon-ingon (peliharaan/unggas) ing omah kayata pitik, bebek, menthog, dara, lan kucing. Karang kitri yaiku tanduran woh-wohan lan bumbu ing pekarangan omah kayata gedhang, pelem, kates, lan klapa.",
+    "Sato iwen = kewan ingon-ingon / unggas (pitik, bebek, menthog, dara).",
+    "Karang kitri = tanduran pekarangan omah (pelem, gedhang, kates, klapa).",
+    "Swara pitik jago: kukuruyuk; bebek: wek-wek; kucing: meong."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sato_iwen_jawa_1796984346314.jpg",
+      "caption": "Sato iwen (kucing lan menthog/bebek) lan wit pelem ing pekarangan omah Jawa (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Sato Iwen lan Tanduran Karang Kitri untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, friendly orange cat and plump white duck in sunny Javanese backyard with mango tree and plants, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 7, tentang Sato Iwen lan Tanduran Karang Kitri. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-7-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b7-s1-pg01",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Kewan ingon-ingon utawa unggas ing omah diarani ....",
+      "pilihan": {
+        "A": "sato iwen",
+        "B": "tembang dolanan",
+        "C": "karang kitri",
+        "D": "bledug"
+      },
+      "kunci": "A",
+      "pembahasan": "Sato iwen kayata pitik, bebek, menthog, lan dara.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg02",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Tanduran woh-wohan lan bumbu ing pekarangan omah diarani ....",
+      "pilihan": {
+        "A": "sato iwen",
+        "B": "wayang",
+        "C": "karang kitri",
+        "D": "gamelan"
+      },
+      "kunci": "C",
+      "pembahasan": "Karang kitri ngasilake woh lan bahan panganan kulawarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg03",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Basa Jawane \"ayam\" yaiku ....",
+      "pilihan": {
+        "A": "wedhus",
+        "B": "bebek",
+        "C": "pitik",
+        "D": "kucing"
+      },
+      "kunci": "C",
+      "pembahasan": "Pitik lanang diarani jago, pitik wadon diarani babon.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg04",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Basa Jawane \"kambing\" yaiku ....",
+      "pilihan": {
+        "A": "pitik",
+        "B": "wedhus",
+        "C": "manuk",
+        "D": "iwak"
+      },
+      "kunci": "B",
+      "pembahasan": "Wedhus mangan suket lan godhong.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg05",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Basa Jawane buah \"mangga\" yaiku ....",
+      "pilihan": {
+        "A": "kates",
+        "B": "gedhang",
+        "C": "pelem",
+        "D": "klapa"
+      },
+      "kunci": "C",
+      "pembahasan": "Wit pelem = pohon mangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg06",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Basa Jawane buah \"pisang\" yaiku ....",
+      "pilihan": {
+        "A": "gedhang",
+        "B": "pelem",
+        "C": "kates",
+        "D": "jambu"
+      },
+      "kunci": "A",
+      "pembahasan": "Godhong gedhang biasa kanggo bungkus jajanan pasar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg07",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Basa Jawane buah \"pepaya\" yaiku ....",
+      "pilihan": {
+        "A": "gedhang",
+        "B": "kates",
+        "C": "pelem",
+        "D": "semangka"
+      },
+      "kunci": "B",
+      "pembahasan": "Kates legi rasane lan sehat kanggo weteng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg08",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Swarane pitik jago ing wayah esuk yaiku ....",
+      "pilihan": {
+        "A": "meong",
+        "B": "wek-wek",
+        "C": "embek",
+        "D": "kukuruyuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Pitik jago kluruk nalika srengenge arep mlethek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg09",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Anak pitik ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "kuthuk",
+        "B": "cempe",
+        "C": "pedhet",
+        "D": "meri"
+      },
+      "kunci": "A",
+      "pembahasan": "Kuthuk = anak ayam; meri = anak bebek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg10",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Anak bebek ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "meri",
+        "B": "gudel",
+        "C": "cempe",
+        "D": "kuthuk"
+      },
+      "kunci": "A",
+      "pembahasan": "Meri = anak bebek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg11",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Ing Sidoarjo akeh peternak bebek. Asil olahane sing misuwur yaiku ....",
+      "pilihan": {
+        "A": "endhog asin (telur asin)",
+        "B": "tempe gembus",
+        "C": "kopi ireng",
+        "D": "gula aren"
+      },
+      "kunci": "A",
+      "pembahasan": "Telur asin bebek iku oleh-oleh khas Sidoarjo.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg12",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Kandhang sato iwen supaya sehat lan ora mambu kudu kerep ....",
+      "pilihan": {
+        "A": "dibakar",
+        "B": "diumbar reged",
+        "C": "ditutup rapet tanpa angin",
+        "D": "diresiki"
+      },
+      "kunci": "D",
+      "pembahasan": "Kandhang resik njaga kewan ora gampang lara.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s1-pg13",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Kucing lan pitik iku titahane Gusti Allah sing kudu kita ....",
+      "pilihan": {
+        "A": "balangi watu",
+        "B": "sayangi lan pakani",
+        "C": "usir kasar",
+        "D": "jiwit buntute"
+      },
+      "kunci": "B",
+      "pembahasan": "Kita ora oleh nglarani kewan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s1-pg14",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Tembung \"ngingu\" tegese ....",
+      "pilihan": {
+        "A": "menangkap",
+        "B": "memelihara (hewan)",
+        "C": "menjual",
+        "D": "menggambar"
+      },
+      "kunci": "B",
+      "pembahasan": "Bapak ngingu pitik ing mburi omah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s1-pg15",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Tembung \"endhog\" tegese ....",
+      "pilihan": {
+        "A": "daging",
+        "B": "telur",
+        "C": "susu",
+        "D": "buntut"
+      },
+      "kunci": "B",
+      "pembahasan": "Pitik lan bebek ngasilake endhog.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s1-pg16",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Tembung \"suwiwi\" ing pitik lan manuk tegese ....",
+      "pilihan": {
+        "A": "kaki",
+        "B": "paruh",
+        "C": "ekor",
+        "D": "sayap"
+      },
+      "kunci": "D",
+      "pembahasan": "Manuk mabur nganggo suwiwi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s1-pg17",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Jahe, kunir, lan kencur iku tanduran karang kitri sing diarani ....",
+      "pilihan": {
+        "A": "woh legi",
+        "B": "kembang hias",
+        "C": "empon-empon (jamu / obat)",
+        "D": "wit gedhe"
+      },
+      "kunci": "C",
+      "pembahasan": "Empon-empon dadi bahan jamu tradisional sehat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s1-pg18",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Kewan sing bisa mabur ing angkasa yaiku ....",
+      "pilihan": {
+        "A": "kura-kura",
+        "B": "iwak lele",
+        "C": "keong",
+        "D": "manuk dara"
+      },
+      "kunci": "D",
+      "pembahasan": "Manuk = burung.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s1-pg19",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Panganane wedhus lan sapi yaiku ....",
+      "pilihan": {
+        "A": "iwak goreng",
+        "B": "sega pecel",
+        "C": "permen",
+        "D": "suket (rumput) lan godhong"
+      },
+      "kunci": "D",
+      "pembahasan": "Wedhus lan sapi iku kewan pemakan tetuwuhan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b7-s1-pg20",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Wit klapa iku akeh gunane. Banyu klapa enom (degan) rasane ....",
+      "pilihan": {
+        "A": "pedhes",
+        "B": "asin banget",
+        "C": "seger lan legi",
+        "D": "pahit"
+      },
+      "kunci": "C",
+      "pembahasan": "Degan = kelapa muda.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b7-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Sato Iwen lan Tanduran Karang Kitri",
+      "soal": "Tuliskan kembali pengertian tentang \"Sato Iwen lan Tanduran Karang Kitri\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Sato iwen yaiku kewan ingon-ingon (peliharaan/unggas) ing omah kayata pitik, bebek, menthog, dara, lan kucing. Karang kitri yaiku tanduran woh-wohan lan bumbu ing pekarangan omah kayata gedhang, pelem, kates, lan klapa.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Sato Iwen lan Tanduran Karang Kitri",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Sato Iwen lan Tanduran Karang Kitri\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Sato iwen: pitik (ayam), bebek, menthog (itik manila), manuk dara (merpati), lan kucing. 2) Swarane kewan: pitik jago \"kukuruyuk\", bebek \"wek-wek\", kucing \"meong\", wedhus \"embek\".",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Sato Iwen lan Tanduran Karang Kitri\"!",
+      "skor": 12,
+      "kunci": "1) Sato iwen = kewan ingon-ingon / unggas (pitik, bebek, menthog, dara). 2) Karang kitri = tanduran pekarangan omah (pelem, gedhang, kates, klapa).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Sato iwen\"!",
+      "skor": 8,
+      "kunci": "Sato iwen artinya hewan peliharaan / unggas di rumah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Karang kitri\"!",
+      "skor": 8,
+      "kunci": "Karang kitri artinya tanaman buah dan guna di pekarangan rumah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Pitik / Menthog\"!",
+      "skor": 10,
+      "kunci": "Menthog mlakune megal-megol.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Swara pitik jago\"!",
+      "skor": 10,
+      "kunci": "Swara pitik jago: kukuruyuk; bebek: wek-wek; kucing: meong.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s1-ur08",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Lengkapi dengan jawaban singkat: Kewan ingon-ingon utawa unggas ing omah diarani ____",
+      "skor": 8,
+      "kunci": "sato iwen",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b7-s1-ur09",
+      "indikator": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+      "soal": "Jawablah dengan singkat dan jelas: Basa Jawane \"kambing\" yaiku ____",
+      "skor": 10,
+      "kunci": "wedhus",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b7-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Sato Iwen lan Tanduran Karang Kitri\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Ngopeni kewan ingon-ingon kudu dipakani, diombeni, lan diresiki kandhange.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

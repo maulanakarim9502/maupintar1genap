@@ -1,0 +1,551 @@
+{
+  "id": "bindo-bab7-sub2",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 7,
+  "babJudul": "Aku Ingin",
+  "subBabNo": 2,
+  "subBabJudul": "Mengenal Uang Rupiah dan Menabung",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Membaca & Menyimak: Membedakan kebutuhan dan keinginan sederhana serta mengenal uang dan kebiasaan menabung."
+  ],
+  "atp": [
+    "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 159–184",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Rupiah",
+      "arti": "Mata uang resmi negara Indonesia",
+      "contohKalimat": "Harga pensil ini dua ribu rupiah."
+    },
+    {
+      "istilah": "Uang logam",
+      "arti": "Uang berbentuk koin bulat keras",
+      "contohKalimat": "Koin lima ratus rupiah berwarna perak."
+    },
+    {
+      "istilah": "Uang kertas",
+      "arti": "Uang berbentuk lembaran persegi panjang",
+      "contohKalimat": "Simpan uang kertas dengan rapi."
+    },
+    {
+      "istilah": "Menabung",
+      "arti": "Menyimpan sebagian uang untuk nanti",
+      "contohKalimat": "Lani menabung di celengan setiap hari."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa nama mata uang negara Indonesia?",
+    "Apa bedanya uang logam dan uang kertas?"
+  ],
+  "pengertian": "Uang adalah alat tukar yang sah untuk membeli barang atau jasa. Mata uang negara Indonesia adalah Rupiah (Rp).",
+  "contoh": [
+    "Uang logam (koin): Rp100, Rp200, Rp500, dan Rp1.000.",
+    "Uang kertas: Rp1.000, Rp2.000, Rp5.000, Rp10.000, dan seterusnya.",
+    "Bimo membeli sepotong kue di kantin memakai uang Rp2.000.",
+    "Menabung Rp1.000 setiap hari di celengan kotak."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+        "Ayo pikirkan sejenak: Apa nama mata uang negara Indonesia? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Mengenal Uang Rupiah dan Menabung! Uang adalah alat tukar yang sah untuk membeli barang atau jasa. Mata uang negara Indonesia adalah Rupiah (Rp).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Uang logam (koin): Rp100, Rp200, Rp500, dan Rp1.000.",
+        "Uang kertas: Rp1.000, Rp2.000, Rp5.000, Rp10.000, dan seterusnya.",
+        "Bimo membeli sepotong kue di kantin memakai uang Rp2.000.",
+        "Menabung Rp1.000 setiap hari di celengan kotak."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Jenis Uang Rupiah di Indonesia)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Mengenal Uang Rupiah dan Menabung. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Jenis Uang Rupiah di Indonesia",
+        "headers": [
+          "Jenis",
+          "Bentuk",
+          "Contoh Pecahan"
+        ],
+        "rows": [
+          [
+            "Uang Logam",
+            "Bulat pipih (koin)",
+            "Rp100, Rp200, Rp500, Rp1.000"
+          ],
+          [
+            "Uang Kertas",
+            "Persegi panjang",
+            "Rp1.000, Rp2.000, Rp5.000, Rp10.000, Rp20.000, Rp50.000, Rp100.000"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Mengenal Uang Rupiah dan Menabung\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Mata uang negara Indonesia adalah Rupiah (ditulis Rp).",
+    "Uang di Indonesia ada 2 jenis: uang logam dan uang kertas.",
+    "Uang digunakan sebagai alat pembayaran saat berbelanja.",
+    "Menjaga uang kertas dengan tidak melipat kasar atau mencoretnya.",
+    "Kita bisa menabung di celengan, sekolah, atau bank."
+  ],
+  "tahukahKamu": "Bank Indonesia adalah lembaga resmi yang mencetak dan mengedarkan uang Rupiah di Indonesia!",
+  "rangkuman": [
+    "Uang adalah alat tukar yang sah untuk membeli barang atau jasa. Mata uang negara Indonesia adalah Rupiah (Rp).",
+    "Mata uang negara Indonesia adalah Rupiah (ditulis Rp).",
+    "Uang di Indonesia ada 2 jenis: uang logam dan uang kertas.",
+    "Uang digunakan sebagai alat pembayaran saat berbelanja."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_menabung_profesi_1796984345952.jpg",
+      "caption": "Siswa kelas 1 rajin menabung koin Rupiah di celengan kotak di meja belajar (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Mengenal Uang Rupiah dan Menabung untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian 1st grade student putting coins into cute piggy bank at tidy study desk, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 7, tentang Mengenal Uang Rupiah dan Menabung. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-7-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b7-s2-pg01",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Mata uang resmi negara Indonesia adalah ....",
+      "pilihan": {
+        "A": "Yen",
+        "B": "Rupiah",
+        "C": "Dolar",
+        "D": "Ringgit"
+      },
+      "kunci": "B",
+      "pembahasan": "Indonesia menggunakan mata uang Rupiah (Rp).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg02",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Singkatan penulisan Rupiah adalah ....",
+      "pilihan": {
+        "A": "Ru",
+        "B": "Rp",
+        "C": "Rm",
+        "D": "Rd"
+      },
+      "kunci": "B",
+      "pembahasan": "Simbol resmi Rupiah ditulis Rp tanpa spasi sebelum angka.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg03",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Dua jenis bentuk uang di Indonesia adalah uang kertas dan uang ....",
+      "pilihan": {
+        "A": "logam",
+        "B": "daun",
+        "C": "kaca",
+        "D": "kayu"
+      },
+      "kunci": "A",
+      "pembahasan": "Ada uang kertas (lembaran) dan uang logam (koin).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg04",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Bentuk uang logam (koin) adalah ....",
+      "pilihan": {
+        "A": "kotak panjang",
+        "B": "bulat (lingkaran)",
+        "C": "bintang",
+        "D": "segitiga"
+      },
+      "kunci": "B",
+      "pembahasan": "Semua koin Rupiah berbentuk lingkaran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg05",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Bentuk uang kertas adalah ....",
+      "pilihan": {
+        "A": "persegi panjang",
+        "B": "segitiga",
+        "C": "lonjong",
+        "D": "bulat"
+      },
+      "kunci": "A",
+      "pembahasan": "Lembaran uang kertas berbentuk persegi panjang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg06",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Kegunaan utama uang adalah sebagai alat ....",
+      "pilihan": {
+        "A": "menyapu lantai",
+        "B": "tukar atau pembayaran",
+        "C": "menggambar",
+        "D": "melempar mangga"
+      },
+      "kunci": "B",
+      "pembahasan": "Uang dipakai untuk membeli barang dan jasa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg07",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Pecahan berikut yang ada dalam bentuk uang logam adalah ....",
+      "pilihan": {
+        "A": "Rp20.000",
+        "B": "Rp500",
+        "C": "Rp50.000",
+        "D": "Rp100.000"
+      },
+      "kunci": "B",
+      "pembahasan": "Rp100, Rp200, Rp500, dan Rp1.000 tersedia dalam bentuk logam.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg08",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Pecahan berikut yang nilainya paling besar adalah ....",
+      "pilihan": {
+        "A": "Rp5.000",
+        "B": "Rp2.000",
+        "C": "Rp1.000",
+        "D": "Rp10.000"
+      },
+      "kunci": "D",
+      "pembahasan": "10.000 lebih besar daripada 5.000, 2.000, dan 1.000.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg09",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Pecahan berikut yang nilainya paling kecil adalah ....",
+      "pilihan": {
+        "A": "Rp100",
+        "B": "Rp200",
+        "C": "Rp500",
+        "D": "Rp1.000"
+      },
+      "kunci": "A",
+      "pembahasan": "100 lebih kecil dari 200, 500, dan 1.000.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg10",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Cara merawat uang kertas yang benar adalah ....",
+      "pilihan": {
+        "A": "diremas-remas",
+        "B": "digunting-gunting",
+        "C": "dicoret dengan spidol",
+        "D": "disimpan rapi di dompet/celengan"
+      },
+      "kunci": "D",
+      "pembahasan": "Uang Rupiah harus dirawat (jangan dilipat kasar, dicoret, atau distapler).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg11",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Dua keping uang Rp500 nilainya sama dengan ....",
+      "pilihan": {
+        "A": "Rp200",
+        "B": "Rp5.000",
+        "C": "Rp1.000",
+        "D": "Rp500"
+      },
+      "kunci": "C",
+      "pembahasan": "500 + 500 = 1.000 rupiah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg12",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Dua lembar uang Rp1.000 nilainya sama dengan ....",
+      "pilihan": {
+        "A": "Rp5.000",
+        "B": "Rp1.000",
+        "C": "Rp10.000",
+        "D": "Rp2.000"
+      },
+      "kunci": "D",
+      "pembahasan": "1.000 + 1.000 = 2.000 rupiah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b7-s2-pg13",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Uang kembalian diterima jika uang yang kita bayarkan ....",
+      "pilihan": {
+        "A": "kurang dari harga",
+        "B": "tidak membayar",
+        "C": "sama persis",
+        "D": "lebih besar dari harga barang"
+      },
+      "kunci": "D",
+      "pembahasan": "Misal harga Rp2.000 dibayar Rp5.000, kembali Rp3.000.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s2-pg14",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Jika harga penghapus Rp1.000 dan kita bayar Rp2.000, kembaliannya ....",
+      "pilihan": {
+        "A": "Rp1.000",
+        "B": "Rp0",
+        "C": "Rp2.000",
+        "D": "Rp5.000"
+      },
+      "kunci": "A",
+      "pembahasan": "2.000 - 1.000 = 1.000 rupiah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s2-pg15",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Menyimpan uang di tempat yang aman selain celengan rumah adalah di ....",
+      "pilihan": {
+        "A": "pinggir jalan",
+        "B": "kebun",
+        "C": "bank",
+        "D": "lapangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Bank adalah lembaga resmi tempat menabung uang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s2-pg16",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Di pasar Porong, ibu membeli kerupuk udang. Orang yang menjual disebut ....",
+      "pilihan": {
+        "A": "pilot",
+        "B": "dokter",
+        "C": "pedagang (penjual)",
+        "D": "masinis"
+      },
+      "kunci": "C",
+      "pembahasan": "Penjual melayani pembeli di pasar atau toko.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s2-pg17",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Orang yang membeli barang di toko disebut ....",
+      "pilihan": {
+        "A": "pembeli",
+        "B": "penjual",
+        "C": "nelayan",
+        "D": "petani"
+      },
+      "kunci": "A",
+      "pembahasan": "Pembeli menukar uang dengan barang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s2-pg18",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Setelah memegang uang logam atau kertas, sebaiknya kita ....",
+      "pilihan": {
+        "A": "mengusap mata",
+        "B": "memasukkan uang ke mulut",
+        "C": "langsung makan roti",
+        "D": "mencuci tangan sebelum makan"
+      },
+      "kunci": "D",
+      "pembahasan": "Uang berpindah banyak tangan sehingga perlu cuci tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b7-s2-pg19",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Cara membaca \"Rp5.000\" adalah ....",
+      "pilihan": {
+        "A": "lima rupiah",
+        "B": "lima puluh rupiah",
+        "C": "lima ribu rupiah",
+        "D": "lima ratus rupiah"
+      },
+      "kunci": "C",
+      "pembahasan": "Tiga angka nol di belakang 5 berarti lima ribu.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b7-s2-pg20",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Penggalan suku kata \"ru-pi-ah\" berjumlah ... suku kata ....",
+      "pilihan": {
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "2"
+      },
+      "kunci": "C",
+      "pembahasan": "Ru - pi - ah terdiri dari 3 suku kata.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b7-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Mengenal Uang Rupiah dan Menabung",
+      "soal": "Tuliskan kembali pengertian tentang \"Mengenal Uang Rupiah dan Menabung\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Uang adalah alat tukar yang sah untuk membeli barang atau jasa. Mata uang negara Indonesia adalah Rupiah (Rp).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Mengenal Uang Rupiah dan Menabung",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Mengenal Uang Rupiah dan Menabung\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Uang logam (koin): Rp100, Rp200, Rp500, dan Rp1.000. 2) Uang kertas: Rp1.000, Rp2.000, Rp5.000, Rp10.000, dan seterusnya.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Mengenal Uang Rupiah dan Menabung\"!",
+      "skor": 12,
+      "kunci": "1) Mata uang negara Indonesia adalah Rupiah (ditulis Rp). 2) Uang di Indonesia ada 2 jenis: uang logam dan uang kertas.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Rupiah\"!",
+      "skor": 8,
+      "kunci": "Rupiah artinya mata uang resmi negara indonesia.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Uang logam\"!",
+      "skor": 8,
+      "kunci": "Uang logam artinya uang berbentuk koin bulat keras.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Uang kertas\"!",
+      "skor": 10,
+      "kunci": "Simpan uang kertas dengan rapi.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Uang digunakan sebagai alat pembayaran saat berbelanja\"!",
+      "skor": 10,
+      "kunci": "Uang digunakan sebagai alat pembayaran saat berbelanja.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b7-s2-ur08",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Lengkapi dengan jawaban singkat: Mata uang resmi negara Indonesia adalah ____",
+      "skor": 8,
+      "kunci": "Rupiah",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b7-s2-ur09",
+      "indikator": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+      "soal": "Jawablah dengan singkat dan jelas: Bentuk uang logam (koin) adalah ____",
+      "skor": 10,
+      "kunci": "bulat (lingkaran)",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b7-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Mengenal Uang Rupiah dan Menabung\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Menabung Rp1.000 setiap hari di celengan kotak.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

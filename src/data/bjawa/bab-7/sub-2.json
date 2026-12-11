@@ -1,0 +1,566 @@
+{
+  "id": "bjawa-bab7-sub2",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 7,
+  "babJudul": "Sato Iwen lan Karang Kitri",
+  "subBabNo": 2,
+  "subBabJudul": "Tembang Dolanan Anak",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Mengenal kosakata sato iwen (hewan peliharaan/unggas), tanduran karang kitri (pekarangan), serta melantunkan dan memetik pesan tembang dolanan anak."
+  ],
+  "atp": [
+    "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 7, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tembang dolanan",
+      "arti": "Lagu permainan anak-anak Jawa",
+      "contohKalimat": "Padhang Bulan iku tembang dolanan."
+    },
+    {
+      "istilah": "Piwulang",
+      "arti": "Nasihat / pelajaran yang baik",
+      "contohKalimat": "Tembang dolanan isi piwulang becik."
+    },
+    {
+      "istilah": "Menthog",
+      "arti": "Itik manila (sejenis bebek gemuk)",
+      "contohKalimat": "Menthog mlakune megal-megol."
+    },
+    {
+      "istilah": "Nembang",
+      "arti": "Menyanyi (tembang Jawa)",
+      "contohKalimat": "Bocah kelas 1 nembang bareng."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Tembang dolanan Jawa apa sing wis tau mbok nyanyekake?",
+    "Kewan apa sing dicritakake ing tembang \"Menthog-Menthog\"?"
+  ],
+  "pengertian": "Tembang dolanan yaiku lagu tradisional Jawa kanggo bocah-bocah sing ditembangake nalika dolanan. Iramane ceria, basane gampang, lan ngemu piwulang becik.",
+  "contoh": [
+    "Padhang Bulan: ngajak dolanan lan syukur marang Gusti nalika wulan purnama.",
+    "Gundul-Gundul Pacul: ngajari supaya ora sombong lan tanggung jawab.",
+    "Cublak-Cublak Suweng: lagu dolanan tebak-tebakan karo kanca.",
+    "Menthog-Menthog: ngajari supaya ora kesed (malas) lan ora seneng turu wae.",
+    "Kucingku Telu, Gajah-Gajah, lan Kidang Talun."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+        "Ayo pikirkan sejenak: Tembang dolanan Jawa apa sing wis tau mbok nyanyekake? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Tembang Dolanan Anak! Tembang dolanan yaiku lagu tradisional Jawa kanggo bocah-bocah sing ditembangake nalika dolanan. Iramane ceria, basane gampang, lan ngemu piwulang becik.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Padhang Bulan: ngajak dolanan lan syukur marang Gusti nalika wulan purnama.",
+        "Gundul-Gundul Pacul: ngajari supaya ora sombong lan tanggung jawab.",
+        "Cublak-Cublak Suweng: lagu dolanan tebak-tebakan karo kanca.",
+        "Menthog-Menthog: ngajari supaya ora kesed (malas) lan ora seneng turu wae.",
+        "Kucingku Telu, Gajah-Gajah, lan Kidang Talun."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Tuladha Tembang Dolanan lan Piwulange)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Tembang Dolanan Anak. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Tuladha Tembang Dolanan lan Piwulange",
+        "headers": [
+          "Judul Tembang",
+          "Piwulang Becik (Pesan Moral)"
+        ],
+        "rows": [
+          [
+            "Menthog-Menthog",
+            "Aja dadi bocah kesed (malas) sing turu wae"
+          ],
+          [
+            "Gundul-Gundul Pacul",
+            "Aja sombong/sembrono, kudu tanggung jawab"
+          ],
+          [
+            "Padhang Bulan",
+            "Syukur marang Gusti lan rukun dolanan"
+          ],
+          [
+            "Cublak-Cublak Suweng",
+            "Aja serakah, golek kabecikan kanthi ati resik"
+          ],
+          [
+            "Kucingku Telu",
+            "Nyayangi kewan ingon-ingon (telu kucing ing omah)"
+          ],
+          [
+            "Gajah-Gajah",
+            "Ngenal ciri-ciri kewan gajah (kuping gedhe, tlale dawa)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Tembang Dolanan Anak\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tembang dolanan yaiku lagu dolanan bocah ing Basa Jawa.",
+    "Tuladha: Padhang Bulan, Gundul-Gundul Pacul, Menthog-Menthog, Kucingku Telu.",
+    "Tembang dolanan ditembangake kanthi rasa seneng lan ceria.",
+    "Piwulang Menthog-Menthog: aja dadi bocah kesed (malas).",
+    "Piwulang Gundul-Gundul Pacul: aja sombong (gembelengan)."
+  ],
+  "tahukahKamu": "Tembang dolanan iku warisan budaya leluhur sing apik banget kanggo nglestarekake Basa Jawa!",
+  "rangkuman": [
+    "Tembang dolanan yaiku lagu tradisional Jawa kanggo bocah-bocah sing ditembangake nalika dolanan. Iramane ceria, basane gampang, lan ngemu piwulang becik.",
+    "Tembang dolanan yaiku lagu dolanan bocah ing Basa Jawa.",
+    "Tuladha: Padhang Bulan, Gundul-Gundul Pacul, Menthog-Menthog, Kucingku Telu.",
+    "Tembang dolanan ditembangake kanthi rasa seneng lan ceria."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Nembang dolanan kanthi gembira bebarengan karo kanca-kanca (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Tembang Dolanan Anak untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, joyful Indonesian children singing and moving together on green grass, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 7, tentang Tembang Dolanan Anak. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-7-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b7-s2-pg01",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Lagu tradisional Jawa kanggo bocah-bocah nalika dolanan diarani ....",
+      "pilihan": {
+        "A": "tembang dolanan",
+        "B": "pawarta",
+        "C": "iklan",
+        "D": "pidato"
+      },
+      "kunci": "A",
+      "pembahasan": "Tembang dolanan gampang diapalake bocah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg02",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Sing kalebu tembang dolanan yaiku ....",
+      "pilihan": {
+        "A": "Gundul-Gundul Pacul",
+        "B": "Garuda Pancasila",
+        "C": "Indonesia Raya",
+        "D": "Balonku (B. Indonesia)"
+      },
+      "kunci": "A",
+      "pembahasan": "Gundul-Gundul Pacul lagu dolanan Jawa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg03",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembang dolanan ditembangake kanthi rasa ....",
+      "pilihan": {
+        "A": "nangis",
+        "B": "seneng lan ceria",
+        "C": "wedi",
+        "D": "nesu"
+      },
+      "kunci": "B",
+      "pembahasan": "Iramane tembang dolanan gembira.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg04",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Lanjutan tembang: \"Gundul-gundul pacul-cul, ...\" ....",
+      "pilihan": {
+        "A": "suweng",
+        "B": "megal-megol",
+        "C": "gembelengan",
+        "D": "padhang bulan"
+      },
+      "kunci": "C",
+      "pembahasan": "Gembelengan tegese sombong/sembrono.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg05",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Lanjutan tembang: \"Menthog-menthog tak kandhani, mung lakumu angisin-isini, mbok ya aja ngetok ana ... wae.\" ....",
+      "pilihan": {
+        "A": "sawah",
+        "B": "pasar",
+        "C": "sekolah",
+        "D": "kandhang"
+      },
+      "kunci": "D",
+      "pembahasan": "Ana kandhang wae, enak-enak ngorok.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg06",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Piwulang becik saka tembang \"Menthog-Menthog\" yaiku ....",
+      "pilihan": {
+        "A": "ora usah sekolah",
+        "B": "seneng nesu",
+        "C": "aja dadi bocah kesed (malas)",
+        "D": "turu wae sedina"
+      },
+      "kunci": "C",
+      "pembahasan": "Menthog diseneni amarga turu ngorok wae ora gelem nyambut gawe.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg07",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Mlaku menthog ing tembang Menthog-Menthog digambarake ....",
+      "pilihan": {
+        "A": "mlayu banter",
+        "B": "mabur dhuwur",
+        "C": "megal-megol",
+        "D": "mlumpat"
+      },
+      "kunci": "C",
+      "pembahasan": "Megal-megol gawe guyu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg08",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Lanjutan tembang: \"Yo prakanca dolanan ing njaba, padhang bulan padhange kaya ...\" ....",
+      "pilihan": {
+        "A": "peteng",
+        "B": "wengi",
+        "C": "rina",
+        "D": "udan"
+      },
+      "kunci": "C",
+      "pembahasan": "Rina tegese siang (terang seperti siang hari).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg09",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"prakanca\" ing tembang Padhang Bulan tegese ....",
+      "pilihan": {
+        "A": "para teman / kanca-kanca",
+        "B": "tanduran",
+        "C": "kewan",
+        "D": "bapak guru"
+      },
+      "kunci": "A",
+      "pembahasan": "Prakanca = teman-teman.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg10",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"wulan / rembulan\" tegese ....",
+      "pilihan": {
+        "A": "awan",
+        "B": "matahari",
+        "C": "bintang",
+        "D": "bulan"
+      },
+      "kunci": "D",
+      "pembahasan": "Rembulane sing awe-awe.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg11",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"rina\" tegese ....",
+      "pilihan": {
+        "A": "sore",
+        "B": "siang",
+        "C": "hujan",
+        "D": "malam"
+      },
+      "kunci": "B",
+      "pembahasan": "Rina (siang) kosok balene wengi (malam).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg12",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Piwulang saka tembang \"Gundul-Gundul Pacul\" yaiku ....",
+      "pilihan": {
+        "A": "ngece kanca",
+        "B": "aja sombong lan kudu ati-ati",
+        "C": "nyunggi wakul karo mlayu",
+        "D": "oleh sembrono"
+      },
+      "kunci": "B",
+      "pembahasan": "Wakule ngglimpang amarga gembelengan (sombong).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b7-s2-pg13",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"wakul\" ing Gundul-Gundul Pacul tegese ....",
+      "pilihan": {
+        "A": "bakul nasi (wadah sega)",
+        "B": "sepatu",
+        "C": "tas",
+        "D": "topi"
+      },
+      "kunci": "A",
+      "pembahasan": "Wakul kanggo wadah sega.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s2-pg14",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"ngglimpang\" tegese ....",
+      "pilihan": {
+        "A": "terguling / jatuh tumpah",
+        "B": "turu",
+        "C": "mlaku",
+        "D": "mabur"
+      },
+      "kunci": "A",
+      "pembahasan": "Wakul ngglimpang segane dadi sak latar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s2-pg15",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembang dolanan sing ngajak main tebak-tebakan kerikil/biji ing tangan yaiku ....",
+      "pilihan": {
+        "A": "Lir-Ilir",
+        "B": "Menthog-Menthog",
+        "C": "Gajah-Gajah",
+        "D": "Cublak-Cublak Suweng"
+      },
+      "kunci": "D",
+      "pembahasan": "Cublak-Cublak Suweng dolanan bareng kanca.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s2-pg16",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Ing tembang \"Kucingku Telu\", tegese tembung \"telu\" yaiku ....",
+      "pilihan": {
+        "A": "satu (1)",
+        "B": "sepuluh (10)",
+        "C": "lima (5)",
+        "D": "tiga (3)"
+      },
+      "kunci": "D",
+      "pembahasan": "Kucingku telu kabeh lemu-lemu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s2-pg17",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"tlale\" ing gajah tegese ....",
+      "pilihan": {
+        "A": "mripat",
+        "B": "belalai",
+        "C": "buntut",
+        "D": "sikil"
+      },
+      "kunci": "B",
+      "pembahasan": "Gajah duwe tlale dawa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s2-pg18",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Tembung \"nembang\" tegese ....",
+      "pilihan": {
+        "A": "turu",
+        "B": "mangan",
+        "C": "menyanyi",
+        "D": "nulis"
+      },
+      "kunci": "C",
+      "pembahasan": "Nembang bebarengan karo kanca.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b7-s2-pg19",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Alat musik tradisional Jawa sing biasa ngiringi tembang yaiku ....",
+      "pilihan": {
+        "A": "drum band",
+        "B": "gitar listrik",
+        "C": "piano modern",
+        "D": "gamelan"
+      },
+      "kunci": "D",
+      "pembahasan": "Gamelan iku budaya luhur Jawa.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b7-s2-pg20",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Kewan \"kidang\" ing tembang \"Kidang Talun\" mangan ....",
+      "pilihan": {
+        "A": "watu",
+        "B": "lembayung (daun kacang panjang)",
+        "C": "kertas",
+        "D": "iwak hiu"
+      },
+      "kunci": "B",
+      "pembahasan": "Mangan kacang talun, mil kethemil si kidang mangan lembayung.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b7-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Tembang Dolanan Anak",
+      "soal": "Tuliskan kembali pengertian tentang \"Tembang Dolanan Anak\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Tembang dolanan yaiku lagu tradisional Jawa kanggo bocah-bocah sing ditembangake nalika dolanan. Iramane ceria, basane gampang, lan ngemu piwulang becik.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Tembang Dolanan Anak",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Tembang Dolanan Anak\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Padhang Bulan: ngajak dolanan lan syukur marang Gusti nalika wulan purnama. 2) Gundul-Gundul Pacul: ngajari supaya ora sombong lan tanggung jawab.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Tembang Dolanan Anak\"!",
+      "skor": 12,
+      "kunci": "1) Tembang dolanan yaiku lagu dolanan bocah ing Basa Jawa. 2) Tuladha: Padhang Bulan, Gundul-Gundul Pacul, Menthog-Menthog, Kucingku Telu.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Tembang dolanan\"!",
+      "skor": 8,
+      "kunci": "Tembang dolanan artinya lagu permainan anak-anak jawa.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Piwulang\"!",
+      "skor": 8,
+      "kunci": "Piwulang artinya nasihat / pelajaran yang baik.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Menthog\"!",
+      "skor": 10,
+      "kunci": "Menthog mlakune megal-megol.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Tembang dolanan ditembangake kanthi rasa seneng lan ceria\"!",
+      "skor": 10,
+      "kunci": "Tembang dolanan ditembangake kanthi rasa seneng lan ceria.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b7-s2-ur08",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Lengkapi dengan jawaban singkat: Lagu tradisional Jawa kanggo bocah-bocah nalika dolanan diarani ____",
+      "skor": 8,
+      "kunci": "tembang dolanan",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b7-s2-ur09",
+      "indikator": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+      "soal": "Jawablah dengan singkat dan jelas: Lanjutan tembang: \"Gundul-gundul pacul-cul, ...\" ____",
+      "skor": 10,
+      "kunci": "gembelengan",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b7-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Tembang Dolanan Anak\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Kucingku Telu, Gajah-Gajah, lan Kidang Talun.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

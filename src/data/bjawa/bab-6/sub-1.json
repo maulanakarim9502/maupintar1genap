@@ -1,0 +1,564 @@
+{
+  "id": "bjawa-bab6-sub1",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 6,
+  "babJudul": "Lingkungan Resik, Sehat, lan Asri",
+  "subBabNo": 1,
+  "subBabJudul": "Njaga Karesikan Omah lan Sekolah",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Membiasakan menjaga kebersihan rumah dan sekolah serta merawat tanaman agar lingkungan tetap sehat dan asri."
+  ],
+  "atp": [
+    "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 6, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Resik",
+      "arti": "Bersih",
+      "contohKalimat": "Kelasku resik lan wangi."
+    },
+    {
+      "istilah": "Reged",
+      "arti": "Kotor",
+      "contohKalimat": "Aja nggawe latar dadi reged."
+    },
+    {
+      "istilah": "Uwuh",
+      "arti": "Sampah",
+      "contohKalimat": "Buwangen uwuh ing tempat sampah."
+    },
+    {
+      "istilah": "Sapu sada",
+      "arti": "Sapu lidi",
+      "contohKalimat": "Bapak nyapu godhong nganggo sapu sada."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa Basa Jawane sampah lan sapu lidi?",
+    "Kepriye rasane sinau ing kelas sing resik?"
+  ],
+  "pengertian": "Karesikan yaiku kahanan sing resik, rapi, lan bebas saka uwuh (sampah) lan rereget. Lingkungan resik ndadekake awak sehat lan adoh saka penyakit.",
+  "contoh": [
+    "Mbuwang uwuh (sampah) ing panggonane (kranjang uwuh).",
+    "Nyapu latar nganggo sapu sada (sapu lidi).",
+    "Kerja bakti (gugur gunung) ngresiki kelas lan got.",
+    "Ora mbuwang sampah menyang Kali Porong."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+        "Ayo pikirkan sejenak: Apa Basa Jawane sampah lan sapu lidi? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Njaga Karesikan Omah lan Sekolah! Karesikan yaiku kahanan sing resik, rapi, lan bebas saka uwuh (sampah) lan rereget. Lingkungan resik ndadekake awak sehat lan adoh saka penyakit.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Mbuwang uwuh (sampah) ing panggonane (kranjang uwuh).",
+        "Nyapu latar nganggo sapu sada (sapu lidi).",
+        "Kerja bakti (gugur gunung) ngresiki kelas lan got.",
+        "Ora mbuwang sampah menyang Kali Porong."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kosakata Karesikan (Ngoko – Indonesia))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Njaga Karesikan Omah lan Sekolah. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kosakata Karesikan (Ngoko – Indonesia)",
+        "headers": [
+          "Basa Jawa",
+          "Basa Indonesia"
+        ],
+        "rows": [
+          [
+            "Resik >< Reged",
+            "Bersih >< Kotor"
+          ],
+          [
+            "Uwuh / larahan",
+            "Sampah"
+          ],
+          [
+            "Sapu sada",
+            "Sapu lidi"
+          ],
+          [
+            "Sapu duk / ijuk",
+            "Sapu ijuk"
+          ],
+          [
+            "Gugur gunung",
+            "Gotong royong / kerja bakti"
+          ],
+          [
+            "Kali / bengawan",
+            "Sungai"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Njaga Karesikan Omah lan Sekolah\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Resik = bersih. Kosok balene (lawannya): reged = kotor.",
+    "Uwuh = sampah. Aja mbuwang uwuh sembarangan.",
+    "Sapu sada = sapu lidi (kanggo nyapu latar).",
+    "Gugur gunung = gotong royong / kerja bakti.",
+    "Kali = sungai. Got = selokan. Tanduran = tanaman."
+  ],
+  "tahukahKamu": "Paribasan Jawa \"Rukun agawe santosa, crah agawe bubrah\" tegese kerukunan nggawe kuwat, tukaran nggawe rusak!",
+  "rangkuman": [
+    "Karesikan yaiku kahanan sing resik, rapi, lan bebas saka uwuh (sampah) lan rereget. Lingkungan resik ndadekake awak sehat lan adoh saka penyakit.",
+    "Resik = bersih. Kosok balene (lawannya): reged = kotor.",
+    "Uwuh = sampah. Aja mbuwang uwuh sembarangan.",
+    "Sapu sada = sapu lidi (kanggo nyapu latar)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Gugur gunung / kerja bakti nyapu lan ngresiki kelas bebarengan (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Njaga Karesikan Omah lan Sekolah untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian 1st grade students sweeping leaves and cleaning school yard happily, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 6, tentang Njaga Karesikan Omah lan Sekolah. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-6-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b6-s1-pg01",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tembung \"resik\" tegese ....",
+      "pilihan": {
+        "A": "bersih",
+        "B": "kotor",
+        "C": "bau",
+        "D": "basah"
+      },
+      "kunci": "A",
+      "pembahasan": "Resik = bersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg02",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Kosok balen (lawan kata) saka \"resik\" yaiku ....",
+      "pilihan": {
+        "A": "wangi",
+        "B": "reged",
+        "C": "seger",
+        "D": "apik"
+      },
+      "kunci": "B",
+      "pembahasan": "Reged = kotor.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg03",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tembung \"uwuh\" tegese ....",
+      "pilihan": {
+        "A": "sampah",
+        "B": "panganan",
+        "C": "banyu",
+        "D": "kembang"
+      },
+      "kunci": "A",
+      "pembahasan": "Uwuh = sampah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg04",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Uwuh kudu dibuwang menyang ....",
+      "pilihan": {
+        "A": "got",
+        "B": "ngisor meja",
+        "C": "panggonan uwuh (tempat sampah)",
+        "D": "kali"
+      },
+      "kunci": "C",
+      "pembahasan": "Mbuwang sampah ing panggonane njaga karesikan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg05",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Sapu lidi ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "pel",
+        "B": "sapu sada",
+        "C": "cikrak",
+        "D": "sulak"
+      },
+      "kunci": "B",
+      "pembahasan": "Sada = lidi (tulang daun kelapa).",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg06",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Kemoceng kanggo ngresiki bledug ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "pacul",
+        "B": "arit",
+        "C": "sapu sada",
+        "D": "sulak"
+      },
+      "kunci": "D",
+      "pembahasan": "Sulak = kemoceng.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg07",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Pengki (serok sampah) ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "sulak",
+        "B": "timba",
+        "C": "ember",
+        "D": "cikrak / ekrak"
+      },
+      "kunci": "D",
+      "pembahasan": "Uwuh disapu mlebu cikrak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg08",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Kerja bakti utawa gotong royong ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "dolanan",
+        "B": "gugur gunung",
+        "C": "turu awan",
+        "D": "balapan"
+      },
+      "kunci": "B",
+      "pembahasan": "Gugur gunung ngenthengake gaweyan abot.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg09",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Sungai ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "gunung",
+        "B": "segara",
+        "C": "kali",
+        "D": "sawah"
+      },
+      "kunci": "C",
+      "pembahasan": "Kali Porong = Sungai Porong.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg10",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Yen mbuwang uwuh ing got (selokan), nalika udan bisa njalari ....",
+      "pilihan": {
+        "A": "resik",
+        "B": "garing",
+        "C": "wangi",
+        "D": "banjir"
+      },
+      "kunci": "D",
+      "pembahasan": "Got mampet marakake banyu mbludag.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg11",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tembung \"bledug\" tegese ....",
+      "pilihan": {
+        "A": "angin",
+        "B": "debu",
+        "C": "udan",
+        "D": "godhong"
+      },
+      "kunci": "B",
+      "pembahasan": "Meja disulaki supaya bebas bledug.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg12",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Lantai kelas sing reged diresiki kanthi cara disapu lan ....",
+      "pilihan": {
+        "A": "disiram pasir",
+        "B": "diidak-idak",
+        "C": "dipel",
+        "D": "dicoret"
+      },
+      "kunci": "C",
+      "pembahasan": "Ngepel nganggo banyu lan cairan pembersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s1-pg13",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Lingkungan sing reged dadi omahe ....",
+      "pilihan": {
+        "A": "lemud (nyamuk) lan laler (lalat)",
+        "B": "iwak bandeng",
+        "C": "manuk dara",
+        "D": "kupu-kupu"
+      },
+      "kunci": "A",
+      "pembahasan": "Lemud lan laler bisa nggawa penyakit.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s1-pg14",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tembung \"lemud\" tegese ....",
+      "pilihan": {
+        "A": "nyamuk",
+        "B": "semut",
+        "C": "kucing",
+        "D": "bebek"
+      },
+      "kunci": "A",
+      "pembahasan": "Lemud seneng ing banyu mandheg lan panggonan reged.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s1-pg15",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tanduran kembang ing ngarep kelas supaya ora alum kudu ....",
+      "pilihan": {
+        "A": "dibakar",
+        "B": "dicabut",
+        "C": "diidak",
+        "D": "disiram banyu"
+      },
+      "kunci": "D",
+      "pembahasan": "Alum = layu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s1-pg16",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tembung \"seger\" lan \"ayem\" yen lingkungan ....",
+      "pilihan": {
+        "A": "akeh uwuh",
+        "B": "mambu bosok",
+        "C": "panas gersang",
+        "D": "resik lan akeh wit-witan"
+      },
+      "kunci": "D",
+      "pembahasan": "Wit-witan ngasilake hawa seger.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s1-pg17",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Tembung \"wit\" tegese ....",
+      "pilihan": {
+        "A": "kertas",
+        "B": "watu",
+        "C": "pohon",
+        "D": "banyu"
+      },
+      "kunci": "C",
+      "pembahasan": "Wit pelem = pohon mangga.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s1-pg18",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Paribasan \"Rukun agawe santosa\" ngajari supaya kita urip ....",
+      "pilihan": {
+        "A": "tukaran terus",
+        "B": "rukun lan kompak",
+        "C": "dhewekan",
+        "D": "egois"
+      },
+      "kunci": "B",
+      "pembahasan": "Santosa tegese kuwat lan sentosa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s1-pg19",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Sakwise kerja bakti ngresiki kelas, tangan kudu ....",
+      "pilihan": {
+        "A": "dielap ing klambi",
+        "B": "diumbar reged",
+        "C": "wisuh (cuci tangan) nganggo sabun",
+        "D": "langsung mangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Wisuh = mencuci tangan/kaki.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b6-s1-pg20",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Njaga karesikan sekolah iku kewajibane ....",
+      "pilihan": {
+        "A": "kabeh warga sekolah",
+        "B": "pak kebon wae",
+        "C": "murid siji wae",
+        "D": "guru wae"
+      },
+      "kunci": "A",
+      "pembahasan": "Kabeh melu njaga supaya sekolah tetep resik.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b6-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Njaga Karesikan Omah lan Sekolah",
+      "soal": "Tuliskan kembali pengertian tentang \"Njaga Karesikan Omah lan Sekolah\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Karesikan yaiku kahanan sing resik, rapi, lan bebas saka uwuh (sampah) lan rereget. Lingkungan resik ndadekake awak sehat lan adoh saka penyakit.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Njaga Karesikan Omah lan Sekolah",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Njaga Karesikan Omah lan Sekolah\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Mbuwang uwuh (sampah) ing panggonane (kranjang uwuh). 2) Nyapu latar nganggo sapu sada (sapu lidi).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Njaga Karesikan Omah lan Sekolah\"!",
+      "skor": 12,
+      "kunci": "1) Resik = bersih. Kosok balene (lawannya): reged = kotor. 2) Uwuh = sampah. Aja mbuwang uwuh sembarangan.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Resik\"!",
+      "skor": 8,
+      "kunci": "Resik artinya bersih.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Reged\"!",
+      "skor": 8,
+      "kunci": "Reged artinya kotor.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Uwuh\"!",
+      "skor": 10,
+      "kunci": "Buwangen uwuh ing tempat sampah.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Sapu sada = sapu lidi (kanggo nyapu latar)\"!",
+      "skor": 10,
+      "kunci": "Sapu sada = sapu lidi (kanggo nyapu latar).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s1-ur08",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Lengkapi dengan jawaban singkat: Tembung \"resik\" tegese ____",
+      "skor": 8,
+      "kunci": "bersih",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b6-s1-ur09",
+      "indikator": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+      "soal": "Jawablah dengan singkat dan jelas: Uwuh kudu dibuwang menyang ____",
+      "skor": 10,
+      "kunci": "panggonan uwuh (tempat sampah)",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b6-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Njaga Karesikan Omah lan Sekolah\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Ora mbuwang sampah menyang Kali Porong.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

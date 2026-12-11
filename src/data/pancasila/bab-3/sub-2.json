@@ -1,0 +1,564 @@
+{
+  "id": "pancasila-bab3-sub2",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 3,
+  "babJudul": "Aku Mengenal Indonesia",
+  "subBabNo": 2,
+  "subBabJudul": "Lambang Negara Garuda Pancasila & Sila-Sila",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Pancasila & NKRI: Mengenal bendera negara Sang Merah Putih, lagu kebangsaan Indonesia Raya, serta lambang negara Garuda Pancasila dan simbol sila-silanya."
+  ],
+  "atp": [
+    "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas I (Edisi Revisi) (Canny Ilmiati, Etika Indah Febriani, & Elisa Seftriyana)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 3 (SIBI Edisi Revisi 2023)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Pancasila",
+      "arti": "Lima dasar negara Indonesia (panca = lima, sila = dasar)",
+      "contohKalimat": "Kita mengamalkan nilai-nilai Pancasila setiap hari."
+    },
+    {
+      "istilah": "Garuda Pancasila",
+      "arti": "Lambang negara Republik Indonesia",
+      "contohKalimat": "Burung Garuda mencengkeram pita Bhinneka Tunggal Ika."
+    },
+    {
+      "istilah": "Bhinneka Tunggal Ika",
+      "arti": "Berbeda-beda tetapi tetap satu jua",
+      "contohKalimat": "Semboyan Indonesia tertulis di pita putih kaki Garuda."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Ada berapa sila di dalam Pancasila?",
+    "Simbol apa yang terdapat pada dada Burung Garuda untuk sila ke-1 dan ke-5?"
+  ],
+  "pengertian": "Dasar negara Indonesia adalah Pancasila (lima sila). Lambang negara Indonesia adalah Burung Garuda Pancasila yang di dadanya terdapat perisai berisi 5 simbol sila Pancasila.",
+  "contoh": [
+    "Sila 1 (Bintang Emas): Ketuhanan Yang Maha Esa → rajin berdoa dan salat.",
+    "Sila 2 (Rantai Emas): Kemanusiaan yang adil dan beradab → menolong teman jatuh.",
+    "Sila 3 (Pohon Beringin): Persatuan Indonesia → hidup rukun dan cinta produk Indonesia.",
+    "Sila 4 (Kepala Banteng): Kerakyatan... → bermusyawarah memilih ketua kelas.",
+    "Sila 5 (Padi dan Kapas): Keadilan sosial... → berbagi adil dan hemat."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+        "Ayo pikirkan sejenak: Ada berapa sila di dalam Pancasila? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Lambang Negara Garuda Pancasila & Sila-Sila! Dasar negara Indonesia adalah Pancasila (lima sila). Lambang negara Indonesia adalah Burung Garuda Pancasila yang di dadanya terdapat perisai berisi 5 simbol sila Pancasila.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Sila 1 (Bintang Emas): Ketuhanan Yang Maha Esa → rajin berdoa dan salat.",
+        "Sila 2 (Rantai Emas): Kemanusiaan yang adil dan beradab → menolong teman jatuh.",
+        "Sila 3 (Pohon Beringin): Persatuan Indonesia → hidup rukun dan cinta produk Indonesia.",
+        "Sila 4 (Kepala Banteng): Kerakyatan... → bermusyawarah memilih ketua kelas.",
+        "Sila 5 (Padi dan Kapas): Keadilan sosial... → berbagi adil dan hemat."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Lima Sila Pancasila dan Simbolnya)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Pancasila sub bab Lambang Negara Garuda Pancasila & Sila-Sila. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Lima Sila Pancasila dan Simbolnya",
+        "headers": [
+          "Sila",
+          "Simbol di Perisai",
+          "Bunyi Singkat & Contoh Sikap Kelas 1"
+        ],
+        "rows": [
+          [
+            "Sila 1",
+            "Bintang Emas",
+            "Ketuhanan Yang Maha Esa (berdoa, beribadah, hormati agama lain)"
+          ],
+          [
+            "Sila 2",
+            "Rantai Emas",
+            "Kemanusiaan yang adil dan beradab (sopan, menolong teman)"
+          ],
+          [
+            "Sila 3",
+            "Pohon Beringin",
+            "Persatuan Indonesia (rukun, gotong royong, cinta tanah air)"
+          ],
+          [
+            "Sila 4",
+            "Kepala Banteng",
+            "Kerakyatan... (musyawarah, berdiskusi, menghargai pendapat)"
+          ],
+          [
+            "Sila 5",
+            "Padi dan Kapas",
+            "Keadilan sosial... (bersikap adil, tidak boros, rajin menabung)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Lambang Negara Garuda Pancasila & Sila-Sila\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Dasar negara Indonesia adalah Pancasila. Lambang negara: Garuda Pancasila.",
+    "Semboyan negara di kaki Garuda: Bhinneka Tunggal Ika (berbeda-beda tetap satu).",
+    "Sila 1 = Bintang Emas (Ketuhanan Yang Maha Esa).",
+    "Sila 2 = Rantai Emas (Kemanusiaan yang adil dan beradab).",
+    "Sila 3 = Pohon Beringin (Persatuan Indonesia).",
+    "Sila 4 = Kepala Banteng (Musyawarah). Sila 5 = Padi dan Kapas (Keadilan Sosial)."
+  ],
+  "tahukahKamu": "Jumlah bulu Garuda Pancasila melambangkan tanggal kemerdekaan Indonesia: 17 helai di sayap, 8 helai di ekor, 19 di pangkal ekor, dan 45 di leher!",
+  "rangkuman": [
+    "Dasar negara Indonesia adalah Pancasila (lima sila). Lambang negara Indonesia adalah Burung Garuda Pancasila yang di dadanya terdapat perisai berisi 5 simbol sila Pancasila.",
+    "Dasar negara Indonesia adalah Pancasila. Lambang negara: Garuda Pancasila.",
+    "Semboyan negara di kaki Garuda: Bhinneka Tunggal Ika (berbeda-beda tetap satu).",
+    "Sila 1 = Bintang Emas (Ketuhanan Yang Maha Esa)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bendera_pancasila_1796984345980.jpg",
+      "caption": "Cinta Indonesia dimulai dari mengenal Sang Merah Putih dan Pancasila (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Lambang Negara Garuda Pancasila & Sila-Sila untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian students smiling respectfully beside red-white flag at school, clean white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 3, tentang Lambang Negara Garuda Pancasila & Sila-Sila. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pancasila/bab-3-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pancasila-b3-s2-pg01",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Lambang negara Republik Indonesia adalah ....",
+      "pilihan": {
+        "A": "Garuda Pancasila",
+        "B": "Rajawali",
+        "C": "Harimau Sumatra",
+        "D": "Elang Jawa"
+      },
+      "kunci": "A",
+      "pembahasan": "Garuda Pancasila adalah lambang resmi negara Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg02",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Dasar negara Indonesia adalah ....",
+      "pilihan": {
+        "A": "Undang-Undang saja",
+        "B": "Bhinneka",
+        "C": "Pancasila",
+        "D": "Piagam sekolah"
+      },
+      "kunci": "C",
+      "pembahasan": "Pancasila artinya lima dasar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg03",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Jumlah sila dalam Pancasila ada ....",
+      "pilihan": {
+        "A": "4",
+        "B": "3",
+        "C": "6",
+        "D": "5"
+      },
+      "kunci": "D",
+      "pembahasan": "Panca berarti lima, jadi ada 5 sila.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg04",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Simbol sila PERTAMA Pancasila adalah ....",
+      "pilihan": {
+        "A": "rantai emas",
+        "B": "bintang emas",
+        "C": "pohon beringin",
+        "D": "padi dan kapas"
+      },
+      "kunci": "B",
+      "pembahasan": "Bintang melambangkan Ketuhanan Yang Maha Esa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg05",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Simbol sila KEDUA Pancasila adalah ....",
+      "pilihan": {
+        "A": "rantai emas",
+        "B": "pohon beringin",
+        "C": "bintang",
+        "D": "kepala banteng"
+      },
+      "kunci": "A",
+      "pembahasan": "Rantai melambangkan kemanusiaan yang saling terikat erat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg06",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Simbol sila KETIGA Pancasila adalah ....",
+      "pilihan": {
+        "A": "bintang",
+        "B": "padi dan kapas",
+        "C": "pohon beringin",
+        "D": "kepala banteng"
+      },
+      "kunci": "C",
+      "pembahasan": "Pohon beringin rindang tempat berteduh melambangkan persatuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg07",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Simbol sila KEEMPAT Pancasila adalah ....",
+      "pilihan": {
+        "A": "padi dan kapas",
+        "B": "pohon beringin",
+        "C": "kepala banteng",
+        "D": "rantai"
+      },
+      "kunci": "C",
+      "pembahasan": "Banteng suka berkumpul melambangkan musyawarah mufakat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg08",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Simbol sila KELIMA Pancasila adalah ....",
+      "pilihan": {
+        "A": "bintang emas",
+        "B": "rantai emas",
+        "C": "padi dan kapas",
+        "D": "kepala banteng"
+      },
+      "kunci": "C",
+      "pembahasan": "Padi (pangan) dan kapas (sandang) lambang kemakmuran dan keadilan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg09",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Bunyi sila ke-1 Pancasila adalah ....",
+      "pilihan": {
+        "A": "Kemanusiaan yang adil",
+        "B": "Ketuhanan Yang Maha Esa",
+        "C": "Keadilan sosial",
+        "D": "Persatuan Indonesia"
+      },
+      "kunci": "B",
+      "pembahasan": "Sila pertama berbunyi Ketuhanan Yang Maha Esa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg10",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Bunyi sila ke-3 Pancasila adalah ....",
+      "pilihan": {
+        "A": "Kerakyatan",
+        "B": "Keadilan sosial",
+        "C": "Ketuhanan Yang Maha Esa",
+        "D": "Persatuan Indonesia"
+      },
+      "kunci": "D",
+      "pembahasan": "Sila ketiga berbunyi Persatuan Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg11",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Semboyan yang dicengkeram Burung Garuda pada pita putih adalah ....",
+      "pilihan": {
+        "A": "Bersih Pangkal Sehat",
+        "B": "Merdeka atau Mati",
+        "C": "Bhinneka Tunggal Ika",
+        "D": "Tut Wuri Handayani"
+      },
+      "kunci": "C",
+      "pembahasan": "Semboyan kita adalah Bhinneka Tunggal Ika.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg12",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Arti semboyan Bhinneka Tunggal Ika adalah ....",
+      "pilihan": {
+        "A": "menang sendiri",
+        "B": "sama semua tanpa beda",
+        "C": "terpisah-pisah",
+        "D": "berbeda-beda tetapi tetap satu jua"
+      },
+      "kunci": "D",
+      "pembahasan": "Keberagaman suku dan agama tetap bersatu dalam NKRI.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s2-pg13",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Berdoa sebelum belajar dan beribadah sesuai agama mengamalkan sila ke- ....",
+      "pilihan": {
+        "A": "5",
+        "B": "1",
+        "C": "4",
+        "D": "2"
+      },
+      "kunci": "B",
+      "pembahasan": "Beriman dan berdoa sesuai sila ke-1 (Bintang).",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s2-pg14",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Menolong teman yang jatuh dari sepeda di halaman sekolah sesuai sila ke- ....",
+      "pilihan": {
+        "A": "4",
+        "B": "3",
+        "C": "1",
+        "D": "2"
+      },
+      "kunci": "D",
+      "pembahasan": "Menolong sesama adalah sikap kemanusiaan (sila ke-2).",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s2-pg15",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Memilih ketua kelas 1 dengan berdiskusi bersama (musyawarah) sesuai sila ke- ....",
+      "pilihan": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "1"
+      },
+      "kunci": "A",
+      "pembahasan": "Musyawarah mufakat adalah ciri utama sila ke-4 (Kepala Banteng).",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s2-pg16",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Bersikap adil saat membagi kue kepada adik dan kakak sesuai sila ke- ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "1",
+        "D": "5"
+      },
+      "kunci": "D",
+      "pembahasan": "Berlaku adil dan hemat mencerminkan sila ke-5 (Padi dan Kapas).",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s2-pg17",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Berapa jumlah helai bulu pada masing-masing sayap Garuda Pancasila?",
+      "pilihan": {
+        "A": "8 helai",
+        "B": "17 helai",
+        "C": "19 helai",
+        "D": "45 helai"
+      },
+      "kunci": "B",
+      "pembahasan": "17 helai sayap melambangkan tanggal 17 Agustus.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s2-pg18",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Jumlah helai bulu pada ekor Garuda Pancasila adalah ....",
+      "pilihan": {
+        "A": "8 helai",
+        "B": "45 helai",
+        "C": "17 helai",
+        "D": "10 helai"
+      },
+      "kunci": "A",
+      "pembahasan": "8 helai ekor melambangkan bulan ke-8 (Agustus).",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s2-pg19",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Kepala Burung Garuda Pancasila menoleh ke arah ....",
+      "pilihan": {
+        "A": "kanan (dari sudut Garuda)",
+        "B": "kiri",
+        "C": "bawah tanah",
+        "D": "belakang"
+      },
+      "kunci": "A",
+      "pembahasan": "Menoleh ke kanan melambangkan kebaikan dan kebenaran.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-b3-s2-pg20",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Foto Presiden, Wakil Presiden, dan lambang Garuda Pancasila dipasang rapi di ....",
+      "pilihan": {
+        "A": "lantai teras",
+        "B": "dinding depan ruang kelas",
+        "C": "bawah meja",
+        "D": "gudang belakang"
+      },
+      "kunci": "B",
+      "pembahasan": "Lambang negara dipasang terhormat di kelas.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b3-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Lambang Negara Garuda Pancasila & Sila-Sila",
+      "soal": "Tuliskan kembali pengertian tentang \"Lambang Negara Garuda Pancasila & Sila-Sila\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Dasar negara Indonesia adalah Pancasila (lima sila). Lambang negara Indonesia adalah Burung Garuda Pancasila yang di dadanya terdapat perisai berisi 5 simbol sila Pancasila.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Lambang Negara Garuda Pancasila & Sila-Sila",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Lambang Negara Garuda Pancasila & Sila-Sila\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Sila 1 (Bintang Emas): Ketuhanan Yang Maha Esa → rajin berdoa dan salat. 2) Sila 2 (Rantai Emas): Kemanusiaan yang adil dan beradab → menolong teman jatuh.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Lambang Negara Garuda Pancasila & Sila-Sila\"!",
+      "skor": 12,
+      "kunci": "1) Dasar negara Indonesia adalah Pancasila. Lambang negara: Garuda Pancasila. 2) Semboyan negara di kaki Garuda: Bhinneka Tunggal Ika (berbeda-beda tetap satu).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Pancasila\"!",
+      "skor": 8,
+      "kunci": "Pancasila artinya lima dasar negara indonesia (panca = lima, sila = dasar).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Garuda Pancasila\"!",
+      "skor": 8,
+      "kunci": "Garuda Pancasila artinya lambang negara republik indonesia.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Bhinneka Tunggal Ika\"!",
+      "skor": 10,
+      "kunci": "Semboyan Indonesia tertulis di pita putih kaki Garuda.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Sila 1 = Bintang Emas (Ketuhanan Yang Maha Esa)\"!",
+      "skor": 10,
+      "kunci": "Sila 1 = Bintang Emas (Ketuhanan Yang Maha Esa).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s2-ur08",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Lengkapi dengan jawaban singkat: Lambang negara Republik Indonesia adalah ____",
+      "skor": 8,
+      "kunci": "Garuda Pancasila",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b3-s2-ur09",
+      "indikator": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+      "soal": "Jawablah dengan singkat dan jelas: Simbol sila PERTAMA Pancasila adalah ____",
+      "skor": 10,
+      "kunci": "bintang emas",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b3-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Lambang Negara Garuda Pancasila & Sila-Sila\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Sila 5 (Padi dan Kapas): Keadilan sosial... → berbagi adil dan hemat.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

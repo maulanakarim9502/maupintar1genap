@@ -1,0 +1,551 @@
+{
+  "id": "bindo-bab5-sub2",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 5,
+  "babJudul": "Teman Baru",
+  "subBabNo": 2,
+  "subBabJudul": "Empat Kata Ajaib (Sopan Santun)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak, Membaca, Menulis: Mengenali suku kata m-, menggunakan tanda titik, dan mengucapkan 4 kata ajaib dengan santun."
+  ],
+  "atp": [
+    "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 107–132",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Maaf",
+      "arti": "Ucapan penyesalan saat berbuat salah",
+      "contohKalimat": "Maaf, aku tidak sengaja menyenggolmu."
+    },
+    {
+      "istilah": "Tolong",
+      "arti": "Ucapan sopan saat minta bantuan",
+      "contohKalimat": "Tolong ambilkan penggaris itu."
+    },
+    {
+      "istilah": "Permisi",
+      "arti": "Ucapan sopan minta izin lewat/masuk",
+      "contohKalimat": "Permisi, Bu, saya mau ke toilet."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa saja empat kata ajaib yang kamu tahu?",
+    "Kenapa disebut \"kata ajaib\"?"
+  ],
+  "pengertian": "Empat kata ajaib adalah empat ucapan sopan yang membuat orang lain senang, yaitu: maaf, tolong, terima kasih, dan permisi.",
+  "contoh": [
+    "Maaf: saat tidak sengaja menabrak teman.",
+    "Tolong: saat meminta bantuan mengambilkan buku.",
+    "Terima kasih: saat sudah dibantu atau diberi sesuatu.",
+    "Permisi: saat lewat di depan guru atau orang tua."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+        "Ayo pikirkan sejenak: Apa saja empat kata ajaib yang kamu tahu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Empat Kata Ajaib (Sopan Santun)! Empat kata ajaib adalah empat ucapan sopan yang membuat orang lain senang, yaitu: maaf, tolong, terima kasih, dan permisi.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Maaf: saat tidak sengaja menabrak teman.",
+        "Tolong: saat meminta bantuan mengambilkan buku.",
+        "Terima kasih: saat sudah dibantu atau diberi sesuatu.",
+        "Permisi: saat lewat di depan guru atau orang tua."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Penggunaan 4 Kata Ajaib)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Empat Kata Ajaib (Sopan Santun). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Penggunaan 4 Kata Ajaib",
+        "headers": [
+          "Kata Ajaib",
+          "Kapan Diucapkan?"
+        ],
+        "rows": [
+          [
+            "Tolong",
+            "Saat membutuhkan bantuan orang lain"
+          ],
+          [
+            "Terima kasih",
+            "Setelah menerima bantuan atau pemberian"
+          ],
+          [
+            "Maaf",
+            "Ketika melakukan kesalahan"
+          ],
+          [
+            "Permisi",
+            "Saat lewat di depan orang atau masuk ruangan"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Empat Kata Ajaib (Sopan Santun)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Empat kata ajaib: maaf, tolong, terima kasih, dan permisi.",
+    "Ucapkan \"tolong\" saat meminta bantuan.",
+    "Ucapkan \"terima kasih\" setelah dibantu atau diberi.",
+    "Ucapkan \"maaf\" bila berbuat salah.",
+    "Ucapkan \"permisi\" saat lewat di depan orang yang lebih tua."
+  ],
+  "tahukahKamu": "Dalam Bahasa Jawa di Sidoarjo, ucapan permisi yang sopan saat lewat di depan orang tua adalah \"Nuwun sewu\" sambil sedikit membungkuk!",
+  "rangkuman": [
+    "Empat kata ajaib adalah empat ucapan sopan yang membuat orang lain senang, yaitu: maaf, tolong, terima kasih, dan permisi.",
+    "Empat kata ajaib: maaf, tolong, terima kasih, dan permisi.",
+    "Ucapkan \"tolong\" saat meminta bantuan.",
+    "Ucapkan \"terima kasih\" setelah dibantu atau diberi."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Berbicara santun dengan empat kata ajaib membuat banyak teman (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Empat Kata Ajaib (Sopan Santun) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, polite Indonesian 1st grade boy and girl waving and smiling kindly at school, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 5, tentang Empat Kata Ajaib (Sopan Santun). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-5-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b5-s2-pg01",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Yang termasuk empat kata ajaib adalah ....",
+      "pilihan": {
+        "A": "ayo, cepat, sini, sana",
+        "B": "halo, dadah, pergi, diam",
+        "C": "maaf, tolong, terima kasih, permisi",
+        "D": "awas, minggir, berhenti, lari"
+      },
+      "kunci": "C",
+      "pembahasan": "Empat kata ajaib adalah maaf, tolong, terima kasih, permisi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg02",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Saat ingin meminta bantuan kakak, kita ucapkan ....",
+      "pilihan": {
+        "A": "awas",
+        "B": "cepat sana",
+        "C": "tolong",
+        "D": "diam"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata tolong membuat permintaan terdengar sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg03",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Saat tidak sengaja menginjak kaki teman, kita ucapkan ....",
+      "pilihan": {
+        "A": "selamat",
+        "B": "terima kasih",
+        "C": "maaf",
+        "D": "hore"
+      },
+      "kunci": "C",
+      "pembahasan": "Segera ucapkan maaf bila berbuat salah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg04",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Saat ingin lewat di depan ibu guru yang duduk, kita ucapkan ....",
+      "pilihan": {
+        "A": "minggir",
+        "B": "permisi",
+        "C": "awas dong",
+        "D": "halo bos"
+      },
+      "kunci": "B",
+      "pembahasan": "Ucapkan permisi sambil sedikit membungkukkan badan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg05",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Setelah diberi kue oleh nenek, kita ucapkan ....",
+      "pilihan": {
+        "A": "tolong",
+        "B": "terima kasih",
+        "C": "maaf",
+        "D": "permisi"
+      },
+      "kunci": "B",
+      "pembahasan": "Terima kasih menghargai pemberian nenek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg06",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Lengkapi: \"..., ambilkan penghapusku yang jatuh.\" ....",
+      "pilihan": {
+        "A": "Maaf",
+        "B": "Dadah",
+        "C": "Tolong",
+        "D": "Hore"
+      },
+      "kunci": "C",
+      "pembahasan": "Meminta bantuan selalu diawali kata tolong.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg07",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Lengkapi: \"..., aku terlambat datang hari ini.\" ....",
+      "pilihan": {
+        "A": "Sama-sama",
+        "B": "Maaf",
+        "C": "Terima kasih",
+        "D": "Ayo"
+      },
+      "kunci": "B",
+      "pembahasan": "Terlambat adalah kesalahan, jadi kita minta maaf.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg08",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Lengkapi: \"..., Pak, boleh saya masuk kelas?\" ....",
+      "pilihan": {
+        "A": "Terima kasih",
+        "B": "Selamat makan",
+        "C": "Sama-sama",
+        "D": "Permisi"
+      },
+      "kunci": "D",
+      "pembahasan": "Permisi dipakai untuk meminta izin masuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg09",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Lengkapi: \"..., Raka, sudah meminjamkan pensil.\" ....",
+      "pilihan": {
+        "A": "Terima kasih",
+        "B": "Tolong",
+        "C": "Permisi",
+        "D": "Awas"
+      },
+      "kunci": "A",
+      "pembahasan": "Kita berterima kasih setelah dipinjami pensil.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg10",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Jika ada teman berkata \"Maaf ya\", jawaban yang baik adalah ....",
+      "pilihan": {
+        "A": "Iya, tidak apa-apa",
+        "B": "Tidak mau kenal!",
+        "C": "Pergi sana!",
+        "D": "Aku marah terus!"
+      },
+      "kunci": "A",
+      "pembahasan": "Memaafkan menjaga persahabatan tetap rukun.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg11",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Saat mengucap permisi di depan orang tua, sikap badan sebaiknya ....",
+      "pilihan": {
+        "A": "berlari kencang",
+        "B": "berjalan mundur",
+        "C": "melompat tinggi",
+        "D": "sedikit membungkuk sopan"
+      },
+      "kunci": "D",
+      "pembahasan": "Menunduk sedikit menunjukkan rasa hormat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg12",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Mengapa empat kata itu disebut \"kata ajaib\"?",
+      "pilihan": {
+        "A": "bisa menghilang",
+        "B": "bisa mengubah batu jadi emas",
+        "C": "bisa membuat kita terbang",
+        "D": "membuat orang lain senang dan dihargai"
+      },
+      "kunci": "D",
+      "pembahasan": "Ucapan sopan membawa kebaikan dan kerukunan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s2-pg13",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Budi: \"Tolong tutup pintunya, Lan.\" Lani menutup pintu. Lalu Budi berkata ....",
+      "pilihan": {
+        "A": "permisi",
+        "B": "terima kasih, Lani",
+        "C": "maaf",
+        "D": "diam saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Setelah ditolong, jangan lupa ucap terima kasih.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s2-pg14",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Kalimat yang paling sopan saat minta minum ke ibu adalah ....",
+      "pilihan": {
+        "A": "Bu, tolong ambilkan air minum.",
+        "B": "Ambilkan minum cepat!",
+        "C": "Bu, mana minumku sekarang!",
+        "D": "Hei, aku haus!"
+      },
+      "kunci": "A",
+      "pembahasan": "Gunakan kata tolong dengan nada lembut.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s2-pg15",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Saat ingin bertanya ke guru yang sedang berbicara, kita ucapkan ....",
+      "pilihan": {
+        "A": "permisi, Bu",
+        "B": "berisik!",
+        "C": "dengarkan aku!",
+        "D": "stop dulu!"
+      },
+      "kunci": "A",
+      "pembahasan": "Permisi menunjukkan kesopanan saat menyela pembicaraan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s2-pg16",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Kata \"to-long\" terdiri dari ... suku kata ....",
+      "pilihan": {
+        "A": "4",
+        "B": "1",
+        "C": "3",
+        "D": "2"
+      },
+      "kunci": "D",
+      "pembahasan": "Penggalannya adalah to - long.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s2-pg17",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Kata \"per-mi-si\" terdiri dari ... suku kata ....",
+      "pilihan": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "kunci": "B",
+      "pembahasan": "Penggalannya adalah per - mi - si (3 suku kata).",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s2-pg18",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Anak yang rajin memakai 4 kata ajaib akan ....",
+      "pilihan": {
+        "A": "tidak disukai",
+        "B": "dijauhi semua orang",
+        "C": "sering dimarahi",
+        "D": "memiliki banyak teman"
+      },
+      "kunci": "D",
+      "pembahasan": "Anak sopan disenangi guru, orang tua, dan teman.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s2-pg19",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Jika batuk atau bersin dekat teman, kita tutup mulut lalu ucapkan ....",
+      "pilihan": {
+        "A": "selamat pagi",
+        "B": "terima kasih",
+        "C": "maaf atau permisi",
+        "D": "hore"
+      },
+      "kunci": "C",
+      "pembahasan": "Menutup mulut menjaga kebersihan dan kesopanan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b5-s2-pg20",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Ucapan sopan dalam Bahasa Jawa untuk \"permisi\" di Sidoarjo adalah ....",
+      "pilihan": {
+        "A": "nuwun sewu",
+        "B": "monggo dahar",
+        "C": "sugeng enjang",
+        "D": "matur nuwun"
+      },
+      "kunci": "A",
+      "pembahasan": "Nuwun sewu artinya permisi.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b5-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Empat Kata Ajaib (Sopan Santun)",
+      "soal": "Tuliskan kembali pengertian tentang \"Empat Kata Ajaib (Sopan Santun)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Empat kata ajaib adalah empat ucapan sopan yang membuat orang lain senang, yaitu: maaf, tolong, terima kasih, dan permisi.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Empat Kata Ajaib (Sopan Santun)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Empat Kata Ajaib (Sopan Santun)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Maaf: saat tidak sengaja menabrak teman. 2) Tolong: saat meminta bantuan mengambilkan buku.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Empat Kata Ajaib (Sopan Santun)\"!",
+      "skor": 12,
+      "kunci": "1) Empat kata ajaib: maaf, tolong, terima kasih, dan permisi. 2) Ucapkan \"tolong\" saat meminta bantuan.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Maaf\"!",
+      "skor": 8,
+      "kunci": "Maaf artinya ucapan penyesalan saat berbuat salah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Tolong\"!",
+      "skor": 8,
+      "kunci": "Tolong artinya ucapan sopan saat minta bantuan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Permisi\"!",
+      "skor": 10,
+      "kunci": "Permisi, Bu, saya mau ke toilet.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Ucapkan \"terima kasih\" setelah dibantu atau diberi\"!",
+      "skor": 10,
+      "kunci": "Ucapkan \"terima kasih\" setelah dibantu atau diberi.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s2-ur08",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Lengkapi dengan jawaban singkat: Yang termasuk empat kata ajaib adalah ____",
+      "skor": 8,
+      "kunci": "maaf, tolong, terima kasih, permisi",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b5-s2-ur09",
+      "indikator": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+      "soal": "Jawablah dengan singkat dan jelas: Saat ingin lewat di depan ibu guru yang duduk, kita ucapkan ____",
+      "skor": 10,
+      "kunci": "permisi",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b5-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Empat Kata Ajaib (Sopan Santun)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Permisi: saat lewat di depan guru atau orang tua.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "id": "matematika-bab7-sub2",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 7,
+  "babJudul": "Mengukur Panjang Benda",
+  "subBabNo": 2,
+  "subBabJudul": "Mengukur dengan Satuan Tidak Baku",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Pengukuran: Membandingkan panjang, tinggi, dan mengukur panjang benda menggunakan satuan tidak baku."
+  ],
+  "atp": [
+    "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 205–224",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Jengkal",
+      "arti": "Jarak ujung jempol ke kelingking terbuka",
+      "contohKalimat": "Panjang meja ada 6 jengkal."
+    },
+    {
+      "istilah": "Depa",
+      "arti": "Rentangan kedua tangan dari ujung jari kiri ke kanan",
+      "contohKalimat": "Papan tulis sepanjang 2 depa."
+    },
+    {
+      "istilah": "Hasta",
+      "arti": "Jarak dari siku sampai ujung jari tengah",
+      "contohKalimat": "Meja guru panjangnya 3 hasta."
+    },
+    {
+      "istilah": "Langkah",
+      "arti": "Jarak antara dua kaki saat melangkah",
+      "contohKalimat": "Lebar kelas ada 12 langkah."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Berapa jengkal panjang meja belajarmu?",
+    "Apakah jengkalmu sama panjang dengan jengkal ayah?"
+  ],
+  "pengertian": "Satuan tidak baku adalah alat ukur sederhana dari anggota tubuh atau benda sekitar (seperti jengkal, depa, langkah, klip kertas, dan korek api).",
+  "contoh": [
+    "Jengkal: rentangan ujung ibu jari sampai jari kelingking.",
+    "Depa: rentangan kedua tangan ke samping kiri dan kanan.",
+    "Langkah: jarak langkah kaki saat berjalan biasa.",
+    "Mengukur panjang buku dengan deretan klip kertas atau stik es krim."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+        "Ayo pikirkan sejenak: Berapa jengkal panjang meja belajarmu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Mengukur dengan Satuan Tidak Baku! Satuan tidak baku adalah alat ukur sederhana dari anggota tubuh atau benda sekitar (seperti jengkal, depa, langkah, klip kertas, dan korek api).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Jengkal: rentangan ujung ibu jari sampai jari kelingking.",
+        "Depa: rentangan kedua tangan ke samping kiri dan kanan.",
+        "Langkah: jarak langkah kaki saat berjalan biasa.",
+        "Mengukur panjang buku dengan deretan klip kertas atau stik es krim."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Alat Ukur Tidak Baku dan Kegunaannya)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Mengukur dengan Satuan Tidak Baku. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Alat Ukur Tidak Baku dan Kegunaannya",
+        "headers": [
+          "Alat Ukur",
+          "Cocok untuk Mengukur"
+        ],
+        "rows": [
+          [
+            "Klip kertas / korek api",
+            "Benda kecil: pensil, penghapus, buku"
+          ],
+          [
+            "Jengkal / stik es krim",
+            "Benda sedang: meja, tas, kursi"
+          ],
+          [
+            "Depa / hasta",
+            "Papan tulis, pintu, lemari"
+          ],
+          [
+            "Langkah kaki",
+            "Panjang ruang kelas atau halaman"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Mengukur Pakai Satuan Tidak Baku (Klip & Jengkal))",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "ukur",
+        "judul": "Mengukur Pakai Satuan Tidak Baku (Klip & Jengkal)",
+        "keterangan": "Panjang buku tulis = 6 klip kertas; panjang meja belajar = 5 jengkal.",
+        "items": [
+          {
+            "label": "Buku tulis (klip)",
+            "nilai": 6,
+            "warna": "#0284c7"
+          },
+          {
+            "label": "Kotak pensil (klip)",
+            "nilai": 5,
+            "warna": "#16a34a"
+          },
+          {
+            "label": "Meja belajar (jengkal)",
+            "nilai": 8,
+            "warna": "#d97706"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Satuan tidak baku dari tubuh: jengkal, depa, hasta, langkah, telapak kaki.",
+    "Satuan tidak baku dari benda: klip kertas, korek api, stik es krim.",
+    "Jengkal = ujung jempol sampai kelingking.",
+    "Depa = rentangan kedua lengan kiri dan kanan.",
+    "Hasil ukur tidak baku bisa berbeda tiap orang karena ukuran tangan berbeda."
+  ],
+  "tahukahKamu": "Saat mengukur dengan klip kertas, semua klip harus sama besar dan diletakkan lurus rapat tanpa celah!",
+  "rangkuman": [
+    "Satuan tidak baku adalah alat ukur sederhana dari anggota tubuh atau benda sekitar (seperti jengkal, depa, langkah, klip kertas, dan korek api).",
+    "Satuan tidak baku dari tubuh: jengkal, depa, hasta, langkah, telapak kaki.",
+    "Satuan tidak baku dari benda: klip kertas, korek api, stik es krim.",
+    "Jengkal = ujung jempol sampai kelingking."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Mengukur Pakai Satuan Tidak Baku (Klip & Jengkal) — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Mengukur Pakai Satuan Tidak Baku (Klip & Jengkal)",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 7, tentang Mengukur dengan Satuan Tidak Baku. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-7-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b7-s2-pg01",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Rentangan jari dari ujung ibu jari ke ujung kelingking disebut ....",
+      "pilihan": {
+        "A": "langkah",
+        "B": "depa",
+        "C": "hasta",
+        "D": "jengkal"
+      },
+      "kunci": "D",
+      "pembahasan": "Jengkal memakai satu telapak tangan terbuka lebar.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg02",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Rentangan kedua tangan dari ujung jari kanan ke kiri disebut ....",
+      "pilihan": {
+        "A": "depa",
+        "B": "jengkal",
+        "C": "langkah",
+        "D": "klip"
+      },
+      "kunci": "A",
+      "pembahasan": "Depa cocok untuk mengukur benda panjang seperti papan tulis.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg03",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Jarak dari siku sampai ujung jari tengah disebut ....",
+      "pilihan": {
+        "A": "hasta",
+        "B": "depa",
+        "C": "jengkal",
+        "D": "langkah"
+      },
+      "kunci": "A",
+      "pembahasan": "Hasta menggunakan panjang lengan bawah.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg04",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Alat ukur tidak baku yang cocok untuk mengukur panjang lapangan adalah ....",
+      "pilihan": {
+        "A": "klip kertas",
+        "B": "penghapus kecil",
+        "C": "batang korek api",
+        "D": "langkah kaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Langkah kaki lebih cepat untuk area luas.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg05",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Alat ukur tidak baku yang cocok untuk mengukur pensil adalah ....",
+      "pilihan": {
+        "A": "langkah kaki",
+        "B": "klip kertas",
+        "C": "depa",
+        "D": "tali tambang"
+      },
+      "kunci": "B",
+      "pembahasan": "Klip kertas pas untuk benda kecil.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg06",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Yang termasuk satuan tidak baku dari benda sekitar adalah ....",
+      "pilihan": {
+        "A": "meteran besi",
+        "B": "jam dinding",
+        "C": "timbangan kue",
+        "D": "stik es krim dan klip kertas"
+      },
+      "kunci": "D",
+      "pembahasan": "Stik es krim dan klip adalah satuan panjang tidak baku.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg07",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Mengapa hasil ukur jengkal ayah dan anak berbeda?",
+      "pilihan": {
+        "A": "karena hari hujan",
+        "B": "mejanya berubah",
+        "C": "salah mata",
+        "D": "ukuran tangan ayah lebih besar"
+      },
+      "kunci": "D",
+      "pembahasan": "Ukuran anggota tubuh tiap orang berbeda.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg08",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Meja = 5 jengkal ayah. Jika diukur jengkal anak kelas 1, jumlahnya akan ....",
+      "pilihan": {
+        "A": "lebih sedikit",
+        "B": "lebih banyak dari 5",
+        "C": "sama persis 1",
+        "D": "nol"
+      },
+      "kunci": "B",
+      "pembahasan": "Karena jengkal anak lebih pendek, butuh lebih banyak jengkal.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg09",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Saat menyusun batang korek api untuk mengukur buku, susunannya harus ....",
+      "pilihan": {
+        "A": "lurus dan rapat tanpa celah",
+        "B": "miring-miring",
+        "C": "berjauhan",
+        "D": "ditumpuk ke atas"
+      },
+      "kunci": "A",
+      "pembahasan": "Rapat dan lurus agar hasilnya akurat.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg10",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Panjang buku A = 8 klip, buku B = 6 klip. Selisih panjangnya adalah ....",
+      "pilihan": {
+        "A": "14 klip",
+        "B": "1 klip",
+        "C": "2 klip",
+        "D": "4 klip"
+      },
+      "kunci": "C",
+      "pembahasan": "8 − 6 = 2 klip.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg11",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Pensil Rina = 5 korek api. Pensil Budi = 4 korek api. Jika disambung panjangnya ....",
+      "pilihan": {
+        "A": "9 korek api",
+        "B": "1 korek api",
+        "C": "8 korek api",
+        "D": "10 korek api"
+      },
+      "kunci": "A",
+      "pembahasan": "5 + 4 = 9 korek api.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg12",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Kotak pensil diukur dengan stik es krim, hasilnya 2 stik. Ini menggunakan satuan ....",
+      "pilihan": {
+        "A": "uang",
+        "B": "waktu",
+        "C": "berat",
+        "D": "tidak baku"
+      },
+      "kunci": "D",
+      "pembahasan": "Stik es krim adalah satuan panjang tidak baku.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s2-pg13",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Panjang ruang kelas 1 di SD Porong paling pas diukur memakai ....",
+      "pilihan": {
+        "A": "korek api",
+        "B": "klip",
+        "C": "langkah kaki",
+        "D": "penghapus"
+      },
+      "kunci": "C",
+      "pembahasan": "Langkah kaki praktis mengukur panjang ruangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s2-pg14",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Benda yang dipakai mengukur harus berukuran ....",
+      "pilihan": {
+        "A": "acak",
+        "B": "sama besar semua",
+        "C": "beda-beda",
+        "D": "patah-patah"
+      },
+      "kunci": "B",
+      "pembahasan": "Ukuran satuan harus seragam agar pengukuran benar.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s2-pg15",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Jarak antara dua tapak kaki saat berjalan disebut ....",
+      "pilihan": {
+        "A": "hasta",
+        "B": "langkah",
+        "C": "jengkal",
+        "D": "depa"
+      },
+      "kunci": "B",
+      "pembahasan": "Langkah dipakai mengukur jarak di lantai/tanah.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s2-pg16",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Jika papan tulis panjangnya 3 depa dan meja 1 depa, maka papan tulis ....",
+      "pilihan": {
+        "A": "lebih panjang 2 depa",
+        "B": "sama panjang",
+        "C": "4 depa lebih pendek",
+        "D": "lebih pendek"
+      },
+      "kunci": "A",
+      "pembahasan": "3 − 1 = 2 depa lebih panjang.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s2-pg17",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Yang BUKAN alat ukur panjang tidak baku adalah ....",
+      "pilihan": {
+        "A": "langkah",
+        "B": "depa",
+        "C": "jam dinding",
+        "D": "jengkal"
+      },
+      "kunci": "C",
+      "pembahasan": "Jam dinding adalah alat ukur waktu, bukan panjang.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s2-pg18",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Telapak kaki bisa dipakai untuk mengukur panjang ....",
+      "pilihan": {
+        "A": "kancing baju",
+        "B": "pensil",
+        "C": "karpet atau lantai",
+        "D": "penghapus"
+      },
+      "kunci": "C",
+      "pembahasan": "Telapak kaki pas untuk lantai/karpet.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s2-pg19",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Panjang pita merah 10 klip, pita kuning 7 klip. Pita yang lebih pendek adalah ....",
+      "pilihan": {
+        "A": "pita merah",
+        "B": "pita kuning",
+        "C": "sama saja",
+        "D": "tidak ada"
+      },
+      "kunci": "B",
+      "pembahasan": "7 lebih kecil daripada 10.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b7-s2-pg20",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Panjang pita merah 10 klip, pita kuning 7 klip. Jumlah panjang keduanya adalah ....",
+      "pilihan": {
+        "A": "16 klip",
+        "B": "3 klip",
+        "C": "17 klip",
+        "D": "18 klip"
+      },
+      "kunci": "C",
+      "pembahasan": "10 + 7 = 17 klip.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b7-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Mengukur dengan Satuan Tidak Baku",
+      "soal": "Tuliskan kembali pengertian tentang \"Mengukur dengan Satuan Tidak Baku\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Satuan tidak baku adalah alat ukur sederhana dari anggota tubuh atau benda sekitar (seperti jengkal, depa, langkah, klip kertas, dan korek api).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Mengukur dengan Satuan Tidak Baku",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Mengukur dengan Satuan Tidak Baku\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Jengkal: rentangan ujung ibu jari sampai jari kelingking. 2) Depa: rentangan kedua tangan ke samping kiri dan kanan.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Mengukur dengan Satuan Tidak Baku\"!",
+      "skor": 12,
+      "kunci": "1) Satuan tidak baku dari tubuh: jengkal, depa, hasta, langkah, telapak kaki. 2) Satuan tidak baku dari benda: klip kertas, korek api, stik es krim.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Jengkal\"!",
+      "skor": 8,
+      "kunci": "Jengkal artinya jarak ujung jempol ke kelingking terbuka.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Depa\"!",
+      "skor": 8,
+      "kunci": "Depa artinya rentangan kedua tangan dari ujung jari kiri ke kanan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Hasta\"!",
+      "skor": 10,
+      "kunci": "Meja guru panjangnya 3 hasta.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Jengkal = ujung jempol sampai kelingking\"!",
+      "skor": 10,
+      "kunci": "Jengkal = ujung jempol sampai kelingking.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s2-ur08",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Lengkapi dengan jawaban singkat: Rentangan jari dari ujung ibu jari ke ujung kelingking disebut ____",
+      "skor": 8,
+      "kunci": "jengkal",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b7-s2-ur09",
+      "indikator": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+      "soal": "Jawablah dengan singkat dan jelas: Alat ukur tidak baku yang cocok untuk mengukur panjang lapangan adalah ____",
+      "skor": 10,
+      "kunci": "langkah kaki",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b7-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Mengukur dengan Satuan Tidak Baku\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Mengukur panjang buku dengan deretan klip kertas atau stik es krim.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "id": "seni-bab6-sub1",
+  "mapelId": "seni",
+  "mapel": "Seni Budaya (Seni Rupa)",
+  "babNo": 6,
+  "babJudul": "Membuat Karya dari Alam",
+  "subBabNo": 1,
+  "subBabJudul": "Tekstur dan Pola Daun",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Mengalami & Menciptakan: Mengenal tekstur benda alam (kasar/halus) dan membuat kolase sederhana dari daun kering atau biji-bijian."
+  ],
+  "atp": [
+    "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas I (Dewi Miranti Amri & Rizki Raindriati)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 13–14 (Garis, Tekstur & Kolase Alam), Semester Genap",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tekstur",
+      "arti": "Sifat kasar atau halusnya permukaan benda",
+      "contohKalimat": "Batu bata memiliki tekstur kasar."
+    },
+    {
+      "istilah": "Frottage",
+      "arti": "Teknik menggosok krayon di atas kertas beralas benda bertekstur",
+      "contohKalimat": "Hasil gosokan daun memunculkan pola tulang daun."
+    },
+    {
+      "istilah": "Tulang daun",
+      "arti": "Garis-garis urat pada helai daun",
+      "contohKalimat": "Tulang daun tampak jelas di bagian bawah daun."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana rasa kulit pohon mangga saat kamu raba?",
+    "Apa indra tubuh kita untuk merasakan tekstur benda?"
+  ],
+  "pengertian": "Tekstur adalah rasa permukaan suatu benda saat diraba dengan jari tangan, misalnya halus, kasar, licin, atau lembut.",
+  "contoh": [
+    "Permukaan halus: kaca jendela, kertas buku, kulit apel.",
+    "Permukaan kasar: kulit pohon, batu bata, kulit salak, tulang daun bagian bawah.",
+    "Permukaan lembut: kapas, bulu kucing, kain handuk.",
+    "Teknik gosok (frottage): meletakkan daun di bawah kertas lalu menggosok krayon di atasnya."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+        "Ayo pikirkan sejenak: Bagaimana rasa kulit pohon mangga saat kamu raba? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Tekstur dan Pola Daun! Tekstur adalah rasa permukaan suatu benda saat diraba dengan jari tangan, misalnya halus, kasar, licin, atau lembut.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Permukaan halus: kaca jendela, kertas buku, kulit apel.",
+        "Permukaan kasar: kulit pohon, batu bata, kulit salak, tulang daun bagian bawah.",
+        "Permukaan lembut: kapas, bulu kucing, kain handuk.",
+        "Teknik gosok (frottage): meletakkan daun di bawah kertas lalu menggosok krayon di atasnya."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Contoh Tekstur Benda)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Seni Rupa sub bab Tekstur dan Pola Daun. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Contoh Tekstur Benda",
+        "headers": [
+          "Tekstur",
+          "Contoh Benda"
+        ],
+        "rows": [
+          [
+            "Halus / licin",
+            "Kaca, cermin, keramik, kertas HVS, kulit mangga"
+          ],
+          [
+            "Kasar",
+            "Kulit salak, kulit durian, batu kerikil, batang pohon, parutan"
+          ],
+          [
+            "Lembut / empuk",
+            "Kapas, bantal, bulu kelinci, boneka kain"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Tekstur dan Pola Daun\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tekstur dirasakan dengan indra peraba, yaitu kulit (jari tangan).",
+    "Jenis tekstur: halus, kasar, licin, dan lembut.",
+    "Contoh benda kasar: kulit salak, batu bata, kulit kayu, ampelas.",
+    "Contoh benda halus: kaca, kertas, piring keramik.",
+    "Teknik gosok (frottage) memakai kertas tipis, daun/koin, dan pensil/krayon."
+  ],
+  "tahukahKamu": "Selain daun, uang logam (koin) juga bisa digosok dengan pensil di bawah kertas hingga muncul gambarnya!",
+  "rangkuman": [
+    "Tekstur adalah rasa permukaan suatu benda saat diraba dengan jari tangan, misalnya halus, kasar, licin, atau lembut.",
+    "Tekstur dirasakan dengan indra peraba, yaitu kulit (jari tangan).",
+    "Jenis tekstur: halus, kasar, licin, dan lembut.",
+    "Contoh benda kasar: kulit salak, batu bata, kulit kayu, ampelas."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_rupa_kolase_1796984346270.jpg",
+      "caption": "Beragam karya seni rupa anak kelas 1 dari tekstur daun dan bahan alam (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Tekstur dan Pola Daun untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, assorted green and autumn fallen leaves collage art on white paper, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 6, tentang Tekstur dan Pola Daun. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/seni/bab-6-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "seni-b6-s1-pg01",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Kasar atau halusnya permukaan suatu benda disebut ....",
+      "pilihan": {
+        "A": "tekstur",
+        "B": "berat",
+        "C": "aroma",
+        "D": "suara"
+      },
+      "kunci": "A",
+      "pembahasan": "Tekstur dapat kita rasakan saat meraba permukaan benda.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg02",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Indra tubuh kita untuk merasakan tekstur adalah ....",
+      "pilihan": {
+        "A": "kulit (tangan)",
+        "B": "lidah",
+        "C": "telinga",
+        "D": "hidung"
+      },
+      "kunci": "A",
+      "pembahasan": "Kulit adalah indra peraba.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg03",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Contoh benda yang memiliki tekstur HALUS adalah ....",
+      "pilihan": {
+        "A": "kulit salak",
+        "B": "kaca jendela dan kertas",
+        "C": "kulit pohon",
+        "D": "batu bata"
+      },
+      "kunci": "B",
+      "pembahasan": "Kaca dan kertas terasa halus saat diraba.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg04",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Contoh benda yang memiliki tekstur KASAR adalah ....",
+      "pilihan": {
+        "A": "plastik mulus",
+        "B": "kulit kayu dan batu kerikil",
+        "C": "cermin",
+        "D": "kapas"
+      },
+      "kunci": "B",
+      "pembahasan": "Permukaan kulit kayu dan batu terasa tidak rata (kasar).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg05",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Contoh benda yang memiliki tekstur LEMBUT adalah ....",
+      "pilihan": {
+        "A": "batu karang",
+        "B": "kapas dan bulu kelinci",
+        "C": "ampelas",
+        "D": "paku besi"
+      },
+      "kunci": "B",
+      "pembahasan": "Kapas terasa empuk dan lembut.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg06",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Lawan kata dari tekstur \"kasar\" adalah ....",
+      "pilihan": {
+        "A": "merah",
+        "B": "tinggi",
+        "C": "panas",
+        "D": "halus"
+      },
+      "kunci": "D",
+      "pembahasan": "Kasar berlawanan dengan halus.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg07",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Buah yang kulitnya terasa kasar bersisik adalah ....",
+      "pilihan": {
+        "A": "apel",
+        "B": "anggur",
+        "C": "salak",
+        "D": "tomat"
+      },
+      "kunci": "C",
+      "pembahasan": "Kulit buah salak bersisik dan kasar.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg08",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Buah yang kulitnya halus licin adalah ....",
+      "pilihan": {
+        "A": "salak",
+        "B": "apel dan anggur",
+        "C": "durian",
+        "D": "nanas"
+      },
+      "kunci": "B",
+      "pembahasan": "Apel dan anggur berkulit halus.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg09",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Teknik memindahkan pola daun dengan menggosok krayon di atas kertas disebut ....",
+      "pilihan": {
+        "A": "teknik gosok (frottage)",
+        "B": "melipat",
+        "C": "menganyam",
+        "D": "memahat"
+      },
+      "kunci": "A",
+      "pembahasan": "Frottage memunculkan motif tulang daun dengan mudah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg10",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Saat membuat teknik gosok daun, daun diletakkan di ... kertas.",
+      "pilihan": {
+        "A": "bawah",
+        "B": "samping",
+        "C": "atas",
+        "D": "dalam tas"
+      },
+      "kunci": "A",
+      "pembahasan": "Daun di bawah kertas tipis, lalu atasnya digosok miring.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg11",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Agar pola tulang daun tercetak jelas, bagian daun yang menghadap ke atas adalah ....",
+      "pilihan": {
+        "A": "daun dibakar",
+        "B": "bagian atas licin",
+        "C": "bagian bawah daun (tulang daun menonjol)",
+        "D": "tangkai dipatahkan"
+      },
+      "kunci": "C",
+      "pembahasan": "Urat/tulang daun lebih menonjol di sisi bawah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg12",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Selain daun, benda berikut yang seru untuk teknik gosok adalah ....",
+      "pilihan": {
+        "A": "air putih",
+        "B": "api",
+        "C": "awan",
+        "D": "uang logam (koin)"
+      },
+      "kunci": "D",
+      "pembahasan": "Koin punya gambar timbul yang jelas saat digosok pensil.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b6-s1-pg13",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Daun yang paling baik diambil untuk prakarya agar tidak merusak pohon adalah ....",
+      "pilihan": {
+        "A": "daun yang sudah gugur di tanah",
+        "B": "mematahkan dahan",
+        "C": "mencabut semua daun muda",
+        "D": "menebang pohon"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengambil daun gugur menjaga tanaman tetap hidup subur.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s1-pg14",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Alat mewarnai yang cocok untuk menggosok tekstur daun adalah ....",
+      "pilihan": {
+        "A": "cat air encer",
+        "B": "lem cair",
+        "C": "spidol basah",
+        "D": "krayon atau pensil warna"
+      },
+      "kunci": "D",
+      "pembahasan": "Krayon digosok miring memberi hasil tekstur terbaik.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s1-pg15",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Kulit buah durian memiliki tekstur ....",
+      "pilihan": {
+        "A": "lembut seperti kapas",
+        "B": "rata seperti kaca",
+        "C": "halus licin",
+        "D": "kasar dan berduri tajam"
+      },
+      "kunci": "D",
+      "pembahasan": "Hati-hati saat memegang durian karena durinya tajam.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s1-pg16",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Lantai keramik ruang kelas memiliki tekstur ....",
+      "pilihan": {
+        "A": "empuk",
+        "B": "berbulu",
+        "C": "halus dan licin",
+        "D": "sangat kasar berduri"
+      },
+      "kunci": "C",
+      "pembahasan": "Keramik halus agar mudah disapu dan dipel.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s1-pg17",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Garis-garis urat yang membentuk pola pada daun disebut ....",
+      "pilihan": {
+        "A": "biji daun",
+        "B": "batang besi",
+        "C": "tulang daun",
+        "D": "akar pohon"
+      },
+      "kunci": "C",
+      "pembahasan": "Tulang daun menguatkan helai daun.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s1-pg18",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Kertas ampelas yang dipakai tukang kayu bertekstur ....",
+      "pilihan": {
+        "A": "licin",
+        "B": "cair",
+        "C": "empuk",
+        "D": "kasar"
+      },
+      "kunci": "D",
+      "pembahasan": "Ampelas kasar dipakai menghaluskan kayu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b6-s1-pg19",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Pola gambar yang diulang-ulang dengan teratur (daun–bunga–daun–bunga) disebut ....",
+      "pilihan": {
+        "A": "warna tunggal",
+        "B": "garis putus",
+        "C": "pola berulang",
+        "D": "coretan acak"
+      },
+      "kunci": "C",
+      "pembahasan": "Pengulangan teratur menciptakan irama visual yang indah.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-b6-s1-pg20",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Bulu pada handuk mandi terasa ....",
+      "pilihan": {
+        "A": "tajam",
+        "B": "lembut",
+        "C": "keras seperti batu",
+        "D": "licin seperti kaca"
+      },
+      "kunci": "B",
+      "pembahasan": "Handuk lembut nyaman untuk kulit.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-b6-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Tekstur dan Pola Daun",
+      "soal": "Tuliskan kembali pengertian tentang \"Tekstur dan Pola Daun\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Tekstur adalah rasa permukaan suatu benda saat diraba dengan jari tangan, misalnya halus, kasar, licin, atau lembut.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Tekstur dan Pola Daun",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Tekstur dan Pola Daun\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Permukaan halus: kaca jendela, kertas buku, kulit apel. 2) Permukaan kasar: kulit pohon, batu bata, kulit salak, tulang daun bagian bawah.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Tekstur dan Pola Daun\"!",
+      "skor": 12,
+      "kunci": "1) Tekstur dirasakan dengan indra peraba, yaitu kulit (jari tangan). 2) Jenis tekstur: halus, kasar, licin, dan lembut.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Tekstur\"!",
+      "skor": 8,
+      "kunci": "Tekstur artinya sifat kasar atau halusnya permukaan benda.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Frottage\"!",
+      "skor": 8,
+      "kunci": "Frottage artinya teknik menggosok krayon di atas kertas beralas benda bertekstur.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tulang daun\"!",
+      "skor": 10,
+      "kunci": "Tulang daun tampak jelas di bagian bawah daun.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Contoh benda kasar\"!",
+      "skor": 10,
+      "kunci": "Contoh benda kasar: kulit salak, batu bata, kulit kayu, ampelas.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b6-s1-ur08",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Lengkapi dengan jawaban singkat: Kasar atau halusnya permukaan suatu benda disebut ____",
+      "skor": 8,
+      "kunci": "tekstur",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b6-s1-ur09",
+      "indikator": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+      "soal": "Jawablah dengan singkat dan jelas: Contoh benda yang memiliki tekstur KASAR adalah ____",
+      "skor": 10,
+      "kunci": "kulit kayu dan batu kerikil",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b6-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Tekstur dan Pola Daun\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Teknik gosok (frottage): meletakkan daun di bawah kertas lalu menggosok krayon di atasnya.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

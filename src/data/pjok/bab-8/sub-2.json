@@ -1,0 +1,561 @@
+{
+  "id": "pjok-bab8-sub2",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 8,
+  "babJudul": "Bagian Tubuh & Kebersihan Diri",
+  "subBabNo": 2,
+  "subBabJudul": "Menjaga Kebersihan Diri dan Pakaian",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Memilih Hidup Sehat: Mengenal bagian tubuh pribadi yang tidak boleh disentuh orang lain dan cara menjaga kebersihan diri serta pakaian."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 8, hlm. 197–220",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kuman",
+      "arti": "Makhluk sangat kecil penyebab penyakit",
+      "contohKalimat": "Sabun membersihkan kuman di tangan."
+    },
+    {
+      "istilah": "Keramas",
+      "arti": "Mencuci rambut dengan sampo",
+      "contohKalimat": "Keramas membuat rambut bersih dan wangi."
+    },
+    {
+      "istilah": "Gigi berlubang",
+      "arti": "Kerusakan gigi akibat jarang sikat gigi",
+      "contohKalimat": "Kurangi permen agar gigi tidak berlubang."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kapan saja waktu terbaik menggosok gigi?",
+    "Apa yang terjadi jika kaus kaki dipakai seminggu tanpa dicuci?"
+  ],
+  "pengertian": "Kebersihan diri adalah usaha merawat seluruh anggota tubuh dan pakaian setiap hari agar bersih, wangi, rapi, dan bebas kuman penyakit.",
+  "contoh": [
+    "Mandi 2 kali sehari (pagi dan sore) memakai sabun.",
+    "Menggosok gigi setelah sarapan dan sebelum tidur malam.",
+    "Keramas secara teratur memakai sampo dan memotong kuku setiap minggu.",
+    "Mencuci dan mengganti pakaian dalam, seragam, serta kaus kaki yang kotor."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+        "Ayo pikirkan sejenak: Kapan saja waktu terbaik menggosok gigi? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Menjaga Kebersihan Diri dan Pakaian! Kebersihan diri adalah usaha merawat seluruh anggota tubuh dan pakaian setiap hari agar bersih, wangi, rapi, dan bebas kuman penyakit.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Mandi 2 kali sehari (pagi dan sore) memakai sabun.",
+        "Menggosok gigi setelah sarapan dan sebelum tidur malam.",
+        "Keramas secara teratur memakai sampo dan memotong kuku setiap minggu.",
+        "Mencuci dan mengganti pakaian dalam, seragam, serta kaus kaki yang kotor."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Jadwal Merawat Diri)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Menjaga Kebersihan Diri dan Pakaian. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Jadwal Merawat Diri",
+        "headers": [
+          "Kegiatan",
+          "Alat",
+          "Frekuensi"
+        ],
+        "rows": [
+          [
+            "Mandi",
+            "Air bersih, sabun, handuk",
+            "2 kali sehari"
+          ],
+          [
+            "Sikat gigi",
+            "Sikat gigi & pasta gigi",
+            "Minimal 2 kali sehari"
+          ],
+          [
+            "Keramas",
+            "Air & sampo",
+            "2–3 kali seminggu"
+          ],
+          [
+            "Potong kuku",
+            "Gunting kuku",
+            "1 kali seminggu"
+          ],
+          [
+            "Cuci tangan",
+            "Air mengalir & sabun",
+            "Sebelum makan, usai bermain/WC"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Menjaga Kebersihan Diri dan Pakaian\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Mandi minimal 2 kali sehari: pagi dan sore.",
+    "Menggosok gigi setelah sarapan dan sebelum tidur malam.",
+    "Cuci tangan pakai sabun dengan air mengalir sebelum makan.",
+    "Potong kuku secara rutin minimal seminggu sekali.",
+    "Baju kotor dan berkeringat harus segera diganti dan dicuci."
+  ],
+  "tahukahKamu": "Mencuci tangan pakai sabun selama 20 detik (sepanjang menyanyi lagu \"Selamat Ulang Tahun\" dua kali) sangat ampuh mengusir kuman!",
+  "rangkuman": [
+    "Kebersihan diri adalah usaha merawat seluruh anggota tubuh dan pakaian setiap hari agar bersih, wangi, rapi, dan bebas kuman penyakit.",
+    "Mandi minimal 2 kali sehari: pagi dan sore.",
+    "Menggosok gigi setelah sarapan dan sebelum tidur malam.",
+    "Cuci tangan pakai sabun dengan air mengalir sebelum makan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_masjid_wudu_1796681935034.jpg",
+      "caption": "Air bersih dan kebiasaan rapi menjaga tubuh tetap sehat setiap hari (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Menjaga Kebersihan Diri dan Pakaian untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, sparkling clean water taps in bright tidy courtyard, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 8, tentang Menjaga Kebersihan Diri dan Pakaian. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-8-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b8-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Waktu yang tepat menggosok gigi minimal 2 kali sehari adalah ....",
+      "pilihan": {
+        "A": "sebelum makan permen saja",
+        "B": "sebulan sekali",
+        "C": "saat sedang tidur",
+        "D": "sesudah makan pagi dan sebelum tidur malam"
+      },
+      "kunci": "D",
+      "pembahasan": "Menyikat gigi sebelum tidur membersihkan sisa makanan semalaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Mandi menggunakan sabun bertujuan untuk membersihkan tubuh dari ....",
+      "pilihan": {
+        "A": "baju baru",
+        "B": "keringat, debu, dan kuman",
+        "C": "rambut",
+        "D": "air bersih"
+      },
+      "kunci": "B",
+      "pembahasan": "Sabun mengangkat kotoran dan bakteri di kulit.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Agar rambut bersih, tidak gatal, dan wangi, kita keramas memakai ....",
+      "pilihan": {
+        "A": "pasta gigi",
+        "B": "sabun cuci baju",
+        "C": "minyak goreng",
+        "D": "sampo"
+      },
+      "kunci": "D",
+      "pembahasan": "Sampo khusus dibuat untuk membersihkan rambut dan kulit kepala.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Alat yang aman untuk memotong kuku panjang adalah ....",
+      "pilihan": {
+        "A": "gigi (digigit)",
+        "B": "gunting kuku",
+        "C": "silet",
+        "D": "pisau dapur"
+      },
+      "kunci": "B",
+      "pembahasan": "Mintalah bantuan orang tua saat memotong kuku.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Akibat jika malas menyikat gigi dan suka makan permen adalah ....",
+      "pilihan": {
+        "A": "gigi makin putih",
+        "B": "suara makin merdu",
+        "C": "gigi berlubang dan sakit gigi",
+        "D": "tumbuh tinggi"
+      },
+      "kunci": "C",
+      "pembahasan": "Sisa gula mengundang kuman perusak gigi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Mencuci tangan paling efektif menggunakan ....",
+      "pilihan": {
+        "A": "tisu kering saja",
+        "B": "air kotor di ember",
+        "C": "sabun dan air mengalir",
+        "D": "lap meja"
+      },
+      "kunci": "C",
+      "pembahasan": "Sabun dan air mengalir membilas kuman dengan bersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Kapan kita wajib mencuci tangan?",
+      "pilihan": {
+        "A": "sebelum makan dan setelah dari toilet",
+        "B": "hanya hari Minggu",
+        "C": "saat tidur",
+        "D": "setahun sekali"
+      },
+      "kunci": "A",
+      "pembahasan": "Cuci tangan mencegah diare dan sakit perut.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Kaus kaki sekolah yang basah keringat sebaiknya ....",
+      "pilihan": {
+        "A": "disimpan di bawah bantal",
+        "B": "dipakai terus sebulan",
+        "C": "dimasukkan kotak makan",
+        "D": "dicuci dan diganti yang bersih"
+      },
+      "kunci": "D",
+      "pembahasan": "Kaus kaki kotor menimbulkan bau dan jamur kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Sikat gigi dan handuk adalah barang pribadi, artinya ....",
+      "pilihan": {
+        "A": "boleh dipakai sekelas",
+        "B": "dibuang tiap jam",
+        "C": "tidak boleh dipakai bergantian",
+        "D": "dipakai bersama tetangga"
+      },
+      "kunci": "C",
+      "pembahasan": "Berbagi sikat gigi/handuk bisa menularkan kuman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Sepulang sekolah, seragam yang sudah dipakai sebaiknya ....",
+      "pilihan": {
+        "A": "dipakai main lumpur",
+        "B": "dipakai tidur sampai besok",
+        "C": "dibuang",
+        "D": "diganti dengan baju rumah"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengganti baju menjaga seragam awet dan tubuh nyaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Membersihkan pakaian kotor dilakukan dengan cara ....",
+      "pilihan": {
+        "A": "dicuci memakai deterjen lalu dijemur",
+        "B": "dilipat langsung",
+        "C": "disemprot parfum saja",
+        "D": "disimpan di lemari"
+      },
+      "kunci": "A",
+      "pembahasan": "Deterjen dan sinar matahari membunuh kuman di kain.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Agar baju rapi dan tidak kusut setelah kering, baju dapat ....",
+      "pilihan": {
+        "A": "disetrika",
+        "B": "diremas",
+        "C": "diinjak",
+        "D": "digunting"
+      },
+      "kunci": "A",
+      "pembahasan": "Menyetrika dilakukan oleh orang dewasa karena setrika panas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Penyakit sakit perut sering muncul jika kita makan dengan tangan ....",
+      "pilihan": {
+        "A": "kotor tidak dicuci",
+        "B": "kering dan rapi",
+        "C": "bersih bersabun",
+        "D": "memakai sendok bersih"
+      },
+      "kunci": "A",
+      "pembahasan": "Kuman dari tangan kotor masuk bersama makanan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Membersihkan hidung saat pilek sebaiknya menggunakan ....",
+      "pilihan": {
+        "A": "ujung baju seragam",
+        "B": "tisu atau saputangan bersih",
+        "C": "tangan lalu diusap ke meja",
+        "D": "tirai kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Buang tisu bekas ke tempat sampah lalu cuci tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Saat bersin atau batuk di depan teman, kita tutup mulut dengan ....",
+      "pilihan": {
+        "A": "siku bagian dalam atau tisu",
+        "B": "tidak perlu ditutup",
+        "C": "biarkan terbuka lebar",
+        "D": "hadap ke wajah teman"
+      },
+      "kunci": "A",
+      "pembahasan": "Etika batuk mencegah penularan flu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Rambut yang panjang dan acak-acakan sebaiknya dirapikan memakai ....",
+      "pilihan": {
+        "A": "sikat WC",
+        "B": "sisir",
+        "C": "sapu",
+        "D": "penggaris"
+      },
+      "kunci": "B",
+      "pembahasan": "Menyisir rambut membuat penampilan rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Membersihkan daun telinga bagian luar dilakukan memakai ....",
+      "pilihan": {
+        "A": "batang kayu",
+        "B": "kain lembut basah hangat",
+        "C": "lidah",
+        "D": "peniti tajam"
+      },
+      "kunci": "B",
+      "pembahasan": "Jangan mengorek bagian dalam telinga dengan benda keras.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Sepatu kain sekolah yang berlumpur dibersihkan dengan ....",
+      "pilihan": {
+        "A": "dimasukkan kulkas",
+        "B": "dicoret spidol",
+        "C": "disembunyikan di kasur",
+        "D": "disikat, dicuci, dan dijemur"
+      },
+      "kunci": "D",
+      "pembahasan": "Sepatu bersih nyaman dan tidak berbau.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Mencuci kaki sebelum naik ke tempat tidur membuat ....",
+      "pilihan": {
+        "A": "mudah sakit",
+        "B": "kasur basah kuyup",
+        "C": "kasur bersih dan tidur nyenyak",
+        "D": "kaki kotor"
+      },
+      "kunci": "C",
+      "pembahasan": "Kebiasaan cuci tangan, kaki, dan gosok gigi sebelum tidur sangat baik.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b8-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Peribahasa yang tepat tentang kebersihan adalah: bersih pangkal ....",
+      "pilihan": {
+        "A": "malas",
+        "B": "lapar",
+        "C": "sehat",
+        "D": "kaya mendadak"
+      },
+      "kunci": "C",
+      "pembahasan": "Hidup bersih membuat kita selalu sehat.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b8-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Menjaga Kebersihan Diri dan Pakaian",
+      "soal": "Tuliskan kembali pengertian tentang \"Menjaga Kebersihan Diri dan Pakaian\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Kebersihan diri adalah usaha merawat seluruh anggota tubuh dan pakaian setiap hari agar bersih, wangi, rapi, dan bebas kuman penyakit.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Menjaga Kebersihan Diri dan Pakaian",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Menjaga Kebersihan Diri dan Pakaian\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Mandi 2 kali sehari (pagi dan sore) memakai sabun. 2) Menggosok gigi setelah sarapan dan sebelum tidur malam.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Menjaga Kebersihan Diri dan Pakaian\"!",
+      "skor": 12,
+      "kunci": "1) Mandi minimal 2 kali sehari: pagi dan sore. 2) Menggosok gigi setelah sarapan dan sebelum tidur malam.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Kuman\"!",
+      "skor": 8,
+      "kunci": "Kuman artinya makhluk sangat kecil penyebab penyakit.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Keramas\"!",
+      "skor": 8,
+      "kunci": "Keramas artinya mencuci rambut dengan sampo.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Gigi berlubang\"!",
+      "skor": 10,
+      "kunci": "Kurangi permen agar gigi tidak berlubang.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Cuci tangan pakai sabun dengan air mengalir sebelum makan\"!",
+      "skor": 10,
+      "kunci": "Cuci tangan pakai sabun dengan air mengalir sebelum makan.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Lengkapi dengan jawaban singkat: Waktu yang tepat menggosok gigi minimal 2 kali sehari adalah ____",
+      "skor": 8,
+      "kunci": "sesudah makan pagi dan sebelum tidur malam",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b8-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+      "soal": "Jawablah dengan singkat dan jelas: Alat yang aman untuk memotong kuku panjang adalah ____",
+      "skor": 10,
+      "kunci": "gunting kuku",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b8-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Menjaga Kebersihan Diri dan Pakaian\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Mencuci dan mengganti pakaian dalam, seragam, serta kaus kaki yang kotor.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "id": "matematika-bab8-sub2",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 8,
+  "babJudul": "Mengenal Diagram",
+  "subBabNo": 2,
+  "subBabJudul": "Membaca Diagram Gambar Sederhana",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Analisis Data: Mengelompokkan benda, menyajikan, dan membaca data sederhana menggunakan daftar dan diagram gambar (piktogram)."
+  ],
+  "atp": [
+    "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 225–244",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Diagram gambar",
+      "arti": "Grafik data yang memakai gambar",
+      "contohKalimat": "Diagram gambar mudah dibaca anak kelas 1."
+    },
+    {
+      "istilah": "Terbanyak",
+      "arti": "Jumlah yang paling besar",
+      "contohKalimat": "Ikan bandeng jumlahnya terbanyak."
+    },
+    {
+      "istilah": "Tersedikit",
+      "arti": "Jumlah yang paling kecil",
+      "contohKalimat": "Kambing jumlahnya tersedikit."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Dari diagram di atas, hewan mana yang barisnya paling panjang?",
+    "Berapa selisih banyak bebek dan kambing?"
+  ],
+  "pengertian": "Diagram gambar (piktogram) adalah cara menampilkan data memakai gambar atau simbol yang disusun rapi agar langsung terlihat mana yang paling banyak dan sedikit.",
+  "contoh": [
+    "Diagram hewan: Bandeng = 9, Bebek = 6, Ayam = 5, Kambing = 3.",
+    "Hewan paling banyak adalah bandeng (9 ekor).",
+    "Hewan paling sedikit adalah kambing (3 ekor).",
+    "Selisih bandeng dan bebek = 9 − 6 = 3 ekor."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+        "Ayo pikirkan sejenak: Dari diagram di atas, hewan mana yang barisnya paling panjang? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Membaca Diagram Gambar Sederhana! Diagram gambar (piktogram) adalah cara menampilkan data memakai gambar atau simbol yang disusun rapi agar langsung terlihat mana yang paling banyak dan sedikit.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Diagram hewan: Bandeng = 9, Bebek = 6, Ayam = 5, Kambing = 3.",
+        "Hewan paling banyak adalah bandeng (9 ekor).",
+        "Hewan paling sedikit adalah kambing (3 ekor).",
+        "Selisih bandeng dan bebek = 9 − 6 = 3 ekor."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Data Hobi Siswa Kelas 1 (1 ★ = 1 siswa))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Membaca Diagram Gambar Sederhana. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Data Hobi Siswa Kelas 1 (1 ★ = 1 siswa)",
+        "headers": [
+          "Hobi",
+          "Gambar",
+          "Jumlah"
+        ],
+        "rows": [
+          [
+            "Membaca",
+            "★ ★ ★ ★ ★",
+            "5"
+          ],
+          [
+            "Menggambar",
+            "★ ★ ★ ★ ★ ★ ★",
+            "7"
+          ],
+          [
+            "Sepak Bola",
+            "★ ★ ★ ★ ★ ★",
+            "6"
+          ],
+          [
+            "Bersepeda",
+            "★ ★ ★ ★",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Diagram Gambar Hewan di Tambak & Kebun Porong)",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "diagram",
+        "judul": "Diagram Gambar Hewan di Tambak & Kebun Porong",
+        "keterangan": "1 kotak warna = 1 ekor hewan.",
+        "items": [
+          {
+            "label": "Bandeng",
+            "nilai": 9,
+            "warna": "#0284c7"
+          },
+          {
+            "label": "Bebek",
+            "nilai": 6,
+            "warna": "#d97706"
+          },
+          {
+            "label": "Ayam",
+            "nilai": 5,
+            "warna": "#16a34a"
+          },
+          {
+            "label": "Kambing",
+            "nilai": 3,
+            "warna": "#7c3aed"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Diagram gambar menampilkan jumlah data dengan gambar/ikon.",
+    "Setiap 1 gambar pada kelas 1 umumnya mewakili 1 benda/anak.",
+    "Barisan gambar paling panjang menunjukkan data terbanyak.",
+    "Barisan gambar paling pendek menunjukkan data tersedikit.",
+    "Untuk mencari selisih, kurangkan angka besar dengan angka kecil."
+  ],
+  "tahukahKamu": "Nama lain dari diagram gambar adalah piktogram!",
+  "rangkuman": [
+    "Diagram gambar (piktogram) adalah cara menampilkan data memakai gambar atau simbol yang disusun rapi agar langsung terlihat mana yang paling banyak dan sedikit.",
+    "Diagram gambar menampilkan jumlah data dengan gambar/ikon.",
+    "Setiap 1 gambar pada kelas 1 umumnya mewakili 1 benda/anak.",
+    "Barisan gambar paling panjang menunjukkan data terbanyak."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Diagram Gambar Hewan di Tambak & Kebun Porong — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Diagram Gambar Hewan di Tambak & Kebun Porong",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 8, tentang Membaca Diagram Gambar Sederhana. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-8-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b8-s2-pg01",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Diagram yang menyajikan data memakai gambar disebut ....",
+      "pilihan": {
+        "A": "peta dunia",
+        "B": "kalender",
+        "C": "diagram gambar",
+        "D": "jam pasir"
+      },
+      "kunci": "C",
+      "pembahasan": "Diagram gambar disebut juga piktogram.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg02",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Pada diagram gambar kelas 1, barisan gambar paling panjang berarti ....",
+      "pilihan": {
+        "A": "kosong",
+        "B": "paling sedikit",
+        "C": "sama semua",
+        "D": "paling banyak"
+      },
+      "kunci": "D",
+      "pembahasan": "Makin banyak gambar, makin besar jumlahnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg03",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Barisan gambar yang paling pendek berarti ....",
+      "pilihan": {
+        "A": "paling sedikit",
+        "B": "paling banyak",
+        "C": "paling berat",
+        "D": "paling mahal"
+      },
+      "kunci": "A",
+      "pembahasan": "Gambar tersedikit menunjukkan jumlah terkecil.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg04",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Data diagram: Bandeng 9, Bebek 6, Ayam 5, Kambing 3. Terbanyak adalah ....",
+      "pilihan": {
+        "A": "ayam",
+        "B": "bandeng",
+        "C": "bebek",
+        "D": "kambing"
+      },
+      "kunci": "B",
+      "pembahasan": "Bandeng memiliki 9 ekor (terbanyak).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg05",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Dari data yang sama (9, 6, 5, 3), tersedikit adalah ....",
+      "pilihan": {
+        "A": "kambing",
+        "B": "ayam",
+        "C": "bebek",
+        "D": "bandeng"
+      },
+      "kunci": "A",
+      "pembahasan": "Kambing hanya 3 ekor.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg06",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Selisih banyak bandeng (9) dan bebek (6) adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "2",
+        "C": "4",
+        "D": "15"
+      },
+      "kunci": "A",
+      "pembahasan": "9 − 6 = 3 ekor.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg07",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Selisih banyak bandeng (9) dan kambing (3) adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "12",
+        "C": "5",
+        "D": "4"
+      },
+      "kunci": "A",
+      "pembahasan": "9 − 3 = 6 ekor.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg08",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Jumlah bebek (6) dan ayam (5) adalah ....",
+      "pilihan": {
+        "A": "10",
+        "B": "12",
+        "C": "11",
+        "D": "1"
+      },
+      "kunci": "C",
+      "pembahasan": "6 + 5 = 11 ekor.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg09",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Jumlah ayam (5) dan kambing (3) adalah ....",
+      "pilihan": {
+        "A": "8",
+        "B": "9",
+        "C": "7",
+        "D": "2"
+      },
+      "kunci": "A",
+      "pembahasan": "5 + 3 = 8 ekor.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg10",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Data hobi: Membaca 5, Menggambar 7, Bola 6, Sepeda 4. Hobi paling disukai adalah ....",
+      "pilihan": {
+        "A": "sepeda",
+        "B": "membaca",
+        "C": "menggambar",
+        "D": "bola"
+      },
+      "kunci": "C",
+      "pembahasan": "Menggambar dipilih 7 siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg11",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Dari data hobi (5, 7, 6, 4), hobi yang paling sedikit dipilih adalah ....",
+      "pilihan": {
+        "A": "membaca",
+        "B": "bola",
+        "C": "bersepeda",
+        "D": "menggambar"
+      },
+      "kunci": "C",
+      "pembahasan": "Bersepeda hanya dipilih 4 siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg12",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Banyak siswa yang hobi membaca (5) ditambah bersepeda (4) adalah ....",
+      "pilihan": {
+        "A": "10 siswa",
+        "B": "8 siswa",
+        "C": "1 siswa",
+        "D": "9 siswa"
+      },
+      "kunci": "D",
+      "pembahasan": "5 + 4 = 9 siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s2-pg13",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Banyak siswa yang hobi menggambar (7) ditambah bola (6) adalah ....",
+      "pilihan": {
+        "A": "12 siswa",
+        "B": "14 siswa",
+        "C": "1 siswa",
+        "D": "13 siswa"
+      },
+      "kunci": "D",
+      "pembahasan": "7 + 6 = 13 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s2-pg14",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Selisih siswa hobi menggambar (7) dan bersepeda (4) adalah ....",
+      "pilihan": {
+        "A": "11 siswa",
+        "B": "3 siswa",
+        "C": "2 siswa",
+        "D": "4 siswa"
+      },
+      "kunci": "B",
+      "pembahasan": "7 − 4 = 3 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s2-pg15",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Selisih siswa hobi bola (6) dan membaca (5) adalah ....",
+      "pilihan": {
+        "A": "3 siswa",
+        "B": "11 siswa",
+        "C": "2 siswa",
+        "D": "1 siswa"
+      },
+      "kunci": "D",
+      "pembahasan": "6 − 5 = 1 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s2-pg16",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Jika 1 ★ mewakili 1 kue, maka ★ ★ ★ ★ ★ ★ berarti ada ... kue ....",
+      "pilihan": {
+        "A": "5",
+        "B": "6",
+        "C": "4",
+        "D": "7"
+      },
+      "kunci": "B",
+      "pembahasan": "Hitung jumlah bintangnya: ada 6 bintang.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s2-pg17",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Jika ada 8 apel dan 1 gambar = 1 apel, kita menggambar ... apel ....",
+      "pilihan": {
+        "A": "10",
+        "B": "8",
+        "C": "6",
+        "D": "4"
+      },
+      "kunci": "B",
+      "pembahasan": "Delapan apel digambar 8 simbol apel.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s2-pg18",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Nama lain dari diagram gambar adalah ....",
+      "pilihan": {
+        "A": "monogram",
+        "B": "kilogram",
+        "C": "piktogram",
+        "D": "telegram"
+      },
+      "kunci": "C",
+      "pembahasan": "Piktogram adalah istilah lain diagram gambar.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s2-pg19",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Jika barisan jeruk dan mangga sama panjang (sama-sama 5), artinya jumlahnya ....",
+      "pilihan": {
+        "A": "mangga lebih sedikit",
+        "B": "sama banyak",
+        "C": "jeruk lebih banyak",
+        "D": "tidak bisa dibaca"
+      },
+      "kunci": "B",
+      "pembahasan": "5 sama dengan 5.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b8-s2-pg20",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Manfaat membaca diagram gambar adalah data menjadi ....",
+      "pilihan": {
+        "A": "makin membingungkan",
+        "B": "hilang",
+        "C": "susah dilihat",
+        "D": "cepat dan mudah dipahami"
+      },
+      "kunci": "D",
+      "pembahasan": "Visual gambar memudahkan anak membandingkan data.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b8-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Membaca Diagram Gambar Sederhana",
+      "soal": "Tuliskan kembali pengertian tentang \"Membaca Diagram Gambar Sederhana\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Diagram gambar (piktogram) adalah cara menampilkan data memakai gambar atau simbol yang disusun rapi agar langsung terlihat mana yang paling banyak dan sedikit.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Membaca Diagram Gambar Sederhana",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Membaca Diagram Gambar Sederhana\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Diagram hewan: Bandeng = 9, Bebek = 6, Ayam = 5, Kambing = 3. 2) Hewan paling banyak adalah bandeng (9 ekor).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Membaca Diagram Gambar Sederhana\"!",
+      "skor": 12,
+      "kunci": "1) Diagram gambar menampilkan jumlah data dengan gambar/ikon. 2) Setiap 1 gambar pada kelas 1 umumnya mewakili 1 benda/anak.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Diagram gambar\"!",
+      "skor": 8,
+      "kunci": "Diagram gambar artinya grafik data yang memakai gambar.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Terbanyak\"!",
+      "skor": 8,
+      "kunci": "Terbanyak artinya jumlah yang paling besar.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tersedikit\"!",
+      "skor": 10,
+      "kunci": "Kambing jumlahnya tersedikit.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Barisan gambar paling panjang menunjukkan data terbanyak\"!",
+      "skor": 10,
+      "kunci": "Barisan gambar paling panjang menunjukkan data terbanyak.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s2-ur08",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Lengkapi dengan jawaban singkat: Diagram yang menyajikan data memakai gambar disebut ____",
+      "skor": 8,
+      "kunci": "diagram gambar",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b8-s2-ur09",
+      "indikator": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+      "soal": "Jawablah dengan singkat dan jelas: Data diagram: Bandeng 9, Bebek 6, Ayam 5, Kambing 3. Terbanyak adalah ____",
+      "skor": 10,
+      "kunci": "bandeng",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b8-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Membaca Diagram Gambar Sederhana\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Selisih bandeng dan bebek = 9 − 6 = 3 ekor.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

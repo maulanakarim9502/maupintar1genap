@@ -1,0 +1,577 @@
+{
+  "id": "bing-bab8-sub1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 8,
+  "babJudul": "I Have Two Pencils",
+  "subBabNo": 1,
+  "subBabJudul": "Counting Classroom Objects",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Menyebutkan jumlah (1–10) dan nama benda di dalam kelas dalam Bahasa Inggris sederhana."
+  ],
+  "atp": [
+    "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 8, hlm. 69–78",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Book",
+      "arti": "Buku",
+      "contohKalimat": "I have four books."
+    },
+    {
+      "istilah": "Pencil",
+      "arti": "Pensil",
+      "contohKalimat": "I have one pencil."
+    },
+    {
+      "istilah": "Bag",
+      "arti": "Tas",
+      "contohKalimat": "My bag is blue."
+    },
+    {
+      "istilah": "Eraser",
+      "arti": "Penghapus",
+      "contohKalimat": "I have two erasers."
+    },
+    {
+      "istilah": "Ruler",
+      "arti": "Penggaris",
+      "contohKalimat": "This is a ruler."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa Bahasa Inggrisnya buku dan pensil?",
+    "Berapa banyak buku di tasmu hari ini? (Sebutkan dalam Bahasa Inggris!)"
+  ],
+  "pengertian": "\"I have...\" artinya \"Saya mempunyai...\". Kita memakai angka Bahasa Inggris (one sampai ten) untuk menghitung benda di tas dan kelas.",
+  "contoh": [
+    "I have two pencils. (Saya punya dua pensil.)",
+    "I have four books. (Saya punya empat buku.)",
+    "I have one bag. (Saya punya satu tas.)",
+    "I have three erasers. (Saya punya tiga penghapus.)"
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+        "Ayo pikirkan sejenak: Apa Bahasa Inggrisnya buku dan pensil? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Counting Classroom Objects! \"I have...\" artinya \"Saya mempunyai...\". Kita memakai angka Bahasa Inggris (one sampai ten) untuk menghitung benda di tas dan kelas.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "I have two pencils. (Saya punya dua pensil.)",
+        "I have four books. (Saya punya empat buku.)",
+        "I have one bag. (Saya punya satu tas.)",
+        "I have three erasers. (Saya punya tiga penghapus.)"
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Angka 1–10 (Numbers))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Counting Classroom Objects. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Angka 1–10 (Numbers)",
+        "headers": [
+          "Angka",
+          "English",
+          "Angka",
+          "English"
+        ],
+        "rows": [
+          [
+            "1",
+            "one",
+            "6",
+            "six"
+          ],
+          [
+            "2",
+            "two",
+            "7",
+            "seven"
+          ],
+          [
+            "3",
+            "three",
+            "8",
+            "eight"
+          ],
+          [
+            "4",
+            "four",
+            "9",
+            "nine"
+          ],
+          [
+            "5",
+            "five",
+            "10",
+            "ten"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Counting Classroom Objects\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "I have = Saya punya.",
+    "1 one, 2 two, 3 three, 4 four, 5 five.",
+    "6 six, 7 seven, 8 eight, 9 nine, 10 ten.",
+    "Book (buku), pencil (pensil), eraser (penghapus), ruler (penggaris), bag (tas).",
+    "Table (meja), chair (kursi), whiteboard (papan tulis putih)."
+  ],
+  "tahukahKamu": "Banyak tas sekolah siswa di Sidoarjo dibuat oleh pengrajin Tanggulangin. Bahasa Inggris tas adalah \"bag\"!",
+  "rangkuman": [
+    "\"I have...\" artinya \"Saya mempunyai...\". Kita memakai angka Bahasa Inggris (one sampai ten) untuk menghitung benda di tas dan kelas.",
+    "I have = Saya punya.",
+    "1 one, 2 two, 3 three, 4 four, 5 five.",
+    "6 six, 7 seven, 8 eight, 9 nine, 10 ten."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Siswa siap belajar mengenal benda kelas dalam Bahasa Inggris (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Counting Classroom Objects untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, neat school items book pencil bag ruler eraser on clean white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 8, tentang Counting Classroom Objects. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-8-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b8-s1-pg01",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"buku\" adalah ....",
+      "pilihan": {
+        "A": "book",
+        "B": "ruler",
+        "C": "bag",
+        "D": "chair"
+      },
+      "kunci": "A",
+      "pembahasan": "Book artinya buku.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg02",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"tas\" adalah ....",
+      "pilihan": {
+        "A": "book",
+        "B": "table",
+        "C": "pen",
+        "D": "bag"
+      },
+      "kunci": "D",
+      "pembahasan": "Bag artinya tas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg03",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"penghapus\" adalah ....",
+      "pilihan": {
+        "A": "eraser",
+        "B": "chair",
+        "C": "ruler",
+        "D": "door"
+      },
+      "kunci": "A",
+      "pembahasan": "Eraser (atau rubber) artinya penghapus.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg04",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"penggaris\" adalah ....",
+      "pilihan": {
+        "A": "pencil",
+        "B": "ruler",
+        "C": "book",
+        "D": "table"
+      },
+      "kunci": "B",
+      "pembahasan": "Ruler artinya penggaris.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg05",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"kursi\" adalah ....",
+      "pilihan": {
+        "A": "bag",
+        "B": "chair",
+        "C": "window",
+        "D": "table"
+      },
+      "kunci": "B",
+      "pembahasan": "Chair artinya kursi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg06",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"meja\" adalah ....",
+      "pilihan": {
+        "A": "pencil",
+        "B": "book",
+        "C": "table",
+        "D": "chair"
+      },
+      "kunci": "C",
+      "pembahasan": "Table artinya meja.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg07",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Arti kalimat \"I have four books\" adalah saya punya ... buku.",
+      "pilihan": {
+        "A": "dua",
+        "B": "lima",
+        "C": "tiga",
+        "D": "empat"
+      },
+      "kunci": "D",
+      "pembahasan": "Four artinya empat (4).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg08",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris angka 7 adalah ....",
+      "pilihan": {
+        "A": "six",
+        "B": "nine",
+        "C": "seven",
+        "D": "eight"
+      },
+      "kunci": "C",
+      "pembahasan": "7 = seven.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg09",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris angka 9 adalah ....",
+      "pilihan": {
+        "A": "ten",
+        "B": "nine",
+        "C": "eight",
+        "D": "five"
+      },
+      "kunci": "B",
+      "pembahasan": "9 = nine.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg10",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris angka 10 adalah ....",
+      "pilihan": {
+        "A": "one",
+        "B": "ten",
+        "C": "three",
+        "D": "two"
+      },
+      "kunci": "B",
+      "pembahasan": "10 = ten.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg11",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "\"Eight\" adalah Bahasa Inggris dari angka ....",
+      "pilihan": {
+        "A": "8",
+        "B": "6",
+        "C": "9",
+        "D": "7"
+      },
+      "kunci": "A",
+      "pembahasan": "Eight = 8.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg12",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "\"Five\" adalah Bahasa Inggris dari angka ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "2"
+      },
+      "kunci": "C",
+      "pembahasan": "Five = 5.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s1-pg13",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "\"Three pencils\" artinya ....",
+      "pilihan": {
+        "A": "dua pensil",
+        "B": "satu pensil",
+        "C": "tiga pensil",
+        "D": "empat pensil"
+      },
+      "kunci": "C",
+      "pembahasan": "Three = 3, pencils = pensil.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s1-pg14",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Lengkapi: one, two, ..., four, five.",
+      "pilihan": {
+        "A": "three",
+        "B": "ten",
+        "C": "six",
+        "D": "seven"
+      },
+      "kunci": "A",
+      "pembahasan": "Setelah two (2) adalah three (3).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s1-pg15",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Lengkapi: six, seven, eight, ..., ten.",
+      "pilihan": {
+        "A": "two",
+        "B": "four",
+        "C": "five",
+        "D": "nine"
+      },
+      "kunci": "D",
+      "pembahasan": "Setelah eight (8) adalah nine (9).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s1-pg16",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Arti kata \"I have\" dalam Bahasa Indonesia adalah ....",
+      "pilihan": {
+        "A": "mereka makan",
+        "B": "saya mempunyai",
+        "C": "kamu pergi",
+        "D": "dia tidur"
+      },
+      "kunci": "B",
+      "pembahasan": "I = saya, have = punya.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s1-pg17",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "\"Six rulers\" artinya ....",
+      "pilihan": {
+        "A": "satu penggaris",
+        "B": "lima penggaris",
+        "C": "tujuh penggaris",
+        "D": "enam penggaris"
+      },
+      "kunci": "D",
+      "pembahasan": "Six = 6, rulers = penggaris.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s1-pg18",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"papan tulis putih\" adalah ....",
+      "pilihan": {
+        "A": "eraser",
+        "B": "pencil case",
+        "C": "whiteboard",
+        "D": "chair"
+      },
+      "kunci": "C",
+      "pembahasan": "White (putih) + board (papan).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s1-pg19",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"kotak pensil\" adalah ....",
+      "pilihan": {
+        "A": "pencil case",
+        "B": "chair",
+        "C": "ruler box",
+        "D": "book bag"
+      },
+      "kunci": "A",
+      "pembahasan": "Pencil case = tempat pensil.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b8-s1-pg20",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Two + three = ... (dalam Bahasa Inggris) ....",
+      "pilihan": {
+        "A": "six",
+        "B": "seven",
+        "C": "four",
+        "D": "five"
+      },
+      "kunci": "D",
+      "pembahasan": "2 + 3 = 5 (five).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b8-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Counting Classroom Objects",
+      "soal": "Tuliskan kembali pengertian tentang \"Counting Classroom Objects\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "\"I have...\" artinya \"Saya mempunyai...\". Kita memakai angka Bahasa Inggris (one sampai ten) untuk menghitung benda di tas dan kelas.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Counting Classroom Objects",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Counting Classroom Objects\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) I have two pencils. (Saya punya dua pensil.) 2) I have four books. (Saya punya empat buku.)",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Counting Classroom Objects\"!",
+      "skor": 12,
+      "kunci": "1) I have = Saya punya. 2) 1 one, 2 two, 3 three, 4 four, 5 five.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Book\"!",
+      "skor": 8,
+      "kunci": "Book artinya buku.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Pencil\"!",
+      "skor": 8,
+      "kunci": "Pencil artinya pensil.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Bag\"!",
+      "skor": 10,
+      "kunci": "My bag is blue.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"6 six, 7 seven, 8 eight, 9 nine, 10 ten\"!",
+      "skor": 10,
+      "kunci": "6 six, 7 seven, 8 eight, 9 nine, 10 ten.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s1-ur08",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Lengkapi dengan jawaban singkat: Bahasa Inggris dari \"buku\" adalah ____",
+      "skor": 8,
+      "kunci": "book",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b8-s1-ur09",
+      "indikator": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+      "soal": "Jawablah dengan singkat dan jelas: Bahasa Inggris dari \"penggaris\" adalah ____",
+      "skor": 10,
+      "kunci": "ruler",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b8-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Counting Classroom Objects\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: I have three erasers. (Saya punya tiga penghapus.)",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

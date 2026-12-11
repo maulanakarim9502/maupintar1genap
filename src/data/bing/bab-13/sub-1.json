@@ -1,0 +1,561 @@
+{
+  "id": "bing-bab13-sub1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 13,
+  "babJudul": "I Like Fruits",
+  "subBabNo": 1,
+  "subBabJudul": "Expressing Likes (I like / likes)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Mengungkapkan buah kesukaan dengan \"I like...\" dan \"He/She likes...\"."
+  ],
+  "atp": [
+    "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\"."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 13, hlm. 119–128",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Like",
+      "arti": "Suka",
+      "contohKalimat": "I like papaya."
+    },
+    {
+      "istilah": "Likes",
+      "arti": "Suka (untuk He/She)",
+      "contohKalimat": "Cici likes strawberry."
+    },
+    {
+      "istilah": "Yes, I do",
+      "arti": "Ya, saya suka",
+      "contohKalimat": "Do you like apple? Yes, I do."
+    },
+    {
+      "istilah": "No, I don’t",
+      "arti": "Tidak, saya tidak suka",
+      "contohKalimat": "No, I don’t like sour fruit."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Do you like banana?",
+    "Do you like mango?"
+  ],
+  "pengertian": "\"I like...\" artinya \"Saya suka...\". Jika menanyakan kesukaan teman, tanyakan: \"Do you like...?\" (Apakah kamu suka...?).",
+  "contoh": [
+    "I like mango. (Saya suka mangga.)",
+    "I like apples and bananas.",
+    "She likes watermelon. (Dia suka semangka — tambah -s pada likes!)",
+    "Do you like orange? Yes, I do! / No, I do not."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+        "Ayo pikirkan sejenak: Do you like banana? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Expressing Likes (I like / likes)! \"I like...\" artinya \"Saya suka...\". Jika menanyakan kesukaan teman, tanyakan: \"Do you like...?\" (Apakah kamu suka...?).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "I like mango. (Saya suka mangga.)",
+        "I like apples and bananas.",
+        "She likes watermelon. (Dia suka semangka — tambah -s pada likes!)",
+        "Do you like orange? Yes, I do! / No, I do not."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Pola Kalimat Kesukaan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Expressing Likes (I like / likes). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Pola Kalimat Kesukaan",
+        "headers": [
+          "Subjek",
+          "Kalimat Positif",
+          "Arti"
+        ],
+        "rows": [
+          [
+            "I",
+            "I like mango.",
+            "Saya suka mangga."
+          ],
+          [
+            "You",
+            "You like apple.",
+            "Kamu suka apel."
+          ],
+          [
+            "He",
+            "He likes banana.",
+            "Dia (lk) suka pisang."
+          ],
+          [
+            "She",
+            "She likes orange.",
+            "Dia (pr) suka jeruk."
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Expressing Likes (I like / likes)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "I like ... = Saya suka ...",
+    "I don’t like ... = Saya tidak suka ...",
+    "He likes ... / She likes ... (pakai -s!).",
+    "Do you like ...? = Apakah kamu suka ...?",
+    "Jawaban: Yes, I do (Ya) / No, I don’t (Tidak)."
+  ],
+  "tahukahKamu": "Walau tidak menyukai suatu buah, kita tetap berbicara sopan dan tidak mengejek makanan teman!",
+  "rangkuman": [
+    "\"I like...\" artinya \"Saya suka...\". Jika menanyakan kesukaan teman, tanyakan: \"Do you like...?\" (Apakah kamu suka...?).",
+    "I like ... = Saya suka ...",
+    "I don’t like ... = Saya tidak suka ...",
+    "He likes ... / She likes ... (pakai -s!)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "I like mango and banana! Sebutkan buah kesukaanmu! (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Expressing Likes (I like / likes) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, cheerful basket of tropical fruits banana mango apple orange, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 13, tentang Expressing Likes (I like / likes). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-13-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b13-s1-pg01",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Saya suka mangga\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "I am mango",
+        "B": "I have mango",
+        "C": "I like mango",
+        "D": "She like mango"
+      },
+      "kunci": "C",
+      "pembahasan": "Like = suka.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg02",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Saya suka pisang\" dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "I like banana",
+        "B": "I like duck",
+        "C": "I like book",
+        "D": "I like apple"
+      },
+      "kunci": "A",
+      "pembahasan": "Banana = pisang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg03",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Arti kata \"like\" adalah ....",
+      "pilihan": {
+        "A": "lari",
+        "B": "suka",
+        "C": "benci",
+        "D": "tidur"
+      },
+      "kunci": "B",
+      "pembahasan": "Like = suka/menyukai.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg04",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "She ... strawberry. (ingat aturan He/She!) ....",
+      "pilihan": {
+        "A": "like",
+        "B": "am",
+        "C": "liking",
+        "D": "likes"
+      },
+      "kunci": "D",
+      "pembahasan": "Untuk She/He tambahkan -s menjadi likes.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg05",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "He ... watermelon.",
+      "pilihan": {
+        "A": "likes",
+        "B": "is",
+        "C": "are",
+        "D": "like"
+      },
+      "kunci": "A",
+      "pembahasan": "He memakai likes.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg06",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "I ... orange.",
+      "pilihan": {
+        "A": "likes",
+        "B": "like",
+        "C": "is",
+        "D": "has"
+      },
+      "kunci": "B",
+      "pembahasan": "I memakai like (tanpa -s).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg07",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "You ... grapes.",
+      "pilihan": {
+        "A": "is",
+        "B": "like",
+        "C": "has",
+        "D": "likes"
+      },
+      "kunci": "B",
+      "pembahasan": "You memakai like (tanpa -s).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg08",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Cici ... papaya.",
+      "pilihan": {
+        "A": "are",
+        "B": "am",
+        "C": "like",
+        "D": "likes"
+      },
+      "kunci": "D",
+      "pembahasan": "Cici (1 nama) → likes.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg09",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Do you like apple?\" artinya ....",
+      "pilihan": {
+        "A": "Mana apelmu?",
+        "B": "Apakah kamu suka apel?",
+        "C": "Berapa apelmu?",
+        "D": "Apa warna apel?"
+      },
+      "kunci": "B",
+      "pembahasan": "Do you like menanyakan kesukaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg10",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Jika kamu SUKA apel, jawaban untuk \"Do you like apple?\" adalah ....",
+      "pilihan": {
+        "A": "Yes, I do.",
+        "B": "No, I am not.",
+        "C": "Good bye.",
+        "D": "Three apples."
+      },
+      "kunci": "A",
+      "pembahasan": "Yes, I do = ya, saya suka.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg11",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Jika kamu TIDAK suka durian, jawaban sopannya adalah ....",
+      "pilihan": {
+        "A": "Thank you.",
+        "B": "Good morning.",
+        "C": "No, I don’t.",
+        "D": "Yes, I do."
+      },
+      "kunci": "C",
+      "pembahasan": "No, I don’t (do not) = tidak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg12",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"I like avocado\" artinya ....",
+      "pilihan": {
+        "A": "Saya punya alpukat",
+        "B": "Saya suka anggur",
+        "C": "Saya suka nanas",
+        "D": "Saya suka alpukat"
+      },
+      "kunci": "D",
+      "pembahasan": "Avocado = alpukat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b13-s1-pg13",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Father likes mango\" artinya ....",
+      "pilihan": {
+        "A": "Adik suka mangga",
+        "B": "Ayah suka pisang",
+        "C": "Ayah suka mangga",
+        "D": "Ibu suka mangga"
+      },
+      "kunci": "C",
+      "pembahasan": "Father = ayah, likes = suka.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s1-pg14",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Mother likes papaya\" artinya ....",
+      "pilihan": {
+        "A": "Ibu suka apel",
+        "B": "Kakak suka jeruk",
+        "C": "Ayah suka pepaya",
+        "D": "Ibu suka pepaya"
+      },
+      "kunci": "D",
+      "pembahasan": "Mother = ibu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s1-pg15",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Arti kalimat \"What fruit do you like?\" adalah ....",
+      "pilihan": {
+        "A": "Buah apa yang kamu suka?",
+        "B": "Berapa umurmu?",
+        "C": "Siapa namamu?",
+        "D": "Hewan apa ini?"
+      },
+      "kunci": "A",
+      "pembahasan": "What fruit = buah apa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s1-pg16",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Manakah kalimat yang BENAR?",
+      "pilihan": {
+        "A": "I likes banana.",
+        "B": "Made likes banana.",
+        "C": "She like apple.",
+        "D": "Made like banana."
+      },
+      "kunci": "B",
+      "pembahasan": "Made = He → likes.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s1-pg17",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Pilih kalimat \"like\" yang tepat untuk subjek \"I\":",
+      "pilihan": {
+        "A": "I likes red apples.",
+        "B": "He like red apples.",
+        "C": "I like red apples.",
+        "D": "Cici like orange."
+      },
+      "kunci": "C",
+      "pembahasan": "I → like.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s1-pg18",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Yummy\" atau \"delicious\" artinya ....",
+      "pilihan": {
+        "A": "pahit sekali",
+        "B": "kotor",
+        "C": "enak / lezat",
+        "D": "mahal"
+      },
+      "kunci": "C",
+      "pembahasan": "The mango is delicious = mangga itu lezat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b13-s1-pg19",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Eat\" dalam Bahasa Inggris artinya ....",
+      "pilihan": {
+        "A": "minum",
+        "B": "tidur",
+        "C": "baca",
+        "D": "makan"
+      },
+      "kunci": "D",
+      "pembahasan": "I eat banana = saya makan pisang.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b13-s1-pg20",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "\"Drink\" dalam Bahasa Inggris artinya ....",
+      "pilihan": {
+        "A": "minum",
+        "B": "lompat",
+        "C": "makan",
+        "D": "tulis"
+      },
+      "kunci": "A",
+      "pembahasan": "I drink orange juice = saya minum jus jeruk.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b13-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Expressing Likes (I like / likes)",
+      "soal": "Tuliskan kembali pengertian tentang \"Expressing Likes (I like / likes)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "\"I like...\" artinya \"Saya suka...\". Jika menanyakan kesukaan teman, tanyakan: \"Do you like...?\" (Apakah kamu suka...?).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Expressing Likes (I like / likes)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Expressing Likes (I like / likes)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) I like mango. (Saya suka mangga.) 2) I like apples and bananas.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Expressing Likes (I like / likes)\"!",
+      "skor": 12,
+      "kunci": "1) I like ... = Saya suka ... 2) I don’t like ... = Saya tidak suka ...",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Like\"!",
+      "skor": 8,
+      "kunci": "Like artinya suka.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Likes\"!",
+      "skor": 8,
+      "kunci": "Likes artinya suka (untuk he/she).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Yes, I do\"!",
+      "skor": 10,
+      "kunci": "Do you like apple? Yes, I do.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"He likes \"!",
+      "skor": 10,
+      "kunci": "He likes ... / She likes ... (pakai -s!).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b13-s1-ur08",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Lengkapi dengan jawaban singkat: \"Saya suka mangga\" dalam Bahasa Inggris adalah ____",
+      "skor": 8,
+      "kunci": "I like mango",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b13-s1-ur09",
+      "indikator": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+      "soal": "Jawablah dengan singkat dan jelas: She ... strawberry. (ingat aturan He/She!) ____",
+      "skor": 10,
+      "kunci": "likes",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b13-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Expressing Likes (I like / likes)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Do you like orange? Yes, I do! / No, I do not.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

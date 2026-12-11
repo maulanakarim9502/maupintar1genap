@@ -1,0 +1,551 @@
+{
+  "id": "pai-bab8-sub2",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 8,
+  "babJudul": "Aku Suka Berterima Kasih dan Disiplin",
+  "subBabNo": 2,
+  "subBabJudul": "Hidup Disiplin Setiap Hari",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Akhlak: Membiasakan ucapan terima kasih kepada Allah dan sesama serta berperilaku disiplin dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 113–128",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Disiplin",
+      "arti": "Patuh dan tertib pada aturan",
+      "contohKalimat": "Anak disiplin datang tepat waktu."
+    },
+    {
+      "istilah": "Tertib",
+      "arti": "Rapi dan teratur sesuai urutan",
+      "contohKalimat": "Siswa berbaris tertib sebelum masuk kelas."
+    },
+    {
+      "istilah": "Tepat waktu",
+      "arti": "Tidak terlambat dari jadwal",
+      "contohKalimat": "Salat lima waktu dikerjakan tepat waktu."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Pukul berapa kamu bangun pagi setiap hari?",
+    "Apa jadinya jika kita tidak menaati aturan antre?"
+  ],
+  "pengertian": "Disiplin adalah sikap patuh dan tertib mengikuti aturan yang berlaku, baik di rumah, sekolah, maupun saat beribadah.",
+  "contoh": [
+    "Bangun pagi tepat waktu lalu salat Subuh.",
+    "Berangkat ke sekolah di Porong sebelum bel berbunyi.",
+    "Memakai seragam rapi dan lengkap sesuai hari.",
+    "Menaruh sepatu di rak dan buku di meja belajar."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+        "Ayo pikirkan sejenak: Pukul berapa kamu bangun pagi setiap hari? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Hidup Disiplin Setiap Hari! Disiplin adalah sikap patuh dan tertib mengikuti aturan yang berlaku, baik di rumah, sekolah, maupun saat beribadah.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Bangun pagi tepat waktu lalu salat Subuh.",
+        "Berangkat ke sekolah di Porong sebelum bel berbunyi.",
+        "Memakai seragam rapi dan lengkap sesuai hari.",
+        "Menaruh sepatu di rak dan buku di meja belajar."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Jadwal Disiplin Anak Kelas 1)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Hidup Disiplin Setiap Hari. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Jadwal Disiplin Anak Kelas 1",
+        "headers": [
+          "Waktu",
+          "Kegiatan Disiplin"
+        ],
+        "rows": [
+          [
+            "Pagi",
+            "Bangun pagi, salat Subuh, mandi, sarapan, berangkat sekolah"
+          ],
+          [
+            "Siang",
+            "Pulang sekolah, ganti baju, makan siang, salat Zuhur, istirahat"
+          ],
+          [
+            "Sore",
+            "Salat Asar, mengaji di TPQ, bermain secukupnya"
+          ],
+          [
+            "Malam",
+            "Salat Magrib & Isya, belajar, siapkan tas, tidur tidak larut"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Hidup Disiplin Setiap Hari\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Disiplin artinya patuh dan tertib mengikuti aturan.",
+    "Disiplin beribadah: salat lima waktu tepat waktu.",
+    "Disiplin di sekolah: datang sebelum bel dan memakai seragam rapi.",
+    "Disiplin di rumah: bangun pagi, belajar, dan merapikan mainan.",
+    "Manfaat disiplin: hidup rapi, tenang, dan mudah meraih cita-cita."
+  ],
+  "tahukahKamu": "Menyiapkan buku dan seragam pada malam hari membuat kita tidak terburu-buru di pagi hari!",
+  "rangkuman": [
+    "Disiplin adalah sikap patuh dan tertib mengikuti aturan yang berlaku, baik di rumah, sekolah, maupun saat beribadah.",
+    "Disiplin artinya patuh dan tertib mengikuti aturan.",
+    "Disiplin beribadah: salat lima waktu tepat waktu.",
+    "Disiplin di sekolah: datang sebelum bel dan memakai seragam rapi."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Bangun pagi dan berolahraga teratur adalah contoh anak disiplin (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Hidup Disiplin Setiap Hari untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, cheerful Indonesian kids exercising in the morning, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 8, tentang Hidup Disiplin Setiap Hari. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-8-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b8-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Patuh dan tertib mengikuti aturan disebut ....",
+      "pilihan": {
+        "A": "malas",
+        "B": "sombong",
+        "C": "disiplin",
+        "D": "ceroboh"
+      },
+      "kunci": "C",
+      "pembahasan": "Disiplin berarti taat pada aturan dan waktu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Contoh disiplin beribadah adalah ....",
+      "pilihan": {
+        "A": "bermain saat azan",
+        "B": "menunda-nunda salat",
+        "C": "tidur saat Subuh",
+        "D": "salat lima waktu tepat waktu"
+      },
+      "kunci": "D",
+      "pembahasan": "Anak saleh segera bersiap salat saat azan berkumandang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Saat bel masuk sekolah berbunyi, siswa harus ....",
+      "pilihan": {
+        "A": "tetap jajan di kantin",
+        "B": "segera berbaris rapi masuk kelas",
+        "C": "berlari keluar gerbang",
+        "D": "tidur di lapangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Masuk kelas tepat waktu menunjukkan disiplin sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Agar tidak terlambat ke sekolah, malam hari kita harus ....",
+      "pilihan": {
+        "A": "menonton film semalaman",
+        "B": "bermain HP sampai tengah malam",
+        "C": "tidur tidak terlalu larut",
+        "D": "begadang"
+      },
+      "kunci": "C",
+      "pembahasan": "Tidur cukup membuat tubuh segar di pagi hari.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Sepulang sekolah, sepatu diletakkan di ....",
+      "pilihan": {
+        "A": "rak sepatu",
+        "B": "atas kasur",
+        "C": "tengah jalan",
+        "D": "meja makan"
+      },
+      "kunci": "A",
+      "pembahasan": "Menaruh sepatu di rak membuat rumah rapi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Saat membeli makanan di kantin, sikap disiplin adalah ....",
+      "pilihan": {
+        "A": "mendorong dari belakang",
+        "B": "menyerobot teman",
+        "C": "berteriak paling depan",
+        "D": "mengantre dengan tertib"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengantre melatih kesabaran dan ketertiban.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Memakai seragam sesuai jadwal hari adalah contoh disiplin di ....",
+      "pilihan": {
+        "A": "sekolah",
+        "B": "pasar",
+        "C": "kebun binatang",
+        "D": "kolam renang"
+      },
+      "kunci": "A",
+      "pembahasan": "Seragam sekolah dipakai rapi sesuai ketentuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Ketika lampu lalu lintas menyala merah di jalan raya Porong, kendaraan harus ....",
+      "pilihan": {
+        "A": "membunyikan klakson keras",
+        "B": "melaju kencang",
+        "C": "berhenti",
+        "D": "belok sembarangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Lampu merah berarti berhenti demi keselamatan bersama.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Manfaat hidup disiplin adalah ....",
+      "pilihan": {
+        "A": "sering terlambat",
+        "B": "hidup menjadi teratur dan tenang",
+        "C": "barang sering hilang",
+        "D": "dimarahi setiap hari"
+      },
+      "kunci": "B",
+      "pembahasan": "Kedisiplinan memudahkan semua kegiatan kita.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Kapan waktu terbaik menyiapkan buku pelajaran untuk esok?",
+      "pilihan": {
+        "A": "siang nanti",
+        "B": "saat sudah di jalan",
+        "C": "setelah bel berbunyi",
+        "D": "malam hari sebelum tidur"
+      },
+      "kunci": "D",
+      "pembahasan": "Menyiapkan tas malam hari mencegah buku tertinggal.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Setelah selesai bermain balok kayu, kita wajib ....",
+      "pilihan": {
+        "A": "merapikannya kembali ke kotak",
+        "B": "menyuruh adik semua",
+        "C": "membiarkan berserakan",
+        "D": "menendangnya"
+      },
+      "kunci": "A",
+      "pembahasan": "Merapikan mainan melatih tanggung jawab dan disiplin.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Akibat jika anak tidak disiplin bangun pagi adalah ....",
+      "pilihan": {
+        "A": "menjadi juara lari",
+        "B": "dapat hadiah",
+        "C": "lebih cepat sampai",
+        "D": "terlambat datang ke sekolah"
+      },
+      "kunci": "D",
+      "pembahasan": "Bangun kesiangan membuat kita tergesa-gesa dan terlambat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Saat upacara bendera hari Senin, sikap disiplin adalah ....",
+      "pilihan": {
+        "A": "berdiri tegak dan khidmat",
+        "B": "bermain kejar-kejaran",
+        "C": "mengobrol dengan teman",
+        "D": "duduk di rumput"
+      },
+      "kunci": "A",
+      "pembahasan": "Berdiri rapi menghormati bendera Merah Putih.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Belajar disiplin sebaiknya dimulai sejak ....",
+      "pilihan": {
+        "A": "sudah tua",
+        "B": "kecil",
+        "C": "kapan saja nanti",
+        "D": "sudah lulus kuliah"
+      },
+      "kunci": "B",
+      "pembahasan": "Kebiasaan baik sejak kecil akan terbawa sampai dewasa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Tugas PR dari guru sebaiknya dikerjakan dengan ....",
+      "pilihan": {
+        "A": "tidak dikerjakan",
+        "B": "segera dan jujur",
+        "C": "menunda sampai pagi",
+        "D": "menyontek teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Mengerjakan PR tepat waktu bukti siswa disiplin.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Sampah bungkus jajan harus dibuang ke ....",
+      "pilihan": {
+        "A": "laci meja",
+        "B": "bawah kursi",
+        "C": "selokan",
+        "D": "tempat sampah"
+      },
+      "kunci": "D",
+      "pembahasan": "Membuang sampah pada tempatnya menjaga lingkungan sehat.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Saat menyeberang jalan, kita menyeberang di ....",
+      "pilihan": {
+        "A": "zebra cross (tempat penyeberangan)",
+        "B": "belakang truk",
+        "C": "sembarang tempat",
+        "D": "tengah tikungan"
+      },
+      "kunci": "A",
+      "pembahasan": "Zebra cross aman untuk pejalan kaki.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Budi rutin mengaji setiap sore pukul empat. Budi adalah anak yang ....",
+      "pilihan": {
+        "A": "penakut",
+        "B": "disiplin waktu",
+        "C": "pelupa",
+        "D": "pemalas"
+      },
+      "kunci": "B",
+      "pembahasan": "Melakukan kegiatan sesuai jadwal adalah disiplin waktu.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Berjalan di koridor sekolah sebaiknya ....",
+      "pilihan": {
+        "A": "saling dorong",
+        "B": "melompat-lompat",
+        "C": "tenang dan tidak berlari",
+        "D": "berlarian kencang"
+      },
+      "kunci": "C",
+      "pembahasan": "Berjalan tertib mencegah tabrakan dan jatuh.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b8-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Menonton TV atau bermain gawai sebaiknya ....",
+      "pilihan": {
+        "A": "sampai lupa makan",
+        "B": "sambil melupakan salat",
+        "C": "dibatasi waktunya sesuai izin orang tua",
+        "D": "seharian penuh"
+      },
+      "kunci": "C",
+      "pembahasan": "Membatasi waktu layar menjaga kesehatan mata dan disiplin belajar.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b8-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Hidup Disiplin Setiap Hari",
+      "soal": "Tuliskan kembali pengertian tentang \"Hidup Disiplin Setiap Hari\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Disiplin adalah sikap patuh dan tertib mengikuti aturan yang berlaku, baik di rumah, sekolah, maupun saat beribadah.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Hidup Disiplin Setiap Hari",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Hidup Disiplin Setiap Hari\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Bangun pagi tepat waktu lalu salat Subuh. 2) Berangkat ke sekolah di Porong sebelum bel berbunyi.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Hidup Disiplin Setiap Hari\"!",
+      "skor": 12,
+      "kunci": "1) Disiplin artinya patuh dan tertib mengikuti aturan. 2) Disiplin beribadah: salat lima waktu tepat waktu.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Disiplin\"!",
+      "skor": 8,
+      "kunci": "Disiplin artinya patuh dan tertib pada aturan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Tertib\"!",
+      "skor": 8,
+      "kunci": "Tertib artinya rapi dan teratur sesuai urutan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tepat waktu\"!",
+      "skor": 10,
+      "kunci": "Salat lima waktu dikerjakan tepat waktu.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Disiplin di sekolah\"!",
+      "skor": 10,
+      "kunci": "Disiplin di sekolah: datang sebelum bel dan memakai seragam rapi.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Lengkapi dengan jawaban singkat: Patuh dan tertib mengikuti aturan disebut ____",
+      "skor": 8,
+      "kunci": "disiplin",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b8-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+      "soal": "Jawablah dengan singkat dan jelas: Agar tidak terlambat ke sekolah, malam hari kita harus ____",
+      "skor": 10,
+      "kunci": "tidur tidak terlalu larut",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b8-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Hidup Disiplin Setiap Hari\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Menaruh sepatu di rak dan buku di meja belajar.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

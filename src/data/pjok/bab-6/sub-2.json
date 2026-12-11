@@ -1,0 +1,551 @@
+{
+  "id": "pjok-bab6-sub2",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 6,
+  "babJudul": "Aktivitas Pengenalan Air",
+  "subBabNo": 2,
+  "subBabJudul": "Keselamatan di Kolam Renang",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Keterampilan Gerak: Mengenal aktivitas bermain di air dangkal dan mematuhi aturan keselamatan di kolam renang."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 6, hlm. 155–176",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Licin",
+      "arti": "Permukaan basah yang mudah membuat jatuh",
+      "contohKalimat": "Lantai tepi kolam sangat licin."
+    },
+    {
+      "istilah": "Kram",
+      "arti": "Otot terasa kaku dan nyeri tiba-tiba",
+      "contohKalimat": "Pemanasan mencegah kram otot."
+    },
+    {
+      "istilah": "Tanda kedalaman",
+      "arti": "Angka penunjuk dalamnya air kolam",
+      "contohKalimat": "Perhatikan papan tanda kedalaman kolam."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kenapa dilarang berlari di pinggir kolam renang?",
+    "Apa yang harus dilakukan jika hujan disertai petir saat berenang?"
+  ],
+  "pengertian": "Keselamatan di air adalah semua aturan yang wajib dipatuhi agar kita terhindar dari terpeleset, tersedak air, kram, atau tenggelam.",
+  "contoh": [
+    "Tidak berlari-lari di tepi kolam yang basah dan licin.",
+    "Tidak mendorong atau menenggelamkan teman saat bercanda.",
+    "Tidak berenang saat hujan deras atau ada petir.",
+    "Segera naik jika tubuh mulai menggigil kedinginan."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+        "Ayo pikirkan sejenak: Kenapa dilarang berlari di pinggir kolam renang? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Keselamatan di Kolam Renang! Keselamatan di air adalah semua aturan yang wajib dipatuhi agar kita terhindar dari terpeleset, tersedak air, kram, atau tenggelam.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Tidak berlari-lari di tepi kolam yang basah dan licin.",
+        "Tidak mendorong atau menenggelamkan teman saat bercanda.",
+        "Tidak berenang saat hujan deras atau ada petir.",
+        "Segera naik jika tubuh mulai menggigil kedinginan."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Boleh vs Dilarang di Kolam Renang)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Keselamatan di Kolam Renang. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Boleh vs Dilarang di Kolam Renang",
+        "headers": [
+          "Boleh Dilakukan",
+          "Dilarang Dilakukan"
+        ],
+        "rows": [
+          [
+            "Berjalan pelan di tepi kolam",
+            "Berlari kencang di lantai basah"
+          ],
+          [
+            "Memakai pelampung & baju renang",
+            "Mendorong teman ke dalam air"
+          ],
+          [
+            "Berenang diawasi orang dewasa",
+            "Masuk kolam dalam tanpa izin"
+          ],
+          [
+            "Naik saat hujan atau kedinginan",
+            "Berenang saat ada petir"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Keselamatan di Kolam Renang\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Dilarang berlari di pinggir kolam karena lantai licin.",
+    "Dilarang mendorong atau bercanda kasar di dalam air.",
+    "Perhatikan papan tanda kedalaman kolam renang.",
+    "Segera keluar dari air bila turun hujan lebat atau ada petir.",
+    "Jangan berenang saat sedang sakit demam atau baru makan terlalu kenyang."
+  ],
+  "tahukahKamu": "Petir sangat berbahaya di kolam renang karena air mudah menghantarkan listrik. Jadi segera keluar jika mendung petir!",
+  "rangkuman": [
+    "Keselamatan di air adalah semua aturan yang wajib dipatuhi agar kita terhindar dari terpeleset, tersedak air, kram, atau tenggelam.",
+    "Dilarang berlari di pinggir kolam karena lantai licin.",
+    "Dilarang mendorong atau bercanda kasar di dalam air.",
+    "Perhatikan papan tanda kedalaman kolam renang."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Mematuhi aba-aba guru menjaga keselamatan saat berolahraga (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Keselamatan di Kolam Renang untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, happy safe Indonesian elementary kids following teacher exercise instructions, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 6, tentang Keselamatan di Kolam Renang. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-6-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b6-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Mengapa kita dilarang berlari di tepi kolam renang?",
+      "pilihan": {
+        "A": "dilarang pakai sepatu",
+        "B": "supaya tidak cepat sampai",
+        "C": "lantai basah dan licin bisa terpeleset",
+        "D": "agar kolam tidak pecah"
+      },
+      "kunci": "C",
+      "pembahasan": "Lantai basah tepi kolam sangat mudah membuat jatuh.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Jika bercanda mendorong teman ke kolam, akibatnya teman bisa ....",
+      "pilihan": {
+        "A": "terpeleset, tersedak, atau cedera",
+        "B": "tertawa terus",
+        "C": "tambah sehat",
+        "D": "menjadi juara"
+      },
+      "kunci": "A",
+      "pembahasan": "Bercanda kasar di air sangat berbahaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Saat sedang berenang tiba-tiba turun hujan disertai petir. Kita harus ....",
+      "pilihan": {
+        "A": "berlari kencang di pinggir",
+        "B": "segera naik ke tempat teduh dan aman",
+        "C": "menyelam lama",
+        "D": "tetap berenang di tengah kolam"
+      },
+      "kunci": "B",
+      "pembahasan": "Air menghantarkan listrik petir sehingga wajib keluar.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Jika bibir mulai biru dan tubuh menggigil kedinginan, kita harus ....",
+      "pilihan": {
+        "A": "minum es batu",
+        "B": "masuk kolam dalam",
+        "C": "berendam lebih lama",
+        "D": "segera naik dan mengeringkan badan dengan handuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Menggigil tanda tubuh sudah terlalu dingin.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Papan bertuliskan \"0,5 m\" dan \"2 m\" di tepi kolam menunjukkan ....",
+      "pilihan": {
+        "A": "kedalaman air kolam",
+        "B": "harga tiket",
+        "C": "jumlah anak",
+        "D": "jam buka"
+      },
+      "kunci": "A",
+      "pembahasan": "Kolam 0,5 m dangkal, sedangkan 2 m sangat dalam bagi anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Antara kolam 0,5 meter dan kolam 2 meter, anak kelas 1 memilih ....",
+      "pilihan": {
+        "A": "kolam 0,5 meter (dangkal)",
+        "B": "yang paling dalam",
+        "C": "kolam 2 meter",
+        "D": "keduanya sama"
+      },
+      "kunci": "A",
+      "pembahasan": "Tinggi anak kelas 1 sekitar 1,1–1,2 meter, jadi 0,5 m aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Otot kaki terasa kaku dan sakit tiba-tiba saat berenang disebut ....",
+      "pilihan": {
+        "A": "lapar",
+        "B": "kram",
+        "C": "batuk",
+        "D": "mengantuk"
+      },
+      "kunci": "B",
+      "pembahasan": "Pemanasan sebelum renang membantu mencegah kram.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Jika melihat teman kesulitan di air, tindakan aman anak kelas 1 adalah ....",
+      "pilihan": {
+        "A": "menertawakan",
+        "B": "langsung melompat ke kolam dalam",
+        "C": "berteriak memanggil guru/orang dewasa",
+        "D": "diam saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Segera panggil orang dewasa atau penjaga kolam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Saat sedang demam atau sakit kulit menular, sebaiknya kita ....",
+      "pilihan": {
+        "A": "tetap berenang lama",
+        "B": "istirahat di rumah, tidak berenang dulu",
+        "C": "menyelam",
+        "D": "bermain hujan"
+      },
+      "kunci": "B",
+      "pembahasan": "Istirahat mempercepat sembuh dan menjaga kesehatan orang lain.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Barang yang wajib dibawa setelah berenang untuk mengeringkan tubuh adalah ....",
+      "pilihan": {
+        "A": "sapu lidi",
+        "B": "bantal besar",
+        "C": "buku PR",
+        "D": "handuk bersih dan baju ganti"
+      },
+      "kunci": "D",
+      "pembahasan": "Handuk cepat menghangatkan tubuh seusai berenang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Bolehkah buang air kecil di dalam kolam renang?",
+      "pilihan": {
+        "A": "boleh sekali",
+        "B": "boleh diam-diam",
+        "C": "tidak apa-apa",
+        "D": "tidak boleh, harus ke toilet"
+      },
+      "kunci": "D",
+      "pembahasan": "Buang air di toilet menjaga air kolam tetap bersih dan sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Sampah bungkus makanan di area kolam renang dibuang ke ....",
+      "pilihan": {
+        "A": "tempat sampah",
+        "B": "dalam kolam",
+        "C": "bawah kursi",
+        "D": "kamar bilas"
+      },
+      "kunci": "A",
+      "pembahasan": "Lingkungan kolam harus tetap bersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Bolehkah mengunyah permen karet sambil berenang?",
+      "pilihan": {
+        "A": "tidak boleh karena bisa tersedak",
+        "B": "sangat dianjurkan",
+        "C": "boleh 2 butir",
+        "D": "boleh agar wangi"
+      },
+      "kunci": "A",
+      "pembahasan": "Makan sambil berenang berisiko tersedak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Jika baru selesai makan siang sangat kenyang, sebaiknya ....",
+      "pilihan": {
+        "A": "berlari kencang",
+        "B": "menyelam lama",
+        "C": "tunggu sejenak sebelum berenang",
+        "D": "langsung melompat keras"
+      },
+      "kunci": "C",
+      "pembahasan": "Beristirahat sebentar mencegah perut mual saat di air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Turun ke dalam kolam dangkal paling aman dilakukan lewat ....",
+      "pilihan": {
+        "A": "berlari kencang",
+        "B": "melompat kepala dulu",
+        "C": "didorong teman",
+        "D": "tangga kolam sambil berpegangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Tangga kolam dirancang agar kaki tidak terpeleset.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Dilarang melompat (terjun) dengan kepala dulu ke kolam dangkal karena ....",
+      "pilihan": {
+        "A": "airnya jadi manis",
+        "B": "celana jadi kering",
+        "C": "kepala bisa terbentur dasar kolam",
+        "D": "kacamata jadi bersih"
+      },
+      "kunci": "C",
+      "pembahasan": "Kolam dangkal tidak boleh untuk terjun kepala.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Petugas khusus yang mengawasi keamanan pengunjung kolam renang disebut ....",
+      "pilihan": {
+        "A": "tukang pos",
+        "B": "masinis",
+        "C": "koki",
+        "D": "penjaga kolam (lifeguard)"
+      },
+      "kunci": "D",
+      "pembahasan": "Patuhi semua peringatan penjaga kolam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Jika telinga kemasukan air kolam, kita ....",
+      "pilihan": {
+        "A": "menusuk dengan pensil",
+        "B": "memukul keras",
+        "C": "miringkan kepala pelan dan lap luar telinga",
+        "D": "mengisi pasir"
+      },
+      "kunci": "C",
+      "pembahasan": "Jangan pernah memasukkan benda tajam ke telinga.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Saat berjalan menuju kamar ganti, kaki melangkah dengan ....",
+      "pilihan": {
+        "A": "berjalan mundur",
+        "B": "pelan dan hati-hati",
+        "C": "melompat-lompat",
+        "D": "berlari balapan"
+      },
+      "kunci": "B",
+      "pembahasan": "Lantai kamar ganti juga sering basah dan licin.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b6-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Semua aturan di kolam renang dibuat untuk menjaga ....",
+      "pilihan": {
+        "A": "hiasan dinding",
+        "B": "keselamatan kita bersama",
+        "C": "agar cepat pulang",
+        "D": "supaya tidak seru"
+      },
+      "kunci": "B",
+      "pembahasan": "Mematuhi aturan membuat olahraga air aman dan menyenangkan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b6-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Keselamatan di Kolam Renang",
+      "soal": "Tuliskan kembali pengertian tentang \"Keselamatan di Kolam Renang\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Keselamatan di air adalah semua aturan yang wajib dipatuhi agar kita terhindar dari terpeleset, tersedak air, kram, atau tenggelam.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Keselamatan di Kolam Renang",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Keselamatan di Kolam Renang\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Tidak berlari-lari di tepi kolam yang basah dan licin. 2) Tidak mendorong atau menenggelamkan teman saat bercanda.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Keselamatan di Kolam Renang\"!",
+      "skor": 12,
+      "kunci": "1) Dilarang berlari di pinggir kolam karena lantai licin. 2) Dilarang mendorong atau bercanda kasar di dalam air.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Licin\"!",
+      "skor": 8,
+      "kunci": "Licin artinya permukaan basah yang mudah membuat jatuh.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Kram\"!",
+      "skor": 8,
+      "kunci": "Kram artinya otot terasa kaku dan nyeri tiba-tiba.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tanda kedalaman\"!",
+      "skor": 10,
+      "kunci": "Perhatikan papan tanda kedalaman kolam.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Perhatikan papan tanda kedalaman kolam renang\"!",
+      "skor": 10,
+      "kunci": "Perhatikan papan tanda kedalaman kolam renang.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Lengkapi dengan jawaban singkat: Mengapa kita dilarang berlari di tepi kolam renang?",
+      "skor": 8,
+      "kunci": "lantai basah dan licin bisa terpeleset",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b6-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+      "soal": "Jawablah dengan singkat dan jelas: Jika bibir mulai biru dan tubuh menggigil kedinginan, kita harus ____",
+      "skor": 10,
+      "kunci": "segera naik dan mengeringkan badan dengan handuk",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b6-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Keselamatan di Kolam Renang\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Segera naik jika tubuh mulai menggigil kedinginan.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

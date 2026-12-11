@@ -1,0 +1,1105 @@
+{
+  "jenjang": "SD/MI Kelas 1",
+  "semester": "Semester Genap",
+  "fase": "Fase A (Kelas 1–2)",
+  "kurikulum": "Kurikulum Merdeka",
+  "keputusanCP": "Keputusan Kepala BSKAP No. 032/H/KR/2024",
+  "konteksLokal": "Kecamatan Porong, Kabupaten Sidoarjo, Jawa Timur",
+  "statusModulPorong": "Memakai buku resmi SIBI Kemendikbudristek (termasuk Pancasila Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), dan format modul pendamping siswa bergaya Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "totalMapel": 8,
+  "totalBab": 32,
+  "totalSubBab": 64,
+  "totalPG": 1280,
+  "totalUraian": 640,
+  "mapel": [
+    {
+      "id": "pai",
+      "nama": "Pendidikan Agama Islam & Budi Pekerti",
+      "namaPendek": "PAI & BP",
+      "ikon": "mosque",
+      "warna": "#15803d",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "agama": "Islam",
+      "agamaTersedia": [
+        "Islam",
+        "Kristen (struktur siap)",
+        "Katolik (struktur siap)",
+        "Hindu (struktur siap)",
+        "Buddha (struktur siap)",
+        "Konghucu (struktur siap)"
+      ],
+      "bukuAcuan": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I",
+      "tahunBuku": 2021,
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "deskripsi": "Belajar Al-Qur’an, kasih sayang Allah, akhlak mulia, bersuci, dan kisah Nabi Adam a.s.",
+      "bab": [
+        {
+          "babNo": 6,
+          "judul": "Al-Qur’an Pedoman Hidupku",
+          "ikon": "book",
+          "halamanBuku": "hlm. 81–96",
+          "cp": "Elemen Al-Qur’an Hadis: Mengenal huruf hijaiah, harakat sederhana (fathah, kasrah, damah), serta melafalkan Surah Al-Ikhlas dengan benar.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab6-sub1",
+              "subBabNo": 1,
+              "judul": "Mengenal Harakat Dasar",
+              "atp": "Peserta didik dapat menyebutkan dan membedakan tanda baca fathah, kasrah, dan damah.",
+              "file": "./pai/bab-6/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pai-bab6-sub2",
+              "subBabNo": 2,
+              "judul": "Surah Al-Ikhlas",
+              "atp": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+              "file": "./pai/bab-6/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Kasih Sayang Terhadap Sesama",
+          "ikon": "heart",
+          "halamanBuku": "hlm. 97–112",
+          "cp": "Elemen Akidah: Mengenal Asmaulhusna Ar-Rahman dan Ar-Rahim serta meneladani kasih sayang Nabi Muhammad saw.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab7-sub1",
+              "subBabNo": 1,
+              "judul": "Ar-Rahman dan Ar-Rahim",
+              "atp": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+              "file": "./pai/bab-7/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pai-bab7-sub2",
+              "subBabNo": 2,
+              "judul": "Kasih Sayang Nabi Muhammad saw.",
+              "atp": "Peserta didik dapat menceritakan contoh kasih sayang Nabi Muhammad saw. kepada anak-anak dan sesama.",
+              "file": "./pai/bab-7/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Aku Suka Berterima Kasih dan Disiplin",
+          "ikon": "star",
+          "halamanBuku": "hlm. 113–128",
+          "cp": "Elemen Akhlak: Membiasakan ucapan terima kasih kepada Allah dan sesama serta berperilaku disiplin dalam kehidupan sehari-hari.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab8-sub1",
+              "subBabNo": 1,
+              "judul": "Berterima Kasih kepada Sesama",
+              "atp": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+              "file": "./pai/bab-8/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pai-bab8-sub2",
+              "subBabNo": 2,
+              "judul": "Hidup Disiplin Setiap Hari",
+              "atp": "Peserta didik dapat menyebutkan contoh perilaku disiplin waktu, belajar, dan beribadah.",
+              "file": "./pai/bab-8/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "judul": "Membiasakan Hidup Bersih",
+          "ikon": "droplet",
+          "halamanBuku": "hlm. 129–144",
+          "cp": "Elemen Fikih: Mengenal konsep bersuci (taharah) dan mempraktikkan tata cara wudu dengan tertib.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab9-sub1",
+              "subBabNo": 1,
+              "judul": "Bersuci (Taharah) dan Hidup Bersih",
+              "atp": "Peserta didik dapat menjelaskan arti bersuci dan menyebutkan alat untuk bersuci.",
+              "file": "./pai/bab-9/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pai-bab9-sub2",
+              "subBabNo": 2,
+              "judul": "Tata Cara Wudu yang Benar",
+              "atp": "Peserta didik dapat menyebutkan urutan gerakan wudu secara runtut (tertib).",
+              "file": "./pai/bab-9/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 10,
+          "judul": "Nabi Adam a.s. Manusia Pertama",
+          "ikon": "sparkles",
+          "halamanBuku": "hlm. 145–160",
+          "cp": "Elemen Sejarah Peradaban Islam: Mengenal kisah singkat Nabi Adam a.s. dan meneladani sikap berani mengakui kesalahan dan bertaubat.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pai-bab10-sub1",
+              "subBabNo": 1,
+              "judul": "Kisah Nabi Adam a.s.",
+              "atp": "Peserta didik dapat menceritakan secara sederhana penciptaan Nabi Adam a.s. sebagai manusia pertama.",
+              "file": "./pai/bab-10/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pai-bab10-sub2",
+              "subBabNo": 2,
+              "judul": "Keteladanan Nabi Adam a.s. (Bertaubat)",
+              "atp": "Peserta didik dapat membiasakan sikap mengakui kesalahan, meminta maaf, dan membaca istigfar.",
+              "file": "./pai/bab-10/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pancasila",
+      "nama": "Pendidikan Pancasila",
+      "namaPendek": "Pancasila",
+      "ikon": "shield",
+      "warna": "#b91c1c",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "bukuAcuan": "Pendidikan Pancasila untuk SD/MI Kelas I (Edisi Revisi)",
+      "tahunBuku": 2023,
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "deskripsi": "Bab 3 Aku Mengenal Indonesia (Bendera Merah Putih, Indonesia Raya, Garuda Pancasila) dan Bab 4 Aku dan Lingkunganku (rumah, sekolah, gotong royong di Sidoarjo–Porong).",
+      "bab": [
+        {
+          "babNo": 3,
+          "judul": "Aku Mengenal Indonesia",
+          "ikon": "flag",
+          "halamanBuku": "Bab 3 (SIBI Edisi Revisi 2023)",
+          "cp": "Elemen Pancasila & NKRI: Mengenal bendera negara Sang Merah Putih, lagu kebangsaan Indonesia Raya, serta lambang negara Garuda Pancasila dan simbol sila-silanya.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pancasila-bab3-sub1",
+              "subBabNo": 1,
+              "judul": "Bendera Merah Putih dan Indonesia Raya",
+              "atp": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+              "file": "./pancasila/bab-3/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pancasila-bab3-sub2",
+              "subBabNo": 2,
+              "judul": "Lambang Negara Garuda Pancasila & Sila-Sila",
+              "atp": "Peserta didik dapat mengenal lambang negara Garuda Pancasila, 5 simbol pada perisai, dan bunyi sila 1 sampai 5 Pancasila.",
+              "file": "./pancasila/bab-3/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 4,
+          "judul": "Aku dan Lingkunganku",
+          "ikon": "home",
+          "halamanBuku": "Bab 4 (SIBI Edisi Revisi 2023)",
+          "cp": "Elemen NKRI & Bhinneka Tunggal Ika: Mengenal lingkungan tempat tinggal dan sekolah serta membiasakan sikap peduli lingkungan dan kerja sama (gotong royong).",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pancasila-bab4-sub1",
+              "subBabNo": 1,
+              "judul": "Lingkungan Tempat Tinggalku & Gotong Royong",
+              "atp": "Peserta didik dapat mengenal bagian rumah, batas tetangga, lingkungan Sidoarjo–Porong, serta bentuk kerja sama di rumah dan kampung.",
+              "file": "./pancasila/bab-4/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pancasila-bab4-sub2",
+              "subBabNo": 2,
+              "judul": "Lingkungan Sekolahku & Peduli Lingkungan Sekolah",
+              "atp": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+              "file": "./pancasila/bab-4/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bindo",
+      "nama": "Bahasa Indonesia",
+      "namaPendek": "B. Indonesia",
+      "ikon": "bookOpen",
+      "warna": "#0284c7",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "bukuAcuan": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I",
+      "tahunBuku": 2021,
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "deskripsi": "Belajar suku kata, tanda baca titik, 4 kata ajaib, menghargai perbedaan, kebutuhan vs keinginan, dan profesi.",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Teman Baru",
+          "ikon": "smile",
+          "halamanBuku": "hlm. 107–132",
+          "cp": "Elemen Menyimak, Membaca, Menulis: Mengenali suku kata m-, menggunakan tanda titik, dan mengucapkan 4 kata ajaib dengan santun.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bindo-bab5-sub1",
+              "subBabNo": 1,
+              "judul": "Suku Kata m- dan Tanda Titik (.)",
+              "atp": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+              "file": "./bindo/bab-5/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bindo-bab5-sub2",
+              "subBabNo": 2,
+              "judul": "Empat Kata Ajaib (Sopan Santun)",
+              "atp": "Peserta didik dapat menggunakan kata maaf, tolong, terima kasih, dan permisi dengan tepat.",
+              "file": "./bindo/bab-5/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Berbeda Itu Tak Apa",
+          "ikon": "heartHandshake",
+          "halamanBuku": "hlm. 133–158",
+          "cp": "Elemen Membaca & Berbicara: Mengenali suku kata g- serta memahami cerita tentang menghargai perbedaan teman.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bindo-bab6-sub1",
+              "subBabNo": 1,
+              "judul": "Suku Kata g- dan Cerita Teman",
+              "atp": "Peserta didik dapat membaca dan menulis kata bersuku kata ga, gi, gu, ge, go.",
+              "file": "./bindo/bab-6/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bindo-bab6-sub2",
+              "subBabNo": 2,
+              "judul": "Menghargai Perbedaan",
+              "atp": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+              "file": "./bindo/bab-6/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Aku Ingin",
+          "ikon": "coins",
+          "halamanBuku": "hlm. 159–184",
+          "cp": "Elemen Membaca & Menyimak: Membedakan kebutuhan dan keinginan sederhana serta mengenal uang dan kebiasaan menabung.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bindo-bab7-sub1",
+              "subBabNo": 1,
+              "judul": "Kebutuhan dan Keinginan",
+              "atp": "Peserta didik dapat membedakan benda kebutuhan pokok dan benda keinginan.",
+              "file": "./bindo/bab-7/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bindo-bab7-sub2",
+              "subBabNo": 2,
+              "judul": "Mengenal Uang Rupiah dan Menabung",
+              "atp": "Peserta didik dapat mengenal mata uang Indonesia (Rupiah) berupa uang logam dan kertas.",
+              "file": "./bindo/bab-7/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Di Sekitar Rumah",
+          "ikon": "compass",
+          "halamanBuku": "hlm. 185–210",
+          "cp": "Elemen Membaca & Berbicara: Memahami kata penunjuk letak benda serta mengenal berbagai profesi di sekitar kita.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bindo-bab8-sub1",
+              "subBabNo": 1,
+              "judul": "Letak Benda dan Arah",
+              "atp": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+              "file": "./bindo/bab-8/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bindo-bab8-sub2",
+              "subBabNo": 2,
+              "judul": "Mengenal Profesi di Sekitar Kita",
+              "atp": "Peserta didik dapat menyebutkan berbagai pekerjaan/profesi beserta tugas dan tempat kerjanya.",
+              "file": "./bindo/bab-8/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematika",
+      "nama": "Matematika",
+      "namaPendek": "Matematika",
+      "ikon": "calculator",
+      "warna": "#d97706",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "bukuAcuan": "Matematika untuk SD/MI Kelas I",
+      "tahunBuku": 2022,
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "deskripsi": "Membilang 11–20, nilai tempat puluhan-satuan, penjumlahan & pengurangan sampai 20, panjang benda, dan diagram gambar.",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Ayo Membilang sampai dengan 20",
+          "ikon": "hash",
+          "halamanBuku": "hlm. 143–172",
+          "cp": "Elemen Bilangan: Membilang, membaca, menulis, membandingkan, dan menentukan nilai tempat bilangan cacah sampai dengan 20.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-bab5-sub1",
+              "subBabNo": 1,
+              "judul": "Membilang dan Menulis 11–20",
+              "atp": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+              "file": "./matematika/bab-5/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "matematika-bab5-sub2",
+              "subBabNo": 2,
+              "judul": "Nilai Tempat Puluhan dan Satuan",
+              "atp": "Peserta didik dapat menentukan nilai tempat puluhan dan satuan pada bilangan 11 sampai 20.",
+              "file": "./matematika/bab-5/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Penjumlahan dan Pengurangan sampai 20",
+          "ikon": "plus",
+          "halamanBuku": "hlm. 173–204",
+          "cp": "Elemen Bilangan: Melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai dengan 20 serta menyelesaikan soal cerita.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-bab6-sub1",
+              "subBabNo": 1,
+              "judul": "Penjumlahan sampai dengan 20",
+              "atp": "Peserta didik dapat menghitung hasil penjumlahan bilangan sampai 20 dengan tepat.",
+              "file": "./matematika/bab-6/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "matematika-bab6-sub2",
+              "subBabNo": 2,
+              "judul": "Pengurangan sampai dengan 20",
+              "atp": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+              "file": "./matematika/bab-6/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Mengukur Panjang Benda",
+          "ikon": "ruler",
+          "halamanBuku": "hlm. 205–224",
+          "cp": "Elemen Pengukuran: Membandingkan panjang, tinggi, dan mengukur panjang benda menggunakan satuan tidak baku.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-bab7-sub1",
+              "subBabNo": 1,
+              "judul": "Membandingkan Panjang dan Tinggi",
+              "atp": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+              "file": "./matematika/bab-7/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "matematika-bab7-sub2",
+              "subBabNo": 2,
+              "judul": "Mengukur dengan Satuan Tidak Baku",
+              "atp": "Peserta didik dapat mengukur panjang benda memakai jengkal, depa, langkah, hasta, klip kertas, atau stik es krim.",
+              "file": "./matematika/bab-7/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Mengenal Diagram",
+          "ikon": "barChart",
+          "halamanBuku": "hlm. 225–244",
+          "cp": "Elemen Analisis Data: Mengelompokkan benda, menyajikan, dan membaca data sederhana menggunakan daftar dan diagram gambar (piktogram).",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "matematika-bab8-sub1",
+              "subBabNo": 1,
+              "judul": "Mengelompokkan Benda dan Data",
+              "atp": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+              "file": "./matematika/bab-8/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "matematika-bab8-sub2",
+              "subBabNo": 2,
+              "judul": "Membaca Diagram Gambar Sederhana",
+              "atp": "Peserta didik dapat membaca informasi (terbanyak, tersedikit, jumlah, selisih) dari diagram gambar.",
+              "file": "./matematika/bab-8/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pjok",
+      "nama": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+      "namaPendek": "PJOK",
+      "ikon": "activity",
+      "warna": "#059669",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "bukuAcuan": "Buku Panduan Guru PJOK untuk SD Kelas I",
+      "tahunBuku": 2021,
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "deskripsi": "Gerak berirama, pengenalan air dan keselamatan kolam, sikap tubuh bugar, serta menjaga kebersihan diri.",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Aktivitas Gerak Berirama",
+          "ikon": "music",
+          "halamanBuku": "Unit 5, hlm. 131–154",
+          "cp": "Elemen Keterampilan Gerak: Mempraktikkan pola gerak dasar langkah kaki dan ayunan lengan mengikuti irama (ketukan/lagu).",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-bab5-sub1",
+              "subBabNo": 1,
+              "judul": "Gerak Langkah Kaki Berirama",
+              "atp": "Peserta didik dapat mempraktikkan jalan di tempat, langkah ke depan, belakang, dan samping sesuai ketukan.",
+              "file": "./pjok/bab-5/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pjok-bab5-sub2",
+              "subBabNo": 2,
+              "judul": "Ayunan Lengan Berirama",
+              "atp": "Peserta didik dapat mempraktikkan gerak mengayun lengan ke depan, belakang, atas, dan samping mengikuti irama.",
+              "file": "./pjok/bab-5/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Aktivitas Pengenalan Air",
+          "ikon": "waves",
+          "halamanBuku": "Unit 6, hlm. 155–176",
+          "cp": "Elemen Keterampilan Gerak: Mengenal aktivitas bermain di air dangkal dan mematuhi aturan keselamatan di kolam renang.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-bab6-sub1",
+              "subBabNo": 1,
+              "judul": "Bermain di Air Dangkal",
+              "atp": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+              "file": "./pjok/bab-6/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pjok-bab6-sub2",
+              "subBabNo": 2,
+              "judul": "Keselamatan di Kolam Renang",
+              "atp": "Peserta didik dapat menyebutkan aturan keselamatan yang boleh dan tidak boleh dilakukan di sekitar kolam.",
+              "file": "./pjok/bab-6/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Aktivitas Kebugaran Jasmani",
+          "ikon": "heart",
+          "halamanBuku": "Unit 7, hlm. 177–196",
+          "cp": "Elemen Pengembangan Kebugaran: Mengenal dan mempraktikkan sikap tubuh yang benar (duduk, berdiri, berjalan) serta latihan keseimbangan, kelenturan, dan kekuatan ringan.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-bab7-sub1",
+              "subBabNo": 1,
+              "judul": "Sikap Tubuh Duduk, Berdiri, & Keseimbangan",
+              "atp": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+              "file": "./pjok/bab-7/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pjok-bab7-sub2",
+              "subBabNo": 2,
+              "judul": "Berjalan Benar, Kelenturan, & Kekuatan Ringan",
+              "atp": "Peserta didik dapat mempraktikkan cara berjalan lurus seimbang serta latihan kelenturan dan kekuatan otot ringan untuk anak kelas 1.",
+              "file": "./pjok/bab-7/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 8,
+          "judul": "Bagian Tubuh & Kebersihan Diri",
+          "ikon": "shieldCheck",
+          "halamanBuku": "Unit 8, hlm. 197–220",
+          "cp": "Elemen Memilih Hidup Sehat: Mengenal bagian tubuh pribadi yang tidak boleh disentuh orang lain dan cara menjaga kebersihan diri serta pakaian.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "pjok-bab8-sub1",
+              "subBabNo": 1,
+              "judul": "Bagian Tubuh Pribadi & Menjaga Diri",
+              "atp": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+              "file": "./pjok/bab-8/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "pjok-bab8-sub2",
+              "subBabNo": 2,
+              "judul": "Menjaga Kebersihan Diri dan Pakaian",
+              "atp": "Peserta didik dapat menyebutkan cara merawat kebersihan badan, rambut, gigi, kuku, dan pakaian.",
+              "file": "./pjok/bab-8/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seni",
+      "nama": "Seni Budaya (Seni Rupa)",
+      "namaPendek": "Seni Rupa",
+      "ikon": "palette",
+      "warna": "#7c3aed",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "bukuAcuan": "Buku Panduan Guru Seni Rupa untuk SD Kelas I",
+      "tahunBuku": 2021,
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "deskripsi": "Mengenal bentuk 3 dimensi, membuat model bangunan dari kardus bekas, tekstur & kolase alam, serta warna primer dan campuran.",
+      "bab": [
+        {
+          "babNo": 5,
+          "judul": "Membuat Model Bangunan",
+          "ikon": "box",
+          "halamanBuku": "Unit 11–12 (Model Bangunan & Tata Kota), Semester Genap",
+          "cp": "Elemen Menciptakan: Mengenal bentuk geometris 3 dimensi dan merakit model bangunan sederhana dari bahan bekas di sekitar.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-bab5-sub1",
+              "subBabNo": 1,
+              "judul": "Mengenal Bentuk 3 Dimensi",
+              "atp": "Peserta didik dapat membedakan karya 2 dimensi (datar) dan 3 dimensi (punya ruang/volume).",
+              "file": "./seni/bab-5/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "seni-bab5-sub2",
+              "subBabNo": 2,
+              "judul": "Merakit Bangunan dari Kardus Bekas",
+              "atp": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+              "file": "./seni/bab-5/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Membuat Karya dari Alam",
+          "ikon": "leaf",
+          "halamanBuku": "Unit 13–14 (Garis, Tekstur & Kolase Alam), Semester Genap",
+          "cp": "Elemen Mengalami & Menciptakan: Mengenal tekstur benda alam (kasar/halus) dan membuat kolase sederhana dari daun kering atau biji-bijian.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-bab6-sub1",
+              "subBabNo": 1,
+              "judul": "Tekstur dan Pola Daun",
+              "atp": "Peserta didik dapat membedakan tekstur kasar dan halus serta membuat teknik gosok (frottage) daun.",
+              "file": "./seni/bab-6/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "seni-bab6-sub2",
+              "subBabNo": 2,
+              "judul": "Kolase Bahan Alam",
+              "atp": "Peserta didik dapat membuat karya kolase dari daun kering, ranting kecil, atau biji-bijian.",
+              "file": "./seni/bab-6/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Warna dan Ekspresi",
+          "ikon": "sparkles",
+          "halamanBuku": "Unit 15+ & Eksplorasi Warna Fase A, Semester Genap",
+          "cp": "Elemen Mengalami & Menciptakan: Mengenal warna primer (merah, kuning, biru), campuran warna sekunder, serta menggambar ekspresif suasana sekitar.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "seni-bab7-sub1",
+              "subBabNo": 1,
+              "judul": "Warna Primer dan Warna Campuran",
+              "atp": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+              "file": "./seni/bab-7/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "seni-bab7-sub2",
+              "subBabNo": 2,
+              "judul": "Menggambar Suasana di Sidoarjo",
+              "atp": "Peserta didik dapat menggambar ekspresif suasana lingkungan (sawah, tambak, candi, atau sekolah) menggunakan garis dan bentuk.",
+              "file": "./seni/bab-7/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bing",
+      "nama": "Bahasa Inggris",
+      "namaPendek": "B. Inggris",
+      "ikon": "globe",
+      "warna": "#0f766e",
+      "warnaTeks": "#ffffff",
+      "opsional": true,
+      "bukuAcuan": "My Next Words Grade 1 – Student’s Book for Elementary School",
+      "tahunBuku": 2021,
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "deskripsi": "Mapel pilihan: menghitung benda kelas, hewan ternak, he/she, anggota keluarga, buah-buahan, have/has, dan I like.",
+      "bab": [
+        {
+          "babNo": 8,
+          "judul": "I Have Two Pencils",
+          "ikon": "book",
+          "halamanBuku": "Unit 8, hlm. 69–78",
+          "cp": "Elemen Menyimak–Berbicara: Menyebutkan jumlah (1–10) dan nama benda di dalam kelas dalam Bahasa Inggris sederhana.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bing-bab8-sub1",
+              "subBabNo": 1,
+              "judul": "Counting Classroom Objects",
+              "atp": "Siswa dapat menyebutkan nama benda kelas dan jumlah 1–10 dalam Bahasa Inggris.",
+              "file": "./bing/bab-8/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bing-bab8-sub2",
+              "subBabNo": 2,
+              "judul": "Singular and Plural (-s)",
+              "atp": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+              "file": "./bing/bab-8/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 9,
+          "judul": "At Cici’s Farm",
+          "ikon": "bird",
+          "halamanBuku": "Unit 9, hlm. 79–88",
+          "cp": "Elemen Menyimak–Berbicara: Mengenal nama hewan ternak dan menyebutkan jumlah hewan dalam Bahasa Inggris.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bing-bab9-sub1",
+              "subBabNo": 1,
+              "judul": "Farm Animals (Hewan Ternak)",
+              "atp": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+              "file": "./bing/bab-9/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bing-bab9-sub2",
+              "subBabNo": 2,
+              "judul": "Animal Sounds and Counts",
+              "atp": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+              "file": "./bing/bab-9/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 10,
+          "judul": "She is Cici and He is Made",
+          "ikon": "users",
+          "halamanBuku": "Unit 10, hlm. 89–98",
+          "cp": "Elemen Menyimak–Berbicara: Menggunakan kata ganti \"he\" (laki-laki) dan \"she\" (perempuan) untuk memperkenalkan teman.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bing-bab10-sub1",
+              "subBabNo": 1,
+              "judul": "Using He and She",
+              "atp": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+              "file": "./bing/bab-10/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bing-bab10-sub2",
+              "subBabNo": 2,
+              "judul": "Introducing Friends (Memperkenalkan Teman)",
+              "atp": "Siswa dapat mengucapkan salam sapaan dan memperkenalkan diri serta teman dalam Bahasa Inggris.",
+              "file": "./bing/bab-10/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 11,
+          "judul": "Aisyah’s Family",
+          "ikon": "home",
+          "halamanBuku": "Unit 11, hlm. 99–108",
+          "cp": "Elemen Menyimak–Berbicara: Menyebutkan nama anggota keluarga inti dan besar dalam Bahasa Inggris sederhana.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bing-bab11-sub1",
+              "subBabNo": 1,
+              "judul": "Family Members (Anggota Keluarga)",
+              "atp": "Siswa dapat menyebutkan father, mother, brother, sister, grandfather, dan grandmother.",
+              "file": "./bing/bab-11/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bing-bab11-sub2",
+              "subBabNo": 2,
+              "judul": "Talking About My Family",
+              "atp": "Siswa dapat memperkenalkan foto keluarga dengan kalimat sederhana Bahasa Inggris.",
+              "file": "./bing/bab-11/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 12,
+          "judul": "She Has Some Fruits",
+          "ikon": "apple",
+          "halamanBuku": "Unit 12, hlm. 109–118",
+          "cp": "Elemen Menyimak–Berbicara: Mengenal nama buah-buahan dan membedakan penggunaan \"have\" dan \"has\".",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bing-bab12-sub1",
+              "subBabNo": 1,
+              "judul": "Names of Fruits (Nama Buah)",
+              "atp": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+              "file": "./bing/bab-12/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bing-bab12-sub2",
+              "subBabNo": 2,
+              "judul": "Using Have and Has",
+              "atp": "Siswa dapat membedakan penggunaan \"I have\" dengan \"He has / She has\".",
+              "file": "./bing/bab-12/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 13,
+          "judul": "I Like Fruits",
+          "ikon": "heart",
+          "halamanBuku": "Unit 13, hlm. 119–128",
+          "cp": "Elemen Menyimak–Berbicara: Mengungkapkan buah kesukaan dengan \"I like...\" dan \"He/She likes...\".",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bing-bab13-sub1",
+              "subBabNo": 1,
+              "judul": "Expressing Likes (I like / likes)",
+              "atp": "Siswa dapat menyatakan kesukaan dengan \"I like...\" dan tidak suka dengan \"I do not like...\".",
+              "file": "./bing/bab-13/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bing-bab13-sub2",
+              "subBabNo": 2,
+              "judul": "Healthy Fruit Snacks",
+              "atp": "Siswa dapat mengenal kebiasaan makan buah sehat dan mencuci buah sebelum dimakan dalam kalimat sederhana.",
+              "file": "./bing/bab-13/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bjawa",
+      "nama": "Muatan Lokal Bahasa Jawa",
+      "namaPendek": "B. Jawa",
+      "ikon": "feather",
+      "warna": "#b45309",
+      "warnaTeks": "#ffffff",
+      "opsional": false,
+      "bukuAcuan": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur)",
+      "tahunBuku": 2016,
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "deskripsi": "Wulangan semester genap (Tantri Basa Kelas 1): Wulangan 4 Kulawargaku (ngoko–krama & ukara prentah/panjaluk), Wulangan 5 Pengalamanku, Wulangan 6 Lingkungan Resik lan Asri, lan Wulangan 7 Sato Iwen, Karang Kitri, & Tembang Dolanan.",
+      "bab": [
+        {
+          "babNo": 4,
+          "judul": "Kulawargaku (Keluargaku)",
+          "ikon": "users",
+          "halamanBuku": "Wulangan 4, Semester Genap (Tantri Basa)",
+          "cp": "CP Mulok Bahasa Jawa Jatim Fase A: Mengenal kosakata anggota keluarga, unggah-ungguh basa ngoko–krama sederhana, serta memahami ukara prentah (perintah) dan ukara panjaluk (permintaan).",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bjawa-bab4-sub1",
+              "subBabNo": 1,
+              "judul": "Anggota Kulawarga lan Basa Ngoko–Krama",
+              "atp": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+              "file": "./bjawa/bab-4/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bjawa-bab4-sub2",
+              "subBabNo": 2,
+              "judul": "Ukara Prentah lan Ukara Panjaluk",
+              "atp": "Siswa saged mbedakaken ukara prentah (kalimat perintah) lan ukara panjaluk (kalimat permintaan) kanthi sopan.",
+              "file": "./bjawa/bab-4/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 5,
+          "judul": "Pengalamanku",
+          "ikon": "smile",
+          "halamanBuku": "Wulangan 5, Semester Genap (Tantri Basa)",
+          "cp": "CP Mulok Bahasa Jawa Jatim Fase A: Menceritakan pengalaman sehari-hari yang menyenangkan serta mengenal tembung aran (kata benda) dan tembung kriya (kata kerja).",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bjawa-bab5-sub1",
+              "subBabNo": 1,
+              "judul": "Crita Pengalaman Nyenengake",
+              "atp": "Siswa saged mangerteni isi crita cekak babagan pengalaman sing nyenengake lan ngrenyuhake.",
+              "file": "./bjawa/bab-5/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bjawa-bab5-sub2",
+              "subBabNo": 2,
+              "judul": "Tembung Aran lan Tembung Kriya",
+              "atp": "Siswa saged mbedakaken tembung aran (kata benda) lan tembung kriya (kata kerja) ing ukara sederhana.",
+              "file": "./bjawa/bab-5/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 6,
+          "judul": "Lingkungan Resik, Sehat, lan Asri",
+          "ikon": "leaf",
+          "halamanBuku": "Wulangan 6, Semester Genap (Tantri Basa)",
+          "cp": "CP Mulok Bahasa Jawa Jatim Fase A: Membiasakan menjaga kebersihan rumah dan sekolah serta merawat tanaman agar lingkungan tetap sehat dan asri.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bjawa-bab6-sub1",
+              "subBabNo": 1,
+              "judul": "Njaga Karesikan Omah lan Sekolah",
+              "atp": "Siswa saged nyebataken cara njaga karesikan lingkungan nganggo Basa Jawa.",
+              "file": "./bjawa/bab-6/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bjawa-bab6-sub2",
+              "subBabNo": 2,
+              "judul": "Ngrawat Tanduran lan Lingkungan Asri",
+              "atp": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+              "file": "./bjawa/bab-6/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        },
+        {
+          "babNo": 7,
+          "judul": "Sato Iwen lan Karang Kitri",
+          "ikon": "bird",
+          "halamanBuku": "Wulangan 7, Semester Genap (Tantri Basa)",
+          "cp": "CP Mulok Bahasa Jawa Jatim Fase A: Mengenal kosakata sato iwen (hewan peliharaan/unggas), tanduran karang kitri (pekarangan), serta melantunkan dan memetik pesan tembang dolanan anak.",
+          "verifikasi": true,
+          "subBab": [
+            {
+              "id": "bjawa-bab7-sub1",
+              "subBabNo": 1,
+              "judul": "Sato Iwen lan Tanduran Karang Kitri",
+              "atp": "Siswa saged nyebataken tuladha sato iwen, swarane kewan, lan tanduran karang kitri saha cara ngopeni.",
+              "file": "./bjawa/bab-7/sub-1.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            },
+            {
+              "id": "bjawa-bab7-sub2",
+              "subBabNo": 2,
+              "judul": "Tembang Dolanan Anak",
+              "atp": "Siswa saged nyebataken tuladha tembang dolanan Jawa lan piwulang becik ing jerone.",
+              "file": "./bjawa/bab-7/sub-2.json",
+              "jumlahPG": 20,
+              "jumlahUraian": 10,
+              "verifikasi": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

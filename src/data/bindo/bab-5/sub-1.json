@@ -1,0 +1,563 @@
+{
+  "id": "bindo-bab5-sub1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 5,
+  "babJudul": "Teman Baru",
+  "subBabNo": 1,
+  "subBabJudul": "Suku Kata m- dan Tanda Titik (.)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak, Membaca, Menulis: Mengenali suku kata m-, menggunakan tanda titik, dan mengucapkan 4 kata ajaib dengan santun."
+  ],
+  "atp": [
+    "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 107–132",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Suku kata",
+      "arti": "Penggalan bunyi dalam satu kata",
+      "contohKalimat": "Kata ma-ta punya 2 suku kata."
+    },
+    {
+      "istilah": "Tanda titik (.)",
+      "arti": "Tanda berhenti di akhir kalimat berita",
+      "contohKalimat": "Budi membaca buku."
+    },
+    {
+      "istilah": "Huruf kapital",
+      "arti": "Huruf besar di awal kalimat dan nama orang",
+      "contohKalimat": "Maya tinggal di Porong."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Benda apa di kelas yang diawali suku kata \"me-\"?",
+    "Tanda baca apa yang diletakkan di akhir kalimat cerita?"
+  ],
+  "pengertian": "Suku kata m- adalah gabungan huruf m dengan huruf vokal a, i, u, e, o (ma, mi, mu, me, mo). Tanda titik (.) dipakai di akhir kalimat berita.",
+  "contoh": [
+    "ma: mata, makan, mangga, mama.",
+    "mi: minum, Mimi, minyak.",
+    "mu: mulut, muda, muka.",
+    "me: meja, merah, melon. mo: mobil, motor.",
+    "Contoh kalimat: Mimi makan mangga dari Pasar Porong."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+        "Ayo pikirkan sejenak: Benda apa di kelas yang diawali suku kata \"me-\"? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Suku Kata m- dan Tanda Titik (.)! Suku kata m- adalah gabungan huruf m dengan huruf vokal a, i, u, e, o (ma, mi, mu, me, mo). Tanda titik (.) dipakai di akhir kalimat berita.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "ma: mata, makan, mangga, mama.",
+        "mi: minum, Mimi, minyak.",
+        "mu: mulut, muda, muka.",
+        "me: meja, merah, melon. mo: mobil, motor.",
+        "Contoh kalimat: Mimi makan mangga dari Pasar Porong."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Tabel Suku Kata m-)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Suku Kata m- dan Tanda Titik (.). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Tabel Suku Kata m-",
+        "headers": [
+          "Suku Kata",
+          "Contoh Kata 1",
+          "Contoh Kata 2"
+        ],
+        "rows": [
+          [
+            "ma",
+            "mata",
+            "mangga"
+          ],
+          [
+            "mi",
+            "minum",
+            "Mimi"
+          ],
+          [
+            "mu",
+            "mulut",
+            "muka"
+          ],
+          [
+            "me",
+            "meja",
+            "merah"
+          ],
+          [
+            "mo",
+            "mobil",
+            "motor"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Suku Kata m- dan Tanda Titik (.)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Suku kata m- ada 5: ma, mi, mu, me, mo.",
+    "Huruf vokal ada 5: a, i, u, e, o.",
+    "Tanda titik (.) diletakkan di akhir kalimat berita.",
+    "Awal kalimat dan nama orang ditulis dengan huruf kapital (besar).",
+    "Saat membaca bertemu tanda titik, kita berhenti sejenak."
+  ],
+  "tahukahKamu": "Dalam buku Aku Bisa! Kelas 1, tokoh Mimi dan Maya adalah teman baru yang saling menyapa dengan ramah!",
+  "rangkuman": [
+    "Suku kata m- adalah gabungan huruf m dengan huruf vokal a, i, u, e, o (ma, mi, mu, me, mo). Tanda titik (.) dipakai di akhir kalimat berita.",
+    "Suku kata m- ada 5: ma, mi, mu, me, mo.",
+    "Huruf vokal ada 5: a, i, u, e, o.",
+    "Tanda titik (.) diletakkan di akhir kalimat berita."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Mimi dan Maya berkenalan dengan ramah di halaman sekolah (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Suku Kata m- dan Tanda Titik (.) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, two cheerful Indonesian 1st grade students greeting each other at school, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 5, tentang Suku Kata m- dan Tanda Titik (.). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-5-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b5-s1-pg01",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Gabungan huruf m dan a dibaca ....",
+      "pilihan": {
+        "A": "ma",
+        "B": "mi",
+        "C": "mu",
+        "D": "mo"
+      },
+      "kunci": "A",
+      "pembahasan": "m + a menghasilkan suku kata ma.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg02",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kata yang diawali suku kata \"me-\" adalah ....",
+      "pilihan": {
+        "A": "meja",
+        "B": "mata",
+        "C": "mobil",
+        "D": "mulut"
+      },
+      "kunci": "A",
+      "pembahasan": "Me-ja diawali suku kata me-.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg03",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kata yang diawali suku kata \"mo-\" adalah ....",
+      "pilihan": {
+        "A": "motor",
+        "B": "minum",
+        "C": "merah",
+        "D": "mangga"
+      },
+      "kunci": "A",
+      "pembahasan": "Mo-tor diawali suku kata mo-.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg04",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kata yang diawali suku kata \"mi-\" adalah ....",
+      "pilihan": {
+        "A": "meja",
+        "B": "makan",
+        "C": "muda",
+        "D": "minum"
+      },
+      "kunci": "D",
+      "pembahasan": "Mi-num diawali suku kata mi-.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg05",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kata yang diawali suku kata \"mu-\" adalah ....",
+      "pilihan": {
+        "A": "mata",
+        "B": "mobil",
+        "C": "mulut",
+        "D": "melon"
+      },
+      "kunci": "C",
+      "pembahasan": "Mu-lut diawali suku kata mu-.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg06",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kata \"ma-ta\" terdiri dari ... suku kata ....",
+      "pilihan": {
+        "A": "4",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "kunci": "C",
+      "pembahasan": "Penggalannya adalah ma - ta (2 suku kata).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg07",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Tanda baca di akhir kalimat \"Maya makan mangga...\" adalah ....",
+      "pilihan": {
+        "A": "tanya (?)",
+        "B": "seru (!)",
+        "C": "titik (.)",
+        "D": "koma (,)"
+      },
+      "kunci": "C",
+      "pembahasan": "Kalimat berita diakhiri tanda titik (.).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg08",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Saat membaca dan bertemu tanda titik, kita harus ....",
+      "pilihan": {
+        "A": "membaca makin cepat",
+        "B": "berlari",
+        "C": "berteriak",
+        "D": "berhenti sejenak"
+      },
+      "kunci": "D",
+      "pembahasan": "Tanda titik menandakan akhir kalimat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg09",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Huruf awal nama orang \"mimi\" yang benar adalah ....",
+      "pilihan": {
+        "A": "Mimi",
+        "B": "mimI",
+        "C": "miMi",
+        "D": "mImi"
+      },
+      "kunci": "A",
+      "pembahasan": "Nama orang selalu diawali huruf kapital (M).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg10",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Penggalan suku kata \"melon\" yang benar adalah ....",
+      "pilihan": {
+        "A": "mel - on",
+        "B": "melo - n",
+        "C": "me - lon",
+        "D": "m - elon"
+      },
+      "kunci": "C",
+      "pembahasan": "Melon dipenggal menjadi dua suku kata: me-lon.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg11",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Lengkapi: Ibu membeli ... di Pasar Porong. (diawali ma-) ....",
+      "pilihan": {
+        "A": "pisang",
+        "B": "jeruk",
+        "C": "mangga",
+        "D": "salak"
+      },
+      "kunci": "C",
+      "pembahasan": "Mangga diawali suku kata ma-.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg12",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Warna baju seragam rok/celana SD adalah ... (diawali me-) ....",
+      "pilihan": {
+        "A": "biru",
+        "B": "hijau",
+        "C": "kuning",
+        "D": "merah"
+      },
+      "kunci": "D",
+      "pembahasan": "Me-rah diawali suku kata me-.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b5-s1-pg13",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Jumlah huruf vokal (a, i, u, e, o) ada ....",
+      "pilihan": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "6"
+      },
+      "kunci": "B",
+      "pembahasan": "Huruf vokal terdiri dari a, i, u, e, dan o.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s1-pg14",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kalimat yang penulisannya paling benar adalah ....",
+      "pilihan": {
+        "A": "mimi minum susu",
+        "B": "Mimi minum susu.",
+        "C": "MIMI MINUM SUSU,",
+        "D": "mimi Minum susu?"
+      },
+      "kunci": "B",
+      "pembahasan": "Awal kalimat kapital dan diakhiri tanda titik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s1-pg15",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Benda di jalan raya beroda empat diawali \"mo-\" adalah ....",
+      "pilihan": {
+        "A": "kapal",
+        "B": "sepeda",
+        "C": "becak",
+        "D": "mobil"
+      },
+      "kunci": "D",
+      "pembahasan": "Mo-bil beroda empat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s1-pg16",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Kata \"ma-du\" terdiri dari huruf-huruf ....",
+      "pilihan": {
+        "A": "m - a - d - u",
+        "B": "m - u - d - a",
+        "C": "n - a - d - u",
+        "D": "m - a - d - i"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan hurufnya m, a, d, u.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s1-pg17",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Bagian tubuh untuk melihat yang diawali \"ma-\" adalah ....",
+      "pilihan": {
+        "A": "kaki",
+        "B": "mata",
+        "C": "telinga",
+        "D": "hidung"
+      },
+      "kunci": "B",
+      "pembahasan": "Mata dipakai untuk melihat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s1-pg18",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Bagian tubuh untuk berbicara dan makan diawali \"mu-\" adalah ....",
+      "pilihan": {
+        "A": "tangan",
+        "B": "mulut",
+        "C": "dagu",
+        "D": "pipi"
+      },
+      "kunci": "B",
+      "pembahasan": "Mulut diawali suku kata mu-.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b5-s1-pg19",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Huruf konsonan pada suku kata \"mi\" adalah ....",
+      "pilihan": {
+        "A": "a",
+        "B": "m",
+        "C": "u",
+        "D": "i"
+      },
+      "kunci": "B",
+      "pembahasan": "m adalah konsonan, sedangkan i adalah vokal.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b5-s1-pg20",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Ayah mencuci ... di depan rumah. (diawali mo-) ....",
+      "pilihan": {
+        "A": "sepatu",
+        "B": "baju",
+        "C": "piring",
+        "D": "motor"
+      },
+      "kunci": "D",
+      "pembahasan": "Motor diawali suku kata mo-.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b5-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Suku Kata m- dan Tanda Titik (.)",
+      "soal": "Tuliskan kembali pengertian tentang \"Suku Kata m- dan Tanda Titik (.)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Suku kata m- adalah gabungan huruf m dengan huruf vokal a, i, u, e, o (ma, mi, mu, me, mo). Tanda titik (.) dipakai di akhir kalimat berita.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Suku Kata m- dan Tanda Titik (.)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Suku Kata m- dan Tanda Titik (.)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) ma: mata, makan, mangga, mama. 2) mi: minum, Mimi, minyak.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Suku Kata m- dan Tanda Titik (.)\"!",
+      "skor": 12,
+      "kunci": "1) Suku kata m- ada 5: ma, mi, mu, me, mo. 2) Huruf vokal ada 5: a, i, u, e, o.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Suku kata\"!",
+      "skor": 8,
+      "kunci": "Suku kata artinya penggalan bunyi dalam satu kata.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Tanda titik (.)\"!",
+      "skor": 8,
+      "kunci": "Tanda titik (.) artinya tanda berhenti di akhir kalimat berita.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Huruf kapital\"!",
+      "skor": 10,
+      "kunci": "Maya tinggal di Porong.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Tanda titik (\"!",
+      "skor": 10,
+      "kunci": "Tanda titik (.) diletakkan di akhir kalimat berita.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b5-s1-ur08",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Lengkapi dengan jawaban singkat: Gabungan huruf m dan a dibaca ____",
+      "skor": 8,
+      "kunci": "ma",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b5-s1-ur09",
+      "indikator": "Peserta didik dapat membaca suku kata ma, mi, mu, me, mo dan memakai tanda titik di akhir kalimat berita.",
+      "soal": "Jawablah dengan singkat dan jelas: Kata yang diawali suku kata \"mi-\" adalah ____",
+      "skor": 10,
+      "kunci": "minum",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b5-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Suku Kata m- dan Tanda Titik (.)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Contoh kalimat: Mimi makan mangga dari Pasar Porong.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

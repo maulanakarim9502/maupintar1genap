@@ -1,0 +1,547 @@
+{
+  "id": "seni-bab5-sub2",
+  "mapelId": "seni",
+  "mapel": "Seni Budaya (Seni Rupa)",
+  "babNo": 5,
+  "babJudul": "Membuat Model Bangunan",
+  "subBabNo": 2,
+  "subBabJudul": "Merakit Bangunan dari Kardus Bekas",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menciptakan: Mengenal bentuk geometris 3 dimensi dan merakit model bangunan sederhana dari bahan bekas di sekitar."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas I (Dewi Miranti Amri & Rizki Raindriati)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 11–12 (Model Bangunan & Tata Kota), Semester Genap",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Daur ulang",
+      "arti": "Mengolah barang bekas jadi berguna lagi",
+      "contohKalimat": "Kardus bekas didaur ulang jadi mainan rumah."
+    },
+    {
+      "istilah": "Maket",
+      "arti": "Model tiruan bangunan berukuran kecil",
+      "contohKalimat": "Kami membuat maket sekolah kelas 1."
+    },
+    {
+      "istilah": "Perekat",
+      "arti": "Bahan untuk menempel (lem, selotip)",
+      "contohKalimat": "Gunakan lem kertas untuk menempel jendela."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kardus bekas apa yang ada di rumahmu?",
+    "Bagaimana cara aman memakai gunting saat prakarya?"
+  ],
+  "pengertian": "Merakit model bangunan (maket) adalah menyusun dan menempelkan kotak-kotak bekas seperti kardus susu, odol, dan tisu menjadi bentuk rumah, sekolah, atau gedung kecil.",
+  "contoh": [
+    "Kardus susu UHT kecil jadi badan rumah.",
+    "Karton dilipat dua jadi atap segitiga.",
+    "Gulungan tisu jadi menara masjid atau pohon.",
+    "Dihias dengan kertas origami untuk pintu dan jendela."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+        "Ayo pikirkan sejenak: Kardus bekas apa yang ada di rumahmu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Merakit Bangunan dari Kardus Bekas! Merakit model bangunan (maket) adalah menyusun dan menempelkan kotak-kotak bekas seperti kardus susu, odol, dan tisu menjadi bentuk rumah, sekolah, atau gedung kecil.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Kardus susu UHT kecil jadi badan rumah.",
+        "Karton dilipat dua jadi atap segitiga.",
+        "Gulungan tisu jadi menara masjid atau pohon.",
+        "Dihias dengan kertas origami untuk pintu dan jendela."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Alat dan Bahan Prakarya Bangunan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Seni Rupa sub bab Merakit Bangunan dari Kardus Bekas. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Alat dan Bahan Prakarya Bangunan",
+        "headers": [
+          "Bahan Bekas",
+          "Alat Bantu"
+        ],
+        "rows": [
+          [
+            "Kardus obat / pasta gigi / susu",
+            "Gunting tumpul khusus anak"
+          ],
+          [
+            "Gulungan tisu, tutup botol",
+            "Lem kertas / lem kayu putih / selotip"
+          ],
+          [
+            "Kertas warna (origami) / koran",
+            "Pensil, penggaris, krayon/spidol"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Merakit Bangunan dari Kardus Bekas\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Merakit bangunan memakai bahan bekas termasuk kegiatan daur ulang.",
+    "Alat pemotong kertas untuk anak kelas 1 adalah gunting berujung tumpul.",
+    "Bahan perekat: lem kertas, lem putih (PVAc), dan selotip.",
+    "Saat menggunting harus hati-hati, duduk tenang, dan tidak bercanda.",
+    "Setelah selesai prakarya, bersihkan potongan kertas ke tempat sampah."
+  ],
+  "tahukahKamu": "Banyak miniatur Candi Pari dibuat siswa sekolah dasar di Sidoarjo memakai kardus bekas dan kertas warna cokelat bata!",
+  "rangkuman": [
+    "Merakit model bangunan (maket) adalah menyusun dan menempelkan kotak-kotak bekas seperti kardus susu, odol, dan tisu menjadi bentuk rumah, sekolah, atau gedung kecil.",
+    "Merakit bangunan memakai bahan bekas termasuk kegiatan daur ulang.",
+    "Alat pemotong kertas untuk anak kelas 1 adalah gunting berujung tumpul.",
+    "Bahan perekat: lem kertas, lem putih (PVAc), dan selotip."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_seni_rupa_kolase_1796984346270.jpg",
+      "caption": "Siswa berkreasi membuat model bangunan kardus, kolase daun, dan warna primer (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Merakit Bangunan dari Kardus Bekas untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, neat colorful cardboard house model craft with glue and safety scissors, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 5, tentang Merakit Bangunan dari Kardus Bekas. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/seni/bab-5-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "seni-b5-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Tiruan bangunan dalam ukuran kecil disebut ....",
+      "pilihan": {
+        "A": "maket (model bangunan)",
+        "B": "puisi",
+        "C": "lagu",
+        "D": "resep"
+      },
+      "kunci": "A",
+      "pembahasan": "Maket membantu melihat bentuk bangunan secara 3D.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Mengolah kardus bekas menjadi mainan rumah disebut ....",
+      "pilihan": {
+        "A": "pembakaran",
+        "B": "pemborosan",
+        "C": "daur ulang",
+        "D": "pencemaran"
+      },
+      "kunci": "C",
+      "pembahasan": "Daur ulang mengurangi timbunan sampah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Alat yang dipakai untuk memotong kertas adalah ....",
+      "pilihan": {
+        "A": "sendok",
+        "B": "gunting",
+        "C": "penghapus",
+        "D": "lem"
+      },
+      "kunci": "B",
+      "pembahasan": "Gunakan gunting berujung tumpul agar aman bagi anak.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Untuk anak kelas 1, ujung gunting yang aman berbentuk ....",
+      "pilihan": {
+        "A": "bergerigi tajam",
+        "B": "tumpul (membulat)",
+        "C": "seperti jarum",
+        "D": "sangat runcing"
+      },
+      "kunci": "B",
+      "pembahasan": "Gunting tumpul mengurangi risiko tertusuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Bahan yang digunakan untuk menempel kertas ke kardus adalah ....",
+      "pilihan": {
+        "A": "lem atau selotip",
+        "B": "kapur",
+        "C": "pasir",
+        "D": "air putih"
+      },
+      "kunci": "A",
+      "pembahasan": "Lem dan selotip adalah bahan perekat.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Jika ingin membuat atap rumah berbentuk miring, kertas karton cukup ....",
+      "pilihan": {
+        "A": "dicelup air",
+        "B": "dilipat menjadi dua",
+        "C": "dirobek kecil-kecil",
+        "D": "diremas bulat"
+      },
+      "kunci": "B",
+      "pembahasan": "Lipatan dua membentuk atap prisma segitiga.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Saat menyerahkan gunting kepada teman, bagian yang diarahkan ke teman adalah ....",
+      "pilihan": {
+        "A": "gagang (pegangan) gunting",
+        "B": "terbuka lebar",
+        "C": "dilempar saja",
+        "D": "ujung pisau gunting"
+      },
+      "kunci": "A",
+      "pembahasan": "Pegang ujung tertutup dan berikan gagangnya agar aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Untuk membuat dinding rumah tampak ceria, kardus dapat dihias dengan ....",
+      "pilihan": {
+        "A": "sampah basah",
+        "B": "lumpur kotor",
+        "C": "sisa nasi",
+        "D": "kertas warna atau dicat/diwarnai"
+      },
+      "kunci": "D",
+      "pembahasan": "Kertas origami dan cat warna membuat karya indah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Bentuk potongan kertas untuk jendela rumah biasanya ....",
+      "pilihan": {
+        "A": "bintang 10",
+        "B": "persegi atau persegi panjang",
+        "C": "tidak berbentuk",
+        "D": "garis tipis saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Jendela umumnya berbentuk kotak segi empat.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Agar potongan kardus bekas tidak berserakan setelah prakarya, kita ....",
+      "pilihan": {
+        "A": "memasukkan ke laci",
+        "B": "membuang sisa kertas ke tempat sampah",
+        "C": "meninggalkan di bawah meja",
+        "D": "meniup ke meja teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Merapikan alat melatih disiplin dan kebersihan.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Jika kardus terlalu tebal dan keras dipotong, kita sebaiknya ....",
+      "pilihan": {
+        "A": "memakai pisau dapur besar",
+        "B": "menggigit kardus",
+        "C": "meminta bantuan guru atau orang tua",
+        "D": "menangis"
+      },
+      "kunci": "C",
+      "pembahasan": "Pemotong tajam (cutter) hanya boleh dipakai orang dewasa.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Tutup botol plastik bekas pada maket kota bisa dimanfaatkan sebagai ....",
+      "pilihan": {
+        "A": "kaca jendela datar",
+        "B": "atap panjang",
+        "C": "roda mobil atau lampu taman",
+        "D": "lem"
+      },
+      "kunci": "C",
+      "pembahasan": "Tutup botol berbentuk bulat kecil cocok jadi roda.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b5-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Untuk membuat garis lurus sebelum menggunting kertas, gunakan ....",
+      "pilihan": {
+        "A": "pensil dan penggaris",
+        "B": "jari kaki",
+        "C": "penghapus",
+        "D": "krayon tumpul tanpa alat"
+      },
+      "kunci": "A",
+      "pembahasan": "Penggaris menghasilkan garis potongan yang rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b5-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Jika ingin membuat model Candi Pari, warna cat yang paling cocok adalah ....",
+      "pilihan": {
+        "A": "biru neon",
+        "B": "ungu muda",
+        "C": "hijau tua",
+        "D": "merah bata / cokelat kemerahan"
+      },
+      "kunci": "D",
+      "pembahasan": "Candi Pari di Porong terbuat dari batu bata merah.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b5-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Urutan langkah membuat model rumah: (1) hias jendela (2) siapkan kardus (3) tempel atap ....",
+      "pilihan": {
+        "A": "1 - 3 - 2",
+        "B": "1 - 2 - 3",
+        "C": "2 - 3 - 1",
+        "D": "3 - 2 - 1"
+      },
+      "kunci": "C",
+      "pembahasan": "Siapkan bahan, rakit atap, lalu hias detailnya.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b5-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Tangan yang lengket terkena lem setelah berkarya dibersihkan dengan ....",
+      "pilihan": {
+        "A": "mencuci tangan memakai air dan sabun",
+        "B": "mengelap ke baju teman",
+        "C": "dibiarkan saja",
+        "D": "mengelap ke rambut"
+      },
+      "kunci": "A",
+      "pembahasan": "Sabun membersihkan sisa lem dengan cepat.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b5-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Berapa maksimal orang dewasa yang boleh memakai cutter tajam di kelas?",
+      "pilihan": {
+        "A": "adik TK",
+        "B": "semua anak kelas 1",
+        "C": "sambil berlari",
+        "D": "hanya guru/orang dewasa"
+      },
+      "kunci": "D",
+      "pembahasan": "Cutter sangat tajam dan berbahaya bagi anak usia 6–7 tahun.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b5-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Agar maket rumah bisa berdiri kokoh, bagian dasar (alas) bisa memakai ....",
+      "pilihan": {
+        "A": "kertas tisu tipis",
+        "B": "air",
+        "C": "karton tebal rata",
+        "D": "plastik kresek"
+      },
+      "kunci": "C",
+      "pembahasan": "Alas karton tebal menyangga seluruh model bangunan.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b5-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Memuji karya teman yang bagus adalah sikap ....",
+      "pilihan": {
+        "A": "mengejek",
+        "B": "iri hati",
+        "C": "sombong",
+        "D": "menghargai karya orang lain"
+      },
+      "kunci": "D",
+      "pembahasan": "Apresiasi membuat teman semangat berkarya.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-b5-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Salah satu contoh bahan bekas berbentuk kotak kecil di rumah adalah ....",
+      "pilihan": {
+        "A": "kulit pisang",
+        "B": "air hujan",
+        "C": "daun basah",
+        "D": "kotak pasta gigi"
+      },
+      "kunci": "D",
+      "pembahasan": "Kotak pasta gigi bersih dan mudah dirakit.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-b5-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Merakit Bangunan dari Kardus Bekas",
+      "soal": "Tuliskan kembali pengertian tentang \"Merakit Bangunan dari Kardus Bekas\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Merakit model bangunan (maket) adalah menyusun dan menempelkan kotak-kotak bekas seperti kardus susu, odol, dan tisu menjadi bentuk rumah, sekolah, atau gedung kecil.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Merakit Bangunan dari Kardus Bekas",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Merakit Bangunan dari Kardus Bekas\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Kardus susu UHT kecil jadi badan rumah. 2) Karton dilipat dua jadi atap segitiga.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Merakit Bangunan dari Kardus Bekas\"!",
+      "skor": 12,
+      "kunci": "1) Merakit bangunan memakai bahan bekas termasuk kegiatan daur ulang. 2) Alat pemotong kertas untuk anak kelas 1 adalah gunting berujung tumpul.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Daur ulang\"!",
+      "skor": 8,
+      "kunci": "Daur ulang artinya mengolah barang bekas jadi berguna lagi.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Maket\"!",
+      "skor": 8,
+      "kunci": "Maket artinya model tiruan bangunan berukuran kecil.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Perekat\"!",
+      "skor": 10,
+      "kunci": "Gunakan lem kertas untuk menempel jendela.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Bahan perekat\"!",
+      "skor": 10,
+      "kunci": "Bahan perekat: lem kertas, lem putih (PVAc), dan selotip.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b5-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Lengkapi dengan jawaban singkat: Tiruan bangunan dalam ukuran kecil disebut ____",
+      "skor": 8,
+      "kunci": "maket (model bangunan)",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b5-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan alat, bahan, dan langkah aman membuat maket bangunan dari kardus bekas.",
+      "soal": "Jawablah dengan singkat dan jelas: Untuk anak kelas 1, ujung gunting yang aman berbentuk ____",
+      "skor": 10,
+      "kunci": "tumpul (membulat)",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b5-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Merakit Bangunan dari Kardus Bekas\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Dihias dengan kertas origami untuk pintu dan jendela.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

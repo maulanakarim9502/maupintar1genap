@@ -1,0 +1,547 @@
+{
+  "id": "pai-bab7-sub1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 7,
+  "babJudul": "Kasih Sayang Terhadap Sesama",
+  "subBabNo": 1,
+  "subBabJudul": "Ar-Rahman dan Ar-Rahim",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Akidah: Mengenal Asmaulhusna Ar-Rahman dan Ar-Rahim serta meneladani kasih sayang Nabi Muhammad saw."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 97–112",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Asmaulhusna",
+      "arti": "Nama-nama Allah yang baik dan indah",
+      "contohKalimat": "Jumlah Asmaulhusna ada 99."
+    },
+    {
+      "istilah": "Ar-Rahman",
+      "arti": "Allah Maha Pengasih",
+      "contohKalimat": "Allah mengasihi semua makhluk di dunia."
+    },
+    {
+      "istilah": "Ar-Rahim",
+      "arti": "Allah Maha Penyayang",
+      "contohKalimat": "Allah menyayangi orang yang beriman."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa yang menciptakan matahari, air sungai, dan tubuh kita?",
+    "Bagaimana cara kita menyayangi teman dan hewan di rumah?"
+  ],
+  "pengertian": "Asmaulhusna adalah nama-nama Allah yang baik dan indah. Ar-Rahman artinya Maha Pengasih, sedangkan Ar-Rahim artinya Maha Penyayang.",
+  "contoh": [
+    "Allah memberi sinar matahari dan udara gratis untuk semua orang (Ar-Rahman).",
+    "Allah menumbuhkan padi dan ikan bandeng di tambak Sidoarjo sebagai rezeki.",
+    "Allah menyayangi anak yang rajin salat, jujur, dan patuh (Ar-Rahim).",
+    "Kita meneladani dengan menyayangi kucing, tanaman, dan teman di sekolah."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+        "Ayo pikirkan sejenak: Siapa yang menciptakan matahari, air sungai, dan tubuh kita? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Ar-Rahman dan Ar-Rahim! Asmaulhusna adalah nama-nama Allah yang baik dan indah. Ar-Rahman artinya Maha Pengasih, sedangkan Ar-Rahim artinya Maha Penyayang.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Allah memberi sinar matahari dan udara gratis untuk semua orang (Ar-Rahman).",
+        "Allah menumbuhkan padi dan ikan bandeng di tambak Sidoarjo sebagai rezeki.",
+        "Allah menyayangi anak yang rajin salat, jujur, dan patuh (Ar-Rahim).",
+        "Kita meneladani dengan menyayangi kucing, tanaman, dan teman di sekolah."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Perbedaan Ar-Rahman dan Ar-Rahim)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Ar-Rahman dan Ar-Rahim. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Perbedaan Ar-Rahman dan Ar-Rahim",
+        "headers": [
+          "Asmaulhusna",
+          "Arti",
+          "Untuk Siapa?"
+        ],
+        "rows": [
+          [
+            "Ar-Rahman",
+            "Maha Pengasih",
+            "Semua makhluk di dunia (manusia, hewan, tumbuhan)"
+          ],
+          [
+            "Ar-Rahim",
+            "Maha Penyayang",
+            "Khusus bagi hamba yang beriman di dunia dan akhirat"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Ar-Rahman dan Ar-Rahim\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Asmaulhusna artinya nama-nama Allah yang baik.",
+    "Jumlah Asmaulhusna seluruhnya ada 99 nama.",
+    "Ar-Rahman artinya Allah Maha Pengasih.",
+    "Ar-Rahim artinya Allah Maha Penyayang.",
+    "Ar-Rahman dan Ar-Rahim ada di dalam bacaan basmalah.",
+    "Kita harus saling menyayangi sesama makhluk Allah."
+  ],
+  "tahukahKamu": "Setiap kali membaca \"Bismillahirrahmanirrahim\", kita sudah menyebut dua Asmaulhusna sekaligus: Ar-Rahman dan Ar-Rahim!",
+  "rangkuman": [
+    "Asmaulhusna adalah nama-nama Allah yang baik dan indah. Ar-Rahman artinya Maha Pengasih, sedangkan Ar-Rahim artinya Maha Penyayang.",
+    "Asmaulhusna artinya nama-nama Allah yang baik.",
+    "Jumlah Asmaulhusna seluruhnya ada 99 nama.",
+    "Ar-Rahman artinya Allah Maha Pengasih."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Alam Sidoarjo yang subur adalah tanda kasih sayang Allah kepada semua makhluk (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Ar-Rahman dan Ar-Rahim untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, sunny green East Java nature with calm river and pond fish, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 7, tentang Ar-Rahman dan Ar-Rahim. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-7-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b7-s1-pg01",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Asmaulhusna artinya nama-nama Allah yang ....",
+      "pilihan": {
+        "A": "baik dan indah",
+        "B": "rahasia",
+        "C": "panjang saja",
+        "D": "sulit dibaca"
+      },
+      "kunci": "A",
+      "pembahasan": "Asmaulhusna adalah nama-nama Allah Swt. yang baik dan indah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg02",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Jumlah Asmaulhusna ada ....",
+      "pilihan": {
+        "A": "25",
+        "B": "50",
+        "C": "99",
+        "D": "10"
+      },
+      "kunci": "C",
+      "pembahasan": "Allah memiliki 99 Asmaulhusna.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg03",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Ar-Rahman artinya Allah Maha ....",
+      "pilihan": {
+        "A": "Besar",
+        "B": "Mendengar",
+        "C": "Pengasih",
+        "D": "Melihat"
+      },
+      "kunci": "C",
+      "pembahasan": "Ar-Rahman berarti Maha Pengasih kepada seluruh makhluk.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg04",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Ar-Rahim artinya Allah Maha ....",
+      "pilihan": {
+        "A": "Kuat",
+        "B": "Adil",
+        "C": "Kaya",
+        "D": "Penyayang"
+      },
+      "kunci": "D",
+      "pembahasan": "Ar-Rahim berarti Maha Penyayang kepada orang beriman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg05",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Bacaan basmalah menyebut Asmaulhusna Ar-Rahman dan ....",
+      "pilihan": {
+        "A": "Al-Malik",
+        "B": "Ar-Rahim",
+        "C": "As-Salam",
+        "D": "Al-Quddus"
+      },
+      "kunci": "B",
+      "pembahasan": "Bismillahir-rahmani-r-rahim mengandung Ar-Rahman dan Ar-Rahim.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg06",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Allah memberi udara untuk bernapas kepada ....",
+      "pilihan": {
+        "A": "anak besar saja",
+        "B": "orang kaya saja",
+        "C": "semua makhluk hidup",
+        "D": "guru saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Sifat Ar-Rahman meliputi seluruh makhluk di dunia.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg07",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Contoh meneladani sifat kasih sayang kepada teman adalah ....",
+      "pilihan": {
+        "A": "memukul teman",
+        "B": "membantu teman yang jatuh",
+        "C": "merebut mainan",
+        "D": "mengejek teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Menolong teman yang kesusahan adalah wujud kasih sayang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg08",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Cara menyayangi tanaman di halaman sekolah adalah ....",
+      "pilihan": {
+        "A": "membuang sampah di pot",
+        "B": "mencabut daunnya",
+        "C": "menginjak bunganya",
+        "D": "menyiramnya teratur"
+      },
+      "kunci": "D",
+      "pembahasan": "Menyiram tanaman membuat tanaman tumbuh subur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg09",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Cara menyayangi hewan peliharaan seperti kucing adalah ....",
+      "pilihan": {
+        "A": "memberi makan dan minum",
+        "B": "melempar batu",
+        "C": "mengurung tanpa air",
+        "D": "menarik ekornya"
+      },
+      "kunci": "A",
+      "pembahasan": "Hewan juga makhluk Allah yang harus disayangi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg10",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Rasa syukur atas nikmat Allah diucapkan dengan ....",
+      "pilihan": {
+        "A": "Innalillahi",
+        "B": "Alhamdulillah",
+        "C": "Astaghfirullah",
+        "D": "Permisi"
+      },
+      "kunci": "B",
+      "pembahasan": "Alhamdulillah artinya segala puji bagi Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg11",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Pak Tani di Sidoarjo memanen padi berkat rezeki dari ....",
+      "pilihan": {
+        "A": "awan saja",
+        "B": "batu besar",
+        "C": "Allah Swt.",
+        "D": "traktor saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Semua rezeki berasal dari kasih sayang Allah Swt.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg12",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Allah menyayangi orang yang beriman di dunia dan akhirat, itu bukti sifat ....",
+      "pilihan": {
+        "A": "Al-Khaliq",
+        "B": "Al-Bari",
+        "C": "Ar-Rahim",
+        "D": "Al-Aziz"
+      },
+      "kunci": "C",
+      "pembahasan": "Ar-Rahim adalah kasih sayang khusus Allah bagi orang beriman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b7-s1-pg13",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Melihat adik menangis, sikap kita sebaiknya ....",
+      "pilihan": {
+        "A": "menghiburnya dengan lembut",
+        "B": "pergi menjauh",
+        "C": "ikut memarahi",
+        "D": "menertawakannya"
+      },
+      "kunci": "A",
+      "pembahasan": "Menghibur adik adalah bukti kasih sayang dalam keluarga.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s1-pg14",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Berbagi bekal kue dengan teman yang lupa membawa bekal adalah sikap ....",
+      "pilihan": {
+        "A": "tercela",
+        "B": "pelit",
+        "C": "sombong",
+        "D": "terpuji"
+      },
+      "kunci": "D",
+      "pembahasan": "Berbagi membuat teman senang dan disayang Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s1-pg15",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Air hujan yang turun menyuburkan sawah di Porong adalah bukti Allah Maha ....",
+      "pilihan": {
+        "A": "Pengasih",
+        "B": "Pelit",
+        "C": "Lupa",
+        "D": "Marah"
+      },
+      "kunci": "A",
+      "pembahasan": "Hujan adalah rahmat dari Allah Ar-Rahman.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s1-pg16",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Agar disayang Allah, kita harus rajin ....",
+      "pilihan": {
+        "A": "bermalas-malasan",
+        "B": "beribadah dan berbuat baik",
+        "C": "berbohong",
+        "D": "melawan orang tua"
+      },
+      "kunci": "B",
+      "pembahasan": "Allah mencintai anak yang taat dan berakhlak baik.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s1-pg17",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Jika melihat sampah plastik di kolam ikan, kita sebaiknya ....",
+      "pilihan": {
+        "A": "membiarkannya",
+        "B": "mengambil dan membuangnya ke tempat sampah",
+        "C": "menambah sampah lagi",
+        "D": "melempar ke teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Menjaga kolam tetap bersih melindungi ikan-ikan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s1-pg18",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Kepada ayah dan ibu, kita menunjukkan kasih sayang dengan ....",
+      "pilihan": {
+        "A": "patuh dan berkata lembut",
+        "B": "berteriak",
+        "C": "membantah",
+        "D": "cemberut"
+      },
+      "kunci": "A",
+      "pembahasan": "Patuh kepada orang tua adalah bentuk kasih sayang anak saleh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b7-s1-pg19",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Tanda orang yang tidak punya kasih sayang adalah suka ....",
+      "pilihan": {
+        "A": "menolong tetangga",
+        "B": "menyapa guru",
+        "C": "tersenyum ramah",
+        "D": "menyakiti makhluk lain"
+      },
+      "kunci": "D",
+      "pembahasan": "Anak penyayang tidak pernah menyakiti makhluk lain.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b7-s1-pg20",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Lawan kata dari sikap penyayang adalah ....",
+      "pilihan": {
+        "A": "jujur",
+        "B": "sabar",
+        "C": "ramah",
+        "D": "kejam atau kasar"
+      },
+      "kunci": "D",
+      "pembahasan": "Orang penyayang bersikap lembut, bukan kasar.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b7-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Ar-Rahman dan Ar-Rahim",
+      "soal": "Tuliskan kembali pengertian tentang \"Ar-Rahman dan Ar-Rahim\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Asmaulhusna adalah nama-nama Allah yang baik dan indah. Ar-Rahman artinya Maha Pengasih, sedangkan Ar-Rahim artinya Maha Penyayang.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Ar-Rahman dan Ar-Rahim",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Ar-Rahman dan Ar-Rahim\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Allah memberi sinar matahari dan udara gratis untuk semua orang (Ar-Rahman). 2) Allah menumbuhkan padi dan ikan bandeng di tambak Sidoarjo sebagai rezeki.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Ar-Rahman dan Ar-Rahim\"!",
+      "skor": 12,
+      "kunci": "1) Asmaulhusna artinya nama-nama Allah yang baik. 2) Jumlah Asmaulhusna seluruhnya ada 99 nama.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Asmaulhusna\"!",
+      "skor": 8,
+      "kunci": "Asmaulhusna artinya nama-nama allah yang baik dan indah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Ar-Rahman\"!",
+      "skor": 8,
+      "kunci": "Ar-Rahman artinya allah maha pengasih.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Ar-Rahim\"!",
+      "skor": 10,
+      "kunci": "Allah menyayangi orang yang beriman.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Ar-Rahman artinya Allah Maha Pengasih\"!",
+      "skor": 10,
+      "kunci": "Ar-Rahman artinya Allah Maha Pengasih.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b7-s1-ur08",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Lengkapi dengan jawaban singkat: Asmaulhusna artinya nama-nama Allah yang ____",
+      "skor": 8,
+      "kunci": "baik dan indah",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b7-s1-ur09",
+      "indikator": "Peserta didik dapat menyebutkan arti Ar-Rahman dan Ar-Rahim beserta contoh kasih sayang Allah.",
+      "soal": "Jawablah dengan singkat dan jelas: Ar-Rahim artinya Allah Maha ____",
+      "skor": 10,
+      "kunci": "Penyayang",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b7-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Ar-Rahman dan Ar-Rahim\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Kita meneladani dengan menyayangi kucing, tanaman, dan teman di sekolah.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

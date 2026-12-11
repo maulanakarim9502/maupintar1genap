@@ -1,0 +1,562 @@
+{
+  "id": "pai-bab6-sub2",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 6,
+  "babJudul": "Al-Qur’an Pedoman Hidupku",
+  "subBabNo": 2,
+  "subBabJudul": "Surah Al-Ikhlas",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Al-Qur’an Hadis: Mengenal huruf hijaiah, harakat sederhana (fathah, kasrah, damah), serta melafalkan Surah Al-Ikhlas dengan benar."
+  ],
+  "atp": [
+    "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 81–96",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Al-Ikhlas",
+      "arti": "Memurnikan keesaan Allah",
+      "contohKalimat": "Surah Al-Ikhlas terdiri dari 4 ayat."
+    },
+    {
+      "istilah": "Ahad",
+      "arti": "Esa atau satu",
+      "contohKalimat": "Allah itu Ahad, tidak ada sekutu bagi-Nya."
+    },
+    {
+      "istilah": "As-Samad",
+      "arti": "Tempat bergantung segala sesuatu",
+      "contohKalimat": "Kita hanya memohon kepada Allah."
+    },
+    {
+      "istilah": "Makkiyah",
+      "arti": "Surah yang turun di Kota Makkah",
+      "contohKalimat": "Surah Al-Ikhlas termasuk surah Makkiyah."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa yang sudah hafal Surah Al-Ikhlas?",
+    "Ada berapa ayat dalam Surah Al-Ikhlas?"
+  ],
+  "pengertian": "Surah Al-Ikhlas adalah surah ke-112 dalam Al-Qur’an. Surah ini mengajarkan bahwa Allah Swt. Maha Esa (hanya satu).",
+  "contoh": [
+    "Ayat 1: Qul huwallahu ahad (Katakanlah: Dialah Allah, Yang Maha Esa).",
+    "Membaca Surah Al-Ikhlas saat salat fardu di rumah atau musala.",
+    "Berdoa dan memohon pertolongan hanya kepada Allah Swt.",
+    "Ali dan keluarganya di Sidoarjo mengulang hafalan Al-Ikhlas setelah Magrib."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+        "Ayo pikirkan sejenak: Siapa yang sudah hafal Surah Al-Ikhlas? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Surah Al-Ikhlas! Surah Al-Ikhlas adalah surah ke-112 dalam Al-Qur’an. Surah ini mengajarkan bahwa Allah Swt. Maha Esa (hanya satu).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Ayat 1: Qul huwallahu ahad (Katakanlah: Dialah Allah, Yang Maha Esa).",
+        "Membaca Surah Al-Ikhlas saat salat fardu di rumah atau musala.",
+        "Berdoa dan memohon pertolongan hanya kepada Allah Swt.",
+        "Ali dan keluarganya di Sidoarjo mengulang hafalan Al-Ikhlas setelah Magrib."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Urutan Ayat Surah Al-Ikhlas)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Surah Al-Ikhlas. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Urutan Ayat Surah Al-Ikhlas",
+        "headers": [
+          "Ayat",
+          "Lafal Latin",
+          "Arti Sederhana"
+        ],
+        "rows": [
+          [
+            "1",
+            "Qul huwallahu ahad",
+            "Katakanlah: Dialah Allah Yang Maha Esa"
+          ],
+          [
+            "2",
+            "Allahus-samad",
+            "Allah tempat meminta segala sesuatu"
+          ],
+          [
+            "3",
+            "Lam yalid wa lam yulad",
+            "Allah tidak beranak dan tidak diperanakkan"
+          ],
+          [
+            "4",
+            "Wa lam yakul lahu kufuwan ahad",
+            "Tidak ada sesuatu yang setara dengan Dia"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Surah Al-Ikhlas\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Surah Al-Ikhlas terdiri dari 4 ayat.",
+    "Surah Al-Ikhlas diturunkan di Kota Makkah (Makkiyah).",
+    "Al-Ikhlas artinya memurnikan keesaan Allah.",
+    "Ayat pertama berbunyi: Qul huwallahu ahad.",
+    "Allah Swt. Maha Esa, artinya hanya satu.",
+    "Kita hanya menyembah dan berdoa kepada Allah Swt."
+  ],
+  "tahukahKamu": "Meskipun pendek, membaca Surah Al-Ikhlas memiliki pahala yang sangat besar bagi umat Islam.",
+  "rangkuman": [
+    "Surah Al-Ikhlas adalah surah ke-112 dalam Al-Qur’an. Surah ini mengajarkan bahwa Allah Swt. Maha Esa (hanya satu).",
+    "Surah Al-Ikhlas terdiri dari 4 ayat.",
+    "Surah Al-Ikhlas diturunkan di Kota Makkah (Makkiyah).",
+    "Al-Ikhlas artinya memurnikan keesaan Allah."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_masjid_wudu_1796681935034.jpg",
+      "caption": "Suasana tenang masjid untuk menghafal Surah Al-Ikhlas bersama teman (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Surah Al-Ikhlas untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, serene small bright mosque garden in morning light, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 6, tentang Surah Al-Ikhlas. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-6-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b6-s2-pg01",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Surah Al-Ikhlas terdiri dari ... ayat ....",
+      "pilihan": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "kunci": "B",
+      "pembahasan": "Surah Al-Ikhlas memiliki 4 ayat pendek.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg02",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Surah Al-Ikhlas diturunkan di Kota ....",
+      "pilihan": {
+        "A": "Surabaya",
+        "B": "Madinah",
+        "C": "Makkah",
+        "D": "Kairo"
+      },
+      "kunci": "C",
+      "pembahasan": "Surah Al-Ikhlas termasuk golongan surah Makkiyah karena turun di Makkah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg03",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Surah yang turun di Makkah disebut surah ....",
+      "pilihan": {
+        "A": "Makkiyah",
+        "B": "Alamiyah",
+        "C": "Hijriah",
+        "D": "Madaniyah"
+      },
+      "kunci": "A",
+      "pembahasan": "Makkiyah adalah surah yang turun sebelum hijrah di Makkah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg04",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Pesan utama Surah Al-Ikhlas adalah Allah Maha ....",
+      "pilihan": {
+        "A": "Lemah",
+        "B": "Esa",
+        "C": "Lupa",
+        "D": "Kecil"
+      },
+      "kunci": "B",
+      "pembahasan": "Surah Al-Ikhlas menegaskan bahwa Allah Maha Esa (satu).",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg05",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Arti kata \"Ahad\" adalah ....",
+      "pilihan": {
+        "A": "Kosong",
+        "B": "Banyak",
+        "C": "Dua",
+        "D": "Satu atau Esa"
+      },
+      "kunci": "D",
+      "pembahasan": "Ahad berarti Maha Esa, tidak ada tuhan selain Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg06",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Bunyi ayat pertama Surah Al-Ikhlas adalah ....",
+      "pilihan": {
+        "A": "Lam yalid",
+        "B": "Qul huwallahu ahad",
+        "C": "Alhamdulillah",
+        "D": "Allahus-samad"
+      },
+      "kunci": "B",
+      "pembahasan": "Ayat 1 berbunyi Qul huwallahu ahad.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg07",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Bunyi ayat kedua Surah Al-Ikhlas adalah ....",
+      "pilihan": {
+        "A": "Allahus-samad",
+        "B": "Maliki yaumiddin",
+        "C": "Lam yalid wa lam yulad",
+        "D": "Qul huwallahu ahad"
+      },
+      "kunci": "A",
+      "pembahasan": "Ayat 2 berbunyi Allahus-samad.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg08",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Allahus-samad artinya Allah tempat ....",
+      "pilihan": {
+        "A": "berbelanja",
+        "B": "bermain bola",
+        "C": "tidur siang",
+        "D": "meminta segala sesuatu"
+      },
+      "kunci": "D",
+      "pembahasan": "Hanya kepada Allah semua makhluk bergantung dan meminta.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg09",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Lanjutan dari \"Lam yalid wa lam ...\" adalah ....",
+      "pilihan": {
+        "A": "ahad",
+        "B": "kufuwan",
+        "C": "yulad",
+        "D": "samad"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayat 3 lengkapnya: Lam yalid wa lam yulad.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg10",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Ayat keempat Surah Al-Ikhlas berakhir dengan kata ....",
+      "pilihan": {
+        "A": "ahad",
+        "B": "akbar",
+        "C": "samad",
+        "D": "yulad"
+      },
+      "kunci": "A",
+      "pembahasan": "Wa lam yakul lahu kufuwan ahad.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg11",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Allah tidak beranak dan tidak ....",
+      "pilihan": {
+        "A": "melihat",
+        "B": "mendengar",
+        "C": "diperanakkan",
+        "D": "mencipta"
+      },
+      "kunci": "C",
+      "pembahasan": "Itulah arti ayat ke-3 Surah Al-Ikhlas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg12",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Kita boleh menyembah selain Allah? Jawabannya ....",
+      "pilihan": {
+        "A": "jika mau",
+        "B": "tidak boleh",
+        "C": "kadang-kadang",
+        "D": "boleh saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Umat Islam hanya menyembah Allah Swt. saja.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b6-s2-pg13",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Surah Al-Ikhlas adalah surah ke-... di Al-Qur’an ....",
+      "pilihan": {
+        "A": "10",
+        "B": "50",
+        "C": "1",
+        "D": "112"
+      },
+      "kunci": "D",
+      "pembahasan": "Surah Al-Ikhlas terletak di urutan ke-112 (Juz 30).",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b6-s2-pg14",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Jika menginginkan nilai bagus, selain belajar kita ....",
+      "pilihan": {
+        "A": "marah-marah",
+        "B": "meminta pohon",
+        "C": "berdoa kepada Allah",
+        "D": "menyontek teman"
+      },
+      "kunci": "C",
+      "pembahasan": "Berusaha belajar dan berdoa kepada Allah adalah perilaku terpuji.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b6-s2-pg15",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Tidak ada makhluk yang ... dengan Allah ....",
+      "pilihan": {
+        "A": "meminta",
+        "B": "diciptakan",
+        "C": "setara atau sama",
+        "D": "tunduk"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayat ke-4 menegaskan tidak ada satu pun yang setara dengan Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b6-s2-pg16",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Surah Al-Ikhlas biasa dibaca saat salat setelah ....",
+      "pilihan": {
+        "A": "Surah Al-Fatihah",
+        "B": "salam",
+        "C": "duduk tasyahud",
+        "D": "azan"
+      },
+      "kunci": "A",
+      "pembahasan": "Setelah Al-Fatihah pada rakaat 1 dan 2 kita boleh membaca Al-Ikhlas.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b6-s2-pg17",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Al-Ikhlas artinya memurnikan ... Allah ....",
+      "pilihan": {
+        "A": "ukuran",
+        "B": "warna",
+        "C": "suara",
+        "D": "keesaan"
+      },
+      "kunci": "D",
+      "pembahasan": "Ikhlas berarti tulus dan memurnikan keesaan Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b6-s2-pg18",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Sebelum menghafal Surah Al-Ikhlas kita membaca ....",
+      "pilihan": {
+        "A": "hamdalah dulu",
+        "B": "bismillahirrahmanirrahim",
+        "C": "doa tidur",
+        "D": "salam pulang"
+      },
+      "kunci": "B",
+      "pembahasan": "Setiap membaca surah diawali dengan basmalah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b6-s2-pg19",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Agar cepat hafal Surah Al-Ikhlas, Dinda di Porong sebaiknya ....",
+      "pilihan": {
+        "A": "mengulang setiap hari",
+        "B": "malas mengaji",
+        "C": "menunda terus",
+        "D": "tidak pernah membuka buku"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengulang hafalan setiap hari membuat ingatan makin kuat.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b6-s2-pg20",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Urutan kata yang benar: (1) ahad (2) Qul (3) huwallahu ....",
+      "pilihan": {
+        "A": "1 - 2 - 3",
+        "B": "2 - 1 - 3",
+        "C": "3 - 2 - 1",
+        "D": "2 - 3 - 1"
+      },
+      "kunci": "D",
+      "pembahasan": "Susunan ayat 1 yang benar adalah Qul huwallahu ahad.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b6-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Surah Al-Ikhlas",
+      "soal": "Tuliskan kembali pengertian tentang \"Surah Al-Ikhlas\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Surah Al-Ikhlas adalah surah ke-112 dalam Al-Qur’an. Surah ini mengajarkan bahwa Allah Swt. Maha Esa (hanya satu).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Surah Al-Ikhlas",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Surah Al-Ikhlas\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Ayat 1: Qul huwallahu ahad (Katakanlah: Dialah Allah, Yang Maha Esa). 2) Membaca Surah Al-Ikhlas saat salat fardu di rumah atau musala.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Surah Al-Ikhlas\"!",
+      "skor": 12,
+      "kunci": "1) Surah Al-Ikhlas terdiri dari 4 ayat. 2) Surah Al-Ikhlas diturunkan di Kota Makkah (Makkiyah).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Al-Ikhlas\"!",
+      "skor": 8,
+      "kunci": "Al-Ikhlas artinya memurnikan keesaan allah.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Ahad\"!",
+      "skor": 8,
+      "kunci": "Ahad artinya esa atau satu.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"As-Samad\"!",
+      "skor": 10,
+      "kunci": "Kita hanya memohon kepada Allah.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Al-Ikhlas artinya memurnikan keesaan Allah\"!",
+      "skor": 10,
+      "kunci": "Al-Ikhlas artinya memurnikan keesaan Allah.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b6-s2-ur08",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Lengkapi dengan jawaban singkat: Surah Al-Ikhlas terdiri dari ... ayat ____",
+      "skor": 8,
+      "kunci": "4",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b6-s2-ur09",
+      "indikator": "Peserta didik dapat melafalkan Surah Al-Ikhlas dan memahami arti keesaan Allah Swt.",
+      "soal": "Jawablah dengan singkat dan jelas: Pesan utama Surah Al-Ikhlas adalah Allah Maha ____",
+      "skor": 10,
+      "kunci": "Esa",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b6-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Surah Al-Ikhlas\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Ali dan keluarganya di Sidoarjo mengulang hafalan Al-Ikhlas setelah Magrib.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

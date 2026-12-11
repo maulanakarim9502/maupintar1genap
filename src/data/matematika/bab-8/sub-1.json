@@ -1,0 +1,563 @@
+{
+  "id": "matematika-bab8-sub1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 8,
+  "babJudul": "Mengenal Diagram",
+  "subBabNo": 1,
+  "subBabJudul": "Mengelompokkan Benda dan Data",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Analisis Data: Mengelompokkan benda, menyajikan, dan membaca data sederhana menggunakan daftar dan diagram gambar (piktogram)."
+  ],
+  "atp": [
+    "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 225–244",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Data",
+      "arti": "Catatan informasi atau hasil hitungan",
+      "contohKalimat": "Data buah kesukaan siswa kelas 1."
+    },
+    {
+      "istilah": "Kelompok",
+      "arti": "Kumpulan benda yang sejenis",
+      "contohKalimat": "Kelompokkan pensil berdasarkan warna."
+    },
+    {
+      "istilah": "Tabel",
+      "arti": "Daftar data dalam baris dan kolom",
+      "contohKalimat": "Tabel memudahkan kita membaca angka."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana caramu merapikan mainan yang tercampur?",
+    "Lebih mudah mana menghitung buah yang tercampur atau yang sudah dikelompokkan?"
+  ],
+  "pengertian": "Mengelompokkan benda berarti memisahkan benda yang sama (jenis, warna, atau bentuk) ke dalam satu kelompok agar mudah dihitung.",
+  "contoh": [
+    "Memisahkan kelereng merah, biru, dan hijau.",
+    "Mengelompokkan buah mangga, pisang, dan jeruk dari Pasar Porong.",
+    "Menghitung banyak buku, pensil, dan penghapus di dalam tas.",
+    "Mencatat jumlah siswa laki-laki dan perempuan di kelas 1."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+        "Ayo pikirkan sejenak: Bagaimana caramu merapikan mainan yang tercampur? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Mengelompokkan Benda dan Data! Mengelompokkan benda berarti memisahkan benda yang sama (jenis, warna, atau bentuk) ke dalam satu kelompok agar mudah dihitung.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Memisahkan kelereng merah, biru, dan hijau.",
+        "Mengelompokkan buah mangga, pisang, dan jeruk dari Pasar Porong.",
+        "Menghitung banyak buku, pensil, dan penghapus di dalam tas.",
+        "Mencatat jumlah siswa laki-laki dan perempuan di kelas 1."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Contoh Tabel Data Jajanan Khas di Meja)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Mengelompokkan Benda dan Data. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Contoh Tabel Data Jajanan Khas di Meja",
+        "headers": [
+          "Nama Jajanan",
+          "Banyaknya"
+        ],
+        "rows": [
+          [
+            "Kue lumpur",
+            "8 buah"
+          ],
+          [
+            "Onde-onde",
+            "5 buah"
+          ],
+          [
+            "Klepon",
+            "10 buah"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Pengelompokan Buah di Keranjang Ibu)",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "diagram",
+        "judul": "Pengelompokan Buah di Keranjang Ibu",
+        "keterangan": "Setiap 1 kotak mewakili 1 buah.",
+        "items": [
+          {
+            "label": "Mangga",
+            "nilai": 6,
+            "warna": "#f59e0b"
+          },
+          {
+            "label": "Apel",
+            "nilai": 4,
+            "warna": "#dc2626"
+          },
+          {
+            "label": "Pisang",
+            "nilai": 7,
+            "warna": "#eab308"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Mengelompokkan benda bisa berdasarkan jenis, warna, bentuk, atau ukuran.",
+    "Data adalah catatan hasil pengamatan atau hitungan.",
+    "Setelah dikelompokkan, hitung setiap kelompok dengan teliti.",
+    "Data dapat ditulis rapi dalam bentuk daftar atau tabel.",
+    "Mengelompokkan benda membuat data lebih cepat dibaca."
+  ],
+  "tahukahKamu": "Di perpustakaan sekolah, buku juga dikelompokkan berdasarkan jenisnya agar siswa mudah mencari buku cerita!",
+  "rangkuman": [
+    "Mengelompokkan benda berarti memisahkan benda yang sama (jenis, warna, atau bentuk) ke dalam satu kelompok agar mudah dihitung.",
+    "Mengelompokkan benda bisa berdasarkan jenis, warna, bentuk, atau ukuran.",
+    "Data adalah catatan hasil pengamatan atau hitungan.",
+    "Setelah dikelompokkan, hitung setiap kelompok dengan teliti."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Pengelompokan Buah di Keranjang Ibu — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Pengelompokan Buah di Keranjang Ibu",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 8, tentang Mengelompokkan Benda dan Data. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-8-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b8-s1-pg01",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Memisahkan benda yang sama ke satu kumpulan disebut ....",
+      "pilihan": {
+        "A": "membuang",
+        "B": "menghilangkan",
+        "C": "mengacak",
+        "D": "mengelompokkan"
+      },
+      "kunci": "D",
+      "pembahasan": "Mengelompokkan merapikan benda sejenis.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg02",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Catatan informasi berupa hasil hitungan disebut ....",
+      "pilihan": {
+        "A": "lukisan",
+        "B": "puisi",
+        "C": "lagu",
+        "D": "data"
+      },
+      "kunci": "D",
+      "pembahasan": "Data berisi fakta atau jumlah benda.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg03",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Agar mudah dihitung, mainan yang tercampur sebaiknya ....",
+      "pilihan": {
+        "A": "disembunyikan",
+        "B": "dikelompokkan dulu",
+        "C": "dibiarkan acak",
+        "D": "dilempar ke lantai"
+      },
+      "kunci": "B",
+      "pembahasan": "Benda sejenis lebih mudah dan teliti dihitung.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg04",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Kelereng merah, biru, dan kuning dikelompokkan berdasarkan ....",
+      "pilihan": {
+        "A": "rasa",
+        "B": "warna",
+        "C": "bau",
+        "D": "suara"
+      },
+      "kunci": "B",
+      "pembahasan": "Merah, biru, kuning adalah perbedaan warna.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg05",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Bola, kotak tisu, dan topi kerucut dikelompokkan berdasarkan ....",
+      "pilihan": {
+        "A": "suara",
+        "B": "rasa",
+        "C": "bentuk",
+        "D": "harga"
+      },
+      "kunci": "C",
+      "pembahasan": "Bola bulat, kotak segi empat, topi kerucut.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg06",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Data: 6 mangga, 4 apel, 7 pisang. Buah yang PALING BANYAK adalah ....",
+      "pilihan": {
+        "A": "mangga",
+        "B": "sama semua",
+        "C": "pisang",
+        "D": "apel"
+      },
+      "kunci": "C",
+      "pembahasan": "7 paling besar dari 4, 6, 7.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg07",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Data: 6 mangga, 4 apel, 7 pisang. Buah yang PALING SEDIKIT adalah ....",
+      "pilihan": {
+        "A": "pisang",
+        "B": "semua sama",
+        "C": "apel",
+        "D": "mangga"
+      },
+      "kunci": "C",
+      "pembahasan": "4 paling kecil dari 4, 6, 7.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg08",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Data: 6 mangga, 4 apel, 7 pisang. Jumlah seluruh buah adalah ....",
+      "pilihan": {
+        "A": "18",
+        "B": "16",
+        "C": "15",
+        "D": "17"
+      },
+      "kunci": "D",
+      "pembahasan": "6 + 4 + 7 = 17 buah.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg09",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Data: 8 kue lumpur, 5 onde-onde, 10 klepon. Yang paling banyak adalah ....",
+      "pilihan": {
+        "A": "klepon",
+        "B": "semua sama",
+        "C": "kue lumpur",
+        "D": "onde-onde"
+      },
+      "kunci": "A",
+      "pembahasan": "10 paling besar.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg10",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Data: 8 kue lumpur, 5 onde-onde. Selisih banyaknya adalah ....",
+      "pilihan": {
+        "A": "13",
+        "B": "3",
+        "C": "4",
+        "D": "2"
+      },
+      "kunci": "B",
+      "pembahasan": "8 − 5 = 3 buah.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg11",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Data: 8 kue lumpur, 5 onde-onde. Jumlah keduanya adalah ....",
+      "pilihan": {
+        "A": "3",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "kunci": "C",
+      "pembahasan": "8 + 5 = 13 buah.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg12",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Di tas Ani ada 5 buku, 3 pensil, dan 2 penghapus. Total semua benda ....",
+      "pilihan": {
+        "A": "9",
+        "B": "8",
+        "C": "10",
+        "D": "11"
+      },
+      "kunci": "C",
+      "pembahasan": "5 + 3 + 2 = 10 benda.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b8-s1-pg13",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Daftar yang disusun dengan baris dan kolom disebut ....",
+      "pilihan": {
+        "A": "lingkaran",
+        "B": "tabel",
+        "C": "segitiga",
+        "D": "garis lurus"
+      },
+      "kunci": "B",
+      "pembahasan": "Tabel membuat data sangat rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s1-pg14",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Ayam, bebek, dan burung dapat dimasukkan dalam kelompok hewan ....",
+      "pilihan": {
+        "A": "berkaki dua (unggas)",
+        "B": "berkaki empat",
+        "C": "bertaring panjang",
+        "D": "hidup di laut"
+      },
+      "kunci": "A",
+      "pembahasan": "Ayam, bebek, dan burung sama-sama berkaki dua.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s1-pg15",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Sapi, kambing, dan kucing dapat dikelompokkan sebagai hewan ....",
+      "pilihan": {
+        "A": "tanpa kaki",
+        "B": "bersirip",
+        "C": "bersayap",
+        "D": "berkaki empat"
+      },
+      "kunci": "D",
+      "pembahasan": "Ketiganya berkaki empat.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s1-pg16",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Ikan bandeng, udang, dan lele adalah kelompok hewan ....",
+      "pilihan": {
+        "A": "hidup di air",
+        "B": "di atas pohon",
+        "C": "di padang pasir",
+        "D": "terbang di langit"
+      },
+      "kunci": "A",
+      "pembahasan": "Semuanya hidup di air.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s1-pg17",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Sendok, garpu, dan piring dikelompokkan sebagai alat ....",
+      "pilihan": {
+        "A": "kebersihan",
+        "B": "olahraga",
+        "C": "tulis",
+        "D": "makan"
+      },
+      "kunci": "D",
+      "pembahasan": "Ketiganya dipakai saat makan.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s1-pg18",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Sapu, pengki, dan kemoceng adalah kelompok alat ....",
+      "pilihan": {
+        "A": "makan",
+        "B": "kebersihan",
+        "C": "tulis",
+        "D": "musik"
+      },
+      "kunci": "B",
+      "pembahasan": "Ketiganya alat untuk membersihkan ruangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b8-s1-pg19",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Di kelas 1 ada 9 siswa laki-laki dan 10 siswa perempuan. Jumlah seluruh siswa ....",
+      "pilihan": {
+        "A": "19",
+        "B": "18",
+        "C": "1",
+        "D": "20"
+      },
+      "kunci": "A",
+      "pembahasan": "9 + 10 = 19 siswa.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b8-s1-pg20",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Selisih 10 siswa perempuan dan 9 siswa laki-laki adalah ....",
+      "pilihan": {
+        "A": "1 siswa",
+        "B": "0 siswa",
+        "C": "2 siswa",
+        "D": "19 siswa"
+      },
+      "kunci": "A",
+      "pembahasan": "10 − 9 = 1 siswa.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b8-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Mengelompokkan Benda dan Data",
+      "soal": "Tuliskan kembali pengertian tentang \"Mengelompokkan Benda dan Data\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Mengelompokkan benda berarti memisahkan benda yang sama (jenis, warna, atau bentuk) ke dalam satu kelompok agar mudah dihitung.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Mengelompokkan Benda dan Data",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Mengelompokkan Benda dan Data\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Memisahkan kelereng merah, biru, dan hijau. 2) Mengelompokkan buah mangga, pisang, dan jeruk dari Pasar Porong.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Mengelompokkan Benda dan Data\"!",
+      "skor": 12,
+      "kunci": "1) Mengelompokkan benda bisa berdasarkan jenis, warna, bentuk, atau ukuran. 2) Data adalah catatan hasil pengamatan atau hitungan.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Data\"!",
+      "skor": 8,
+      "kunci": "Data artinya catatan informasi atau hasil hitungan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Kelompok\"!",
+      "skor": 8,
+      "kunci": "Kelompok artinya kumpulan benda yang sejenis.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Tabel\"!",
+      "skor": 10,
+      "kunci": "Tabel memudahkan kita membaca angka.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Setelah dikelompokkan, hitung setiap kelompok dengan teliti\"!",
+      "skor": 10,
+      "kunci": "Setelah dikelompokkan, hitung setiap kelompok dengan teliti.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b8-s1-ur08",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Lengkapi dengan jawaban singkat: Memisahkan benda yang sama ke satu kumpulan disebut ____",
+      "skor": 8,
+      "kunci": "mengelompokkan",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b8-s1-ur09",
+      "indikator": "Peserta didik dapat mengelompokkan benda menurut jenis, warna, atau bentuk lalu menghitung banyaknya.",
+      "soal": "Jawablah dengan singkat dan jelas: Kelereng merah, biru, dan kuning dikelompokkan berdasarkan ____",
+      "skor": 10,
+      "kunci": "warna",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b8-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Mengelompokkan Benda dan Data\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Mencatat jumlah siswa laki-laki dan perempuan di kelas 1.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

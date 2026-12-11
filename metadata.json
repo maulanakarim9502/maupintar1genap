@@ -1,0 +1,6 @@
+{
+  "name": "Dunia Belajar Kotak — Kelas 1 Genap",
+  "description": "Aplikasi belajar interaktif, latihan pilihan ganda dengan mode ujian aman & deteksi kecurangan AI, pemandu suara MauPintar, dan pusat cetak A4 untuk SD/MI Kelas 1 Semester Genap (Kurikulum Merdeka Fase A, konteks Sidoarjo–Porong).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

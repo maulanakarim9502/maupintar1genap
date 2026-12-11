@@ -1,0 +1,576 @@
+{
+  "id": "bing-bab12-sub1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 12,
+  "babJudul": "She Has Some Fruits",
+  "subBabNo": 1,
+  "subBabJudul": "Names of Fruits (Nama Buah)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Mengenal nama buah-buahan dan membedakan penggunaan \"have\" dan \"has\"."
+  ],
+  "atp": [
+    "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 12, hlm. 109–118",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Mango",
+      "arti": "Mangga",
+      "contohKalimat": "I have two mangoes."
+    },
+    {
+      "istilah": "Banana",
+      "arti": "Pisang",
+      "contohKalimat": "Banana is yellow."
+    },
+    {
+      "istilah": "Apple",
+      "arti": "Apel",
+      "contohKalimat": "Apple is red."
+    },
+    {
+      "istilah": "Orange",
+      "arti": "Jeruk",
+      "contohKalimat": "She has an orange."
+    },
+    {
+      "istilah": "Watermelon",
+      "arti": "Semangka",
+      "contohKalimat": "Watermelon is big."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Buah apa yang sering kamu lihat di Pasar Porong?",
+    "Apa Bahasa Inggrisnya pisang dan mangga?"
+  ],
+  "pengertian": "Fruits artinya buah-buahan. Makan buah setiap hari membuat tubuh sehat, kuat, dan kaya vitamin.",
+  "contoh": [
+    "Mango = mangga; Banana = pisang.",
+    "Apple = apel; Orange = jeruk.",
+    "Watermelon = semangka; Papaya = pepaya.",
+    "Strawberry = stroberi; Grape = anggur; Avocado = alpukat."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+        "Ayo pikirkan sejenak: Buah apa yang sering kamu lihat di Pasar Porong? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Names of Fruits (Nama Buah)! Fruits artinya buah-buahan. Makan buah setiap hari membuat tubuh sehat, kuat, dan kaya vitamin.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Mango = mangga; Banana = pisang.",
+        "Apple = apel; Orange = jeruk.",
+        "Watermelon = semangka; Papaya = pepaya.",
+        "Strawberry = stroberi; Grape = anggur; Avocado = alpukat."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kosakata Buah-buahan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Names of Fruits (Nama Buah). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kosakata Buah-buahan",
+        "headers": [
+          "English",
+          "Indonesia",
+          "Warna Umum"
+        ],
+        "rows": [
+          [
+            "Apple",
+            "Apel",
+            "Red / green"
+          ],
+          [
+            "Banana",
+            "Pisang",
+            "Yellow"
+          ],
+          [
+            "Mango",
+            "Mangga",
+            "Green / yellow"
+          ],
+          [
+            "Orange",
+            "Jeruk",
+            "Orange"
+          ],
+          [
+            "Watermelon",
+            "Semangka",
+            "Green (luar), red (dalam)"
+          ],
+          [
+            "Grape",
+            "Anggur",
+            "Purple / green"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Names of Fruits (Nama Buah)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Fruit = buah. Fruits = buah-buahan.",
+    "Apple (apel), banana (pisang), mango (mangga), orange (jeruk).",
+    "Watermelon (semangka), papaya (pepaya), grape (anggur), pineapple (nanas).",
+    "Avocado (alpukat), strawberry (stroberi).",
+    "Sweet = manis. Sour = asam."
+  ],
+  "tahukahKamu": "Jawa Timur sangat terkenal dengan buah mangga (mango) manis dan apel (apple) segar!",
+  "rangkuman": [
+    "Fruits artinya buah-buahan. Makan buah setiap hari membuat tubuh sehat, kuat, dan kaya vitamin.",
+    "Fruit = buah. Fruits = buah-buahan.",
+    "Apple (apel), banana (pisang), mango (mangga), orange (jeruk).",
+    "Watermelon (semangka), papaya (pepaya), grape (anggur), pineapple (nanas)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Keranjang buah segar: mango, banana, apple, dan orange (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Names of Fruits (Nama Buah) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, woven basket of fresh mango, banana, red apple, and orange fruit, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 12, tentang Names of Fruits (Nama Buah). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-12-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b12-s1-pg01",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"pisang\" adalah ....",
+      "pilihan": {
+        "A": "apple",
+        "B": "banana",
+        "C": "mango",
+        "D": "grape"
+      },
+      "kunci": "B",
+      "pembahasan": "Banana = pisang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg02",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"mangga\" adalah ....",
+      "pilihan": {
+        "A": "mango",
+        "B": "papaya",
+        "C": "orange",
+        "D": "banana"
+      },
+      "kunci": "A",
+      "pembahasan": "Mango = mangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg03",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"apel\" adalah ....",
+      "pilihan": {
+        "A": "grape",
+        "B": "melon",
+        "C": "apple",
+        "D": "pear"
+      },
+      "kunci": "C",
+      "pembahasan": "Apple = apel.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg04",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"jeruk\" adalah ....",
+      "pilihan": {
+        "A": "apple",
+        "B": "mango",
+        "C": "orange",
+        "D": "banana"
+      },
+      "kunci": "C",
+      "pembahasan": "Orange = jeruk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg05",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"semangka\" adalah ....",
+      "pilihan": {
+        "A": "papaya",
+        "B": "strawberry",
+        "C": "watermelon",
+        "D": "pineapple"
+      },
+      "kunci": "C",
+      "pembahasan": "Watermelon = semangka.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg06",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"anggur\" adalah ....",
+      "pilihan": {
+        "A": "banana",
+        "B": "grape",
+        "C": "orange",
+        "D": "apple"
+      },
+      "kunci": "B",
+      "pembahasan": "Grape = anggur.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg07",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"pepaya\" adalah ....",
+      "pilihan": {
+        "A": "mango",
+        "B": "avocado",
+        "C": "papaya",
+        "D": "grape"
+      },
+      "kunci": "C",
+      "pembahasan": "Papaya = pepaya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg08",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"nanas\" adalah ....",
+      "pilihan": {
+        "A": "watermelon",
+        "B": "banana",
+        "C": "apple",
+        "D": "pineapple"
+      },
+      "kunci": "D",
+      "pembahasan": "Pineapple = nanas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg09",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"alpukat\" adalah ....",
+      "pilihan": {
+        "A": "grape",
+        "B": "avocado",
+        "C": "mango",
+        "D": "orange"
+      },
+      "kunci": "B",
+      "pembahasan": "Avocado = alpukat.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg10",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"stroberi\" adalah ....",
+      "pilihan": {
+        "A": "strawberry",
+        "B": "melon",
+        "C": "banana",
+        "D": "papaya"
+      },
+      "kunci": "A",
+      "pembahasan": "Strawberry = stroberi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg11",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Warna buah \"banana\" yang matang adalah ....",
+      "pilihan": {
+        "A": "yellow",
+        "B": "black",
+        "C": "blue",
+        "D": "purple"
+      },
+      "kunci": "A",
+      "pembahasan": "Yellow = kuning.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg12",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Warna buah \"apple\" pada umumnya adalah ....",
+      "pilihan": {
+        "A": "blue",
+        "B": "black",
+        "C": "brown",
+        "D": "red"
+      },
+      "kunci": "D",
+      "pembahasan": "Red = merah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b12-s1-pg13",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Warna buah \"grape\" yang umum adalah ....",
+      "pilihan": {
+        "A": "purple",
+        "B": "yellow",
+        "C": "orange",
+        "D": "brown"
+      },
+      "kunci": "A",
+      "pembahasan": "Purple = ungu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s1-pg14",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Buah yang ukurannya besar, kulit hijau, daging merah berair adalah ....",
+      "pilihan": {
+        "A": "grape",
+        "B": "watermelon",
+        "C": "strawberry",
+        "D": "cherry"
+      },
+      "kunci": "B",
+      "pembahasan": "Watermelon = semangka.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s1-pg15",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Arti kata \"sweet\" untuk rasa buah adalah ....",
+      "pilihan": {
+        "A": "pedas",
+        "B": "pahit",
+        "C": "asin",
+        "D": "manis"
+      },
+      "kunci": "D",
+      "pembahasan": "Mango is sweet = mangga itu manis.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s1-pg16",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Arti kata \"some fruits\" adalah ....",
+      "pilihan": {
+        "A": "tidak ada buah",
+        "B": "beberapa buah",
+        "C": "banyak buku",
+        "D": "satu batu"
+      },
+      "kunci": "B",
+      "pembahasan": "Some = beberapa.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s1-pg17",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Huruf yang hilang: b a n _ n a ....",
+      "pilihan": {
+        "A": "u",
+        "B": "o",
+        "C": "a",
+        "D": "i"
+      },
+      "kunci": "C",
+      "pembahasan": "Ejaan benar: banana.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s1-pg18",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Huruf yang hilang: m _ n g o ....",
+      "pilihan": {
+        "A": "a",
+        "B": "u",
+        "C": "i",
+        "D": "e"
+      },
+      "kunci": "A",
+      "pembahasan": "Ejaan benar: mango.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b12-s1-pg19",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "\"Three apples\" artinya ....",
+      "pilihan": {
+        "A": "lima apel",
+        "B": "dua apel",
+        "C": "empat apel",
+        "D": "tiga apel"
+      },
+      "kunci": "D",
+      "pembahasan": "Three = 3.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b12-s1-pg20",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Makan buah membuat tubuh kita ....",
+      "pilihan": {
+        "A": "sick (sakit)",
+        "B": "lazy (malas)",
+        "C": "sad (sedih)",
+        "D": "healthy (sehat)"
+      },
+      "kunci": "D",
+      "pembahasan": "Buah kaya vitamin untuk kesehatan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b12-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Names of Fruits (Nama Buah)",
+      "soal": "Tuliskan kembali pengertian tentang \"Names of Fruits (Nama Buah)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Fruits artinya buah-buahan. Makan buah setiap hari membuat tubuh sehat, kuat, dan kaya vitamin.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Names of Fruits (Nama Buah)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Names of Fruits (Nama Buah)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Mango = mangga; Banana = pisang. 2) Apple = apel; Orange = jeruk.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Names of Fruits (Nama Buah)\"!",
+      "skor": 12,
+      "kunci": "1) Fruit = buah. Fruits = buah-buahan. 2) Apple (apel), banana (pisang), mango (mangga), orange (jeruk).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Mango\"!",
+      "skor": 8,
+      "kunci": "Mango artinya mangga.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Banana\"!",
+      "skor": 8,
+      "kunci": "Banana artinya pisang.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Apple\"!",
+      "skor": 10,
+      "kunci": "Apple is red.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Watermelon (semangka), papaya (pepaya), grape (anggur), pineapple (nanas)\"!",
+      "skor": 10,
+      "kunci": "Watermelon (semangka), papaya (pepaya), grape (anggur), pineapple (nanas).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b12-s1-ur08",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Lengkapi dengan jawaban singkat: Bahasa Inggris dari \"pisang\" adalah ____",
+      "skor": 8,
+      "kunci": "banana",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b12-s1-ur09",
+      "indikator": "Siswa dapat menyebutkan nama-nama buah populer dalam Bahasa Inggris.",
+      "soal": "Jawablah dengan singkat dan jelas: Bahasa Inggris dari \"jeruk\" adalah ____",
+      "skor": 10,
+      "kunci": "orange",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b12-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Names of Fruits (Nama Buah)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Strawberry = stroberi; Grape = anggur; Avocado = alpukat.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "namaPemandu": "MauPintar",
+  "karakter": "Suara anak laki-laki usia sekitar 10 tahun, ceria, ekspresif, hangat, jelas, dan menyemangati adik kelas 1 SD.",
+  "modelTTS": "gemini-3.8-flash-lite-tts",
+  "gayaBaku": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, jeda singkat sebelum kata penting, tempo agak lambat dan jelas untuk siswa kelas 1 SD.",
+  "umum": {
+    "sambutan": {
+      "emosi": "ceria",
+      "teks": "Halo teman-teman hebat! Selamat datang di Dunia Belajar Kotak! Namaku MauPintar. Aku akan menemanimu belajar semua mata pelajaran kelas satu semester genap. Ayo ketuk tombol Mulai Belajar untuk berpetualang!",
+      "audioFile": "/audio/umum/sambutan.wav"
+    },
+    "caraBelajar": {
+      "emosi": "semangat",
+      "teks": "Ini cara belajar paling ampuh bersama MauPintar! Satu, baca materi pelan-pelan dan dengarkan suaraku. Dua, hafalkan kotak Hafalkan sedikit demi sedikit. Tiga, tutup materi lalu tulis ulang dengan kata-katamu di soal uraian. Empat, cocokkan dengan materi dan perbaiki bagian yang lupa. Lima, kerjakan pilihan ganda dengan jujur tanpa bantuan siapa pun. Enam, ulangi sampai percaya diri! Kamu pasti bisa!",
+      "audioFile": "/audio/umum/cara-belajar.wav"
+    },
+    "pilihMapel": {
+      "emosi": "ceria",
+      "teks": "Wah, ada delapan dunia mata pelajaran! Pilih satu kotak pelajaran yang ingin kamu pelajari hari ini ya!",
+      "audioFile": "/audio/umum/pilih-mapel.wav"
+    },
+    "pilihBab": {
+      "emosi": "ceria",
+      "teks": "Keren! Sekarang pilih bab yang ingin kamu buka. Kumpulkan tiga bintang di setiap sub bab!",
+      "audioFile": "/audio/umum/pilih-bab.wav"
+    },
+    "aturanUjian": {
+      "emosi": "lembut",
+      "teks": "Perhatian ya teman pintar! Ujian ini memakai Mode Ujian Aman ketat. Tetap berada di layar penuh sampai semua dua puluh soal selesai. Jangan keluar halaman, jangan pindah aplikasi, dan kerjakan dengan jujur. Jika terjadi pelanggaran, layar akan terkunci otomatis dan soal diacak ulang. Tarik napas, baca doa, lalu ketuk Saya Siap!",
+      "audioFile": "/audio/umum/aturan-ujian.wav"
+    },
+    "peringatanPelanggaran": {
+      "emosi": "lembut",
+      "teks": "Ups! Terdeteksi keluar dari layar ujian. Akses dikunci sementara untuk menjaga kejujuran ujian. Panggil Ibu atau Bapak guru untuk membuka kunci ya.",
+      "audioFile": "/audio/umum/peringatan-pelanggaran.wav"
+    },
+    "hasilTinggi": {
+      "emosi": "semangat",
+      "teks": "Wah, hebat sekali! Nilaimu sangat bagus dan kamu meraih tiga bintang! Terus pertahankan semangat belajarmu ya!",
+      "audioFile": "/audio/umum/hasil-tinggi.wav"
+    },
+    "hasilSedang": {
+      "emosi": "ceria",
+      "teks": "Bagus! Kamu sudah berusaha dengan jujur! Ayo baca ulang bagian yang masih salah, lalu coba lagi supaya dapat tiga bintang!",
+      "audioFile": "/audio/umum/hasil-sedang.wav"
+    },
+    "hasilBelajarLagi": {
+      "emosi": "lembut",
+      "teks": "Jangan sedih ya, kamu sudah berani mencoba dengan jujur! Yuk buka lagi kotak Hafalkan, tulis ulang di kertas, lalu coba kuisnya lagi. MauPintar yakin kamu pasti bisa!",
+      "audioFile": "/audio/umum/hasil-belajar-lagi.wav"
+    }
+  },
+  "subBab": {
+    "pai-bab6-sub1": {
+      "judul": "PAI & BP · Bab 6.1 Mengenal Harakat Dasar",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 6, tentang Mengenal Harakat Dasar. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-6-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab6-sub2": {
+      "judul": "PAI & BP · Bab 6.2 Surah Al-Ikhlas",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 6, tentang Surah Al-Ikhlas. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-6-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab7-sub1": {
+      "judul": "PAI & BP · Bab 7.1 Ar-Rahman dan Ar-Rahim",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 7, tentang Ar-Rahman dan Ar-Rahim. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-7-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab7-sub2": {
+      "judul": "PAI & BP · Bab 7.2 Kasih Sayang Nabi Muhammad saw.",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 7, tentang Kasih Sayang Nabi Muhammad saw.. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-7-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab8-sub1": {
+      "judul": "PAI & BP · Bab 8.1 Berterima Kasih kepada Sesama",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 8, tentang Berterima Kasih kepada Sesama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-8-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab8-sub2": {
+      "judul": "PAI & BP · Bab 8.2 Hidup Disiplin Setiap Hari",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 8, tentang Hidup Disiplin Setiap Hari. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-8-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab9-sub1": {
+      "judul": "PAI & BP · Bab 9.1 Bersuci (Taharah) dan Hidup Bersih",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 9, tentang Bersuci (Taharah) dan Hidup Bersih. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-9-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab9-sub2": {
+      "judul": "PAI & BP · Bab 9.2 Tata Cara Wudu yang Benar",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 9, tentang Tata Cara Wudu yang Benar. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-9-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab10-sub1": {
+      "judul": "PAI & BP · Bab 10.1 Kisah Nabi Adam a.s.",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 10, tentang Kisah Nabi Adam a.s.. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-10-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pai-bab10-sub2": {
+      "judul": "PAI & BP · Bab 10.2 Keteladanan Nabi Adam a.s. (Bertaubat)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 10, tentang Keteladanan Nabi Adam a.s. (Bertaubat). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pai/bab-10-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pancasila-bab3-sub1": {
+      "judul": "Pancasila · Bab 3.1 Bendera Merah Putih dan Indonesia Raya",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 3, tentang Bendera Merah Putih dan Indonesia Raya. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pancasila/bab-3-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pancasila-bab3-sub2": {
+      "judul": "Pancasila · Bab 3.2 Lambang Negara Garuda Pancasila & Sila-Sila",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 3, tentang Lambang Negara Garuda Pancasila & Sila-Sila. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pancasila/bab-3-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pancasila-bab4-sub1": {
+      "judul": "Pancasila · Bab 4.1 Lingkungan Tempat Tinggalku & Gotong Royong",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 4, tentang Lingkungan Tempat Tinggalku & Gotong Royong. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pancasila/bab-4-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pancasila-bab4-sub2": {
+      "judul": "Pancasila · Bab 4.2 Lingkungan Sekolahku & Peduli Lingkungan Sekolah",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 4, tentang Lingkungan Sekolahku & Peduli Lingkungan Sekolah. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pancasila/bab-4-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab5-sub1": {
+      "judul": "B. Indonesia · Bab 5.1 Suku Kata m- dan Tanda Titik (.)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 5, tentang Suku Kata m- dan Tanda Titik (.). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-5-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab5-sub2": {
+      "judul": "B. Indonesia · Bab 5.2 Empat Kata Ajaib (Sopan Santun)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 5, tentang Empat Kata Ajaib (Sopan Santun). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-5-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab6-sub1": {
+      "judul": "B. Indonesia · Bab 6.1 Suku Kata g- dan Cerita Teman",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 6, tentang Suku Kata g- dan Cerita Teman. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-6-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab6-sub2": {
+      "judul": "B. Indonesia · Bab 6.2 Menghargai Perbedaan",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 6, tentang Menghargai Perbedaan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-6-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab7-sub1": {
+      "judul": "B. Indonesia · Bab 7.1 Kebutuhan dan Keinginan",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 7, tentang Kebutuhan dan Keinginan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-7-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab7-sub2": {
+      "judul": "B. Indonesia · Bab 7.2 Mengenal Uang Rupiah dan Menabung",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 7, tentang Mengenal Uang Rupiah dan Menabung. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-7-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab8-sub1": {
+      "judul": "B. Indonesia · Bab 8.1 Letak Benda dan Arah",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 8, tentang Letak Benda dan Arah. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-8-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bindo-bab8-sub2": {
+      "judul": "B. Indonesia · Bab 8.2 Mengenal Profesi di Sekitar Kita",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 8, tentang Mengenal Profesi di Sekitar Kita. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bindo/bab-8-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab5-sub1": {
+      "judul": "Matematika · Bab 5.1 Membilang dan Menulis 11–20",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 5, tentang Membilang dan Menulis 11–20. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-5-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab5-sub2": {
+      "judul": "Matematika · Bab 5.2 Nilai Tempat Puluhan dan Satuan",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 5, tentang Nilai Tempat Puluhan dan Satuan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-5-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab6-sub1": {
+      "judul": "Matematika · Bab 6.1 Penjumlahan sampai dengan 20",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 6, tentang Penjumlahan sampai dengan 20. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-6-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab6-sub2": {
+      "judul": "Matematika · Bab 6.2 Pengurangan sampai dengan 20",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 6, tentang Pengurangan sampai dengan 20. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-6-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab7-sub1": {
+      "judul": "Matematika · Bab 7.1 Membandingkan Panjang dan Tinggi",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 7, tentang Membandingkan Panjang dan Tinggi. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-7-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab7-sub2": {
+      "judul": "Matematika · Bab 7.2 Mengukur dengan Satuan Tidak Baku",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 7, tentang Mengukur dengan Satuan Tidak Baku. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-7-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab8-sub1": {
+      "judul": "Matematika · Bab 8.1 Mengelompokkan Benda dan Data",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 8, tentang Mengelompokkan Benda dan Data. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-8-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "matematika-bab8-sub2": {
+      "judul": "Matematika · Bab 8.2 Membaca Diagram Gambar Sederhana",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 8, tentang Membaca Diagram Gambar Sederhana. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/matematika/bab-8-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab5-sub1": {
+      "judul": "PJOK · Bab 5.1 Gerak Langkah Kaki Berirama",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 5, tentang Gerak Langkah Kaki Berirama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-5-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab5-sub2": {
+      "judul": "PJOK · Bab 5.2 Ayunan Lengan Berirama",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 5, tentang Ayunan Lengan Berirama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-5-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab6-sub1": {
+      "judul": "PJOK · Bab 6.1 Bermain di Air Dangkal",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 6, tentang Bermain di Air Dangkal. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-6-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab6-sub2": {
+      "judul": "PJOK · Bab 6.2 Keselamatan di Kolam Renang",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 6, tentang Keselamatan di Kolam Renang. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-6-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab7-sub1": {
+      "judul": "PJOK · Bab 7.1 Sikap Tubuh Duduk, Berdiri, & Keseimbangan",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 7, tentang Sikap Tubuh Duduk, Berdiri, & Keseimbangan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-7-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab7-sub2": {
+      "judul": "PJOK · Bab 7.2 Berjalan Benar, Kelenturan, & Kekuatan Ringan",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 7, tentang Berjalan Benar, Kelenturan, & Kekuatan Ringan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-7-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab8-sub1": {
+      "judul": "PJOK · Bab 8.1 Bagian Tubuh Pribadi & Menjaga Diri",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 8, tentang Bagian Tubuh Pribadi & Menjaga Diri. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-8-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "pjok-bab8-sub2": {
+      "judul": "PJOK · Bab 8.2 Menjaga Kebersihan Diri dan Pakaian",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 8, tentang Menjaga Kebersihan Diri dan Pakaian. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/pjok/bab-8-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "seni-bab5-sub1": {
+      "judul": "Seni Rupa · Bab 5.1 Mengenal Bentuk 3 Dimensi",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 5, tentang Mengenal Bentuk 3 Dimensi. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/seni/bab-5-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "seni-bab5-sub2": {
+      "judul": "Seni Rupa · Bab 5.2 Merakit Bangunan dari Kardus Bekas",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 5, tentang Merakit Bangunan dari Kardus Bekas. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/seni/bab-5-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "seni-bab6-sub1": {
+      "judul": "Seni Rupa · Bab 6.1 Tekstur dan Pola Daun",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 6, tentang Tekstur dan Pola Daun. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/seni/bab-6-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "seni-bab6-sub2": {
+      "judul": "Seni Rupa · Bab 6.2 Kolase Bahan Alam",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 6, tentang Kolase Bahan Alam. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/seni/bab-6-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "seni-bab7-sub1": {
+      "judul": "Seni Rupa · Bab 7.1 Warna Primer dan Warna Campuran",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 7, tentang Warna Primer dan Warna Campuran. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/seni/bab-7-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "seni-bab7-sub2": {
+      "judul": "Seni Rupa · Bab 7.2 Menggambar Suasana di Sidoarjo",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 7, tentang Menggambar Suasana di Sidoarjo. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/seni/bab-7-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab8-sub1": {
+      "judul": "B. Inggris · Bab 8.1 Counting Classroom Objects",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 8, tentang Counting Classroom Objects. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-8-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab8-sub2": {
+      "judul": "B. Inggris · Bab 8.2 Singular and Plural (-s)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 8, tentang Singular and Plural (-s). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-8-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab9-sub1": {
+      "judul": "B. Inggris · Bab 9.1 Farm Animals (Hewan Ternak)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 9, tentang Farm Animals (Hewan Ternak). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-9-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab9-sub2": {
+      "judul": "B. Inggris · Bab 9.2 Animal Sounds and Counts",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 9, tentang Animal Sounds and Counts. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-9-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab10-sub1": {
+      "judul": "B. Inggris · Bab 10.1 Using He and She",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 10, tentang Using He and She. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-10-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab10-sub2": {
+      "judul": "B. Inggris · Bab 10.2 Introducing Friends (Memperkenalkan Teman)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 10, tentang Introducing Friends (Memperkenalkan Teman). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-10-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab11-sub1": {
+      "judul": "B. Inggris · Bab 11.1 Family Members (Anggota Keluarga)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 11, tentang Family Members (Anggota Keluarga). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-11-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab11-sub2": {
+      "judul": "B. Inggris · Bab 11.2 Talking About My Family",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 11, tentang Talking About My Family. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-11-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab12-sub1": {
+      "judul": "B. Inggris · Bab 12.1 Names of Fruits (Nama Buah)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 12, tentang Names of Fruits (Nama Buah). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-12-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab12-sub2": {
+      "judul": "B. Inggris · Bab 12.2 Using Have and Has",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 12, tentang Using Have and Has. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-12-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab13-sub1": {
+      "judul": "B. Inggris · Bab 13.1 Expressing Likes (I like / likes)",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 13, tentang Expressing Likes (I like / likes). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-13-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bing-bab13-sub2": {
+      "judul": "B. Inggris · Bab 13.2 Healthy Fruit Snacks",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 13, tentang Healthy Fruit Snacks. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bing/bab-13-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab4-sub1": {
+      "judul": "B. Jawa · Bab 4.1 Anggota Kulawarga lan Basa Ngoko–Krama",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 4, tentang Anggota Kulawarga lan Basa Ngoko–Krama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-4-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab4-sub2": {
+      "judul": "B. Jawa · Bab 4.2 Ukara Prentah lan Ukara Panjaluk",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 4, tentang Ukara Prentah lan Ukara Panjaluk. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-4-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab5-sub1": {
+      "judul": "B. Jawa · Bab 5.1 Crita Pengalaman Nyenengake",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 5, tentang Crita Pengalaman Nyenengake. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-5-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab5-sub2": {
+      "judul": "B. Jawa · Bab 5.2 Tembung Aran lan Tembung Kriya",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 5, tentang Tembung Aran lan Tembung Kriya. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-5-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab6-sub1": {
+      "judul": "B. Jawa · Bab 6.1 Njaga Karesikan Omah lan Sekolah",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 6, tentang Njaga Karesikan Omah lan Sekolah. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-6-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab6-sub2": {
+      "judul": "B. Jawa · Bab 6.2 Ngrawat Tanduran lan Lingkungan Asri",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 6, tentang Ngrawat Tanduran lan Lingkungan Asri. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-6-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab7-sub1": {
+      "judul": "B. Jawa · Bab 7.1 Sato Iwen lan Tanduran Karang Kitri",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 7, tentang Sato Iwen lan Tanduran Karang Kitri. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-7-sub-1.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    },
+    "bjawa-bab7-sub2": {
+      "judul": "B. Jawa · Bab 7.2 Tembang Dolanan Anak",
+      "emosi": "ceria",
+      "teks": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 7, tentang Tembang Dolanan Anak. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+      "stylePrompt": "Bacakan dalam Bahasa Indonesia dengan suara anak laki-laki usia sekitar 10 tahun, ekspresif, ceria, antusias, nada naik-turun alami, tempo agak lambat untuk anak kelas 1 SD, jelas dan tidak kaku.",
+      "audioFile": "/audio/bjawa/bab-7-sub-2.wav",
+      "statusAudio": "cadangan-browser-tts (jalankan scripts/generate-audio.mjs untuk audio Gemini TTS)"
+    }
+  }
+}

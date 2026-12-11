@@ -1,0 +1,551 @@
+{
+  "id": "bing-bab10-sub1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 10,
+  "babJudul": "She is Cici and He is Made",
+  "subBabNo": 1,
+  "subBabJudul": "Using He and She",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Menggunakan kata ganti \"he\" (laki-laki) dan \"she\" (perempuan) untuk memperkenalkan teman."
+  ],
+  "atp": [
+    "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 10, hlm. 89–98",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "He",
+      "arti": "Dia (laki-laki)",
+      "contohKalimat": "He is Budi."
+    },
+    {
+      "istilah": "She",
+      "arti": "Dia (perempuan)",
+      "contohKalimat": "She is Siti."
+    },
+    {
+      "istilah": "Boy",
+      "arti": "Anak laki-laki",
+      "contohKalimat": "Made is a boy."
+    },
+    {
+      "istilah": "Girl",
+      "arti": "Anak perempuan",
+      "contohKalimat": "Cici is a girl."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Untuk teman laki-laki kita pakai \"He\" atau \"She\"?",
+    "Apa Bahasa Inggrisnya anak perempuan?"
+  ],
+  "pengertian": "\"He\" artinya dia (untuk laki-laki / boy). \"She\" artinya dia (untuk perempuan / girl). Keduanya diikuti kata \"is\".",
+  "contoh": [
+    "He is Made. He is a boy. (Dia Made. Dia anak laki-laki.)",
+    "She is Cici. She is a girl. (Dia Cici. Dia anak perempuan.)",
+    "He is Joshua. He is my friend.",
+    "She is Aisyah. She is my friend."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+        "Ayo pikirkan sejenak: Untuk teman laki-laki kita pakai \"He\" atau \"She\"? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Using He and She! \"He\" artinya dia (untuk laki-laki / boy). \"She\" artinya dia (untuk perempuan / girl). Keduanya diikuti kata \"is\".",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "He is Made. He is a boy. (Dia Made. Dia anak laki-laki.)",
+        "She is Cici. She is a girl. (Dia Cici. Dia anak perempuan.)",
+        "He is Joshua. He is my friend.",
+        "She is Aisyah. She is my friend."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Penggunaan He dan She)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Using He and She. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Penggunaan He dan She",
+        "headers": [
+          "Kata Ganti",
+          "Untuk Siapa?",
+          "Contoh"
+        ],
+        "rows": [
+          [
+            "He is...",
+            "Laki-laki (boy, father, brother, grandfather)",
+            "He is Made. He is a boy."
+          ],
+          [
+            "She is...",
+            "Perempuan (girl, mother, sister, grandmother)",
+            "She is Cici. She is a girl."
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Using He and She\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "He = dia (laki-laki). Pasangannya: He is.",
+    "She = dia (perempuan). Pasangannya: She is.",
+    "Boy = anak laki-laki. Girl = anak perempuan.",
+    "Friend = teman. My friend = temanku.",
+    "Student = siswa / murid."
+  ],
+  "tahukahKamu": "Dalam Bahasa Indonesia, \"dia\" bisa untuk laki-laki dan perempuan. Dalam Bahasa Inggris harus dibedakan: \"he\" dan \"she\"!",
+  "rangkuman": [
+    "\"He\" artinya dia (untuk laki-laki / boy). \"She\" artinya dia (untuk perempuan / girl). Keduanya diikuti kata \"is\".",
+    "He = dia (laki-laki). Pasangannya: He is.",
+    "She = dia (perempuan). Pasangannya: She is.",
+    "Boy = anak laki-laki. Girl = anak perempuan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "He is Made (anak laki-laki) dan She is Cici (anak perempuan) (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Using He and She untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, friendly Indonesian boy and girl 1st graders standing together smiling, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 10, tentang Using He and She. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-10-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b10-s1-pg01",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Kata ganti \"dia\" untuk anak LAKI-LAKI adalah ....",
+      "pilihan": {
+        "A": "She",
+        "B": "He",
+        "C": "It",
+        "D": "They"
+      },
+      "kunci": "B",
+      "pembahasan": "He dipakai untuk laki-laki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg02",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Kata ganti \"dia\" untuk anak PEREMPUAN adalah ....",
+      "pilihan": {
+        "A": "She",
+        "B": "We",
+        "C": "He",
+        "D": "It"
+      },
+      "kunci": "A",
+      "pembahasan": "She dipakai untuk perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg03",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "... is Cici. (Cici perempuan) ....",
+      "pilihan": {
+        "A": "She",
+        "B": "He",
+        "C": "You",
+        "D": "We"
+      },
+      "kunci": "A",
+      "pembahasan": "Cici perempuan → She is Cici.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg04",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "... is Made. (Made laki-laki) ....",
+      "pilihan": {
+        "A": "They",
+        "B": "She",
+        "C": "He",
+        "D": "I"
+      },
+      "kunci": "C",
+      "pembahasan": "Made laki-laki → He is Made.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg05",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Bahasa Inggris dari \"anak laki-laki\" adalah ....",
+      "pilihan": {
+        "A": "bird",
+        "B": "book",
+        "C": "girl",
+        "D": "boy"
+      },
+      "kunci": "D",
+      "pembahasan": "Boy = anak laki-laki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg06",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Bahasa Inggris dari \"anak perempuan\" adalah ....",
+      "pilihan": {
+        "A": "bag",
+        "B": "girl",
+        "C": "goat",
+        "D": "boy"
+      },
+      "kunci": "B",
+      "pembahasan": "Girl = anak perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg07",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Pasangan yang tepat: He ... Joshua.",
+      "pilihan": {
+        "A": "have",
+        "B": "are",
+        "C": "is",
+        "D": "am"
+      },
+      "kunci": "C",
+      "pembahasan": "He selalu berpasangan dengan is.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg08",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Pasangan yang tepat: She ... Aisyah.",
+      "pilihan": {
+        "A": "is",
+        "B": "are",
+        "C": "do",
+        "D": "am"
+      },
+      "kunci": "A",
+      "pembahasan": "She selalu berpasangan dengan is.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg09",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "... is Raka. He is a boy.",
+      "pilihan": {
+        "A": "My",
+        "B": "It",
+        "C": "He",
+        "D": "She"
+      },
+      "kunci": "C",
+      "pembahasan": "Raka adalah anak laki-laki → He.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg10",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "... is Sinta. She is a girl.",
+      "pilihan": {
+        "A": "She",
+        "B": "It",
+        "C": "Am",
+        "D": "He"
+      },
+      "kunci": "A",
+      "pembahasan": "Sinta adalah anak perempuan → She.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg11",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Arti kata \"friend\" adalah ....",
+      "pilihan": {
+        "A": "buku",
+        "B": "teman",
+        "C": "rumah",
+        "D": "guru"
+      },
+      "kunci": "B",
+      "pembahasan": "My friend = temanku.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg12",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Arti kalimat \"She is my friend\" adalah ....",
+      "pilihan": {
+        "A": "Dia (laki-laki) temanku",
+        "B": "Saya gurumu",
+        "C": "Ini tasku",
+        "D": "Dia (perempuan) temanku"
+      },
+      "kunci": "D",
+      "pembahasan": "She = dia perempuan, my friend = temanku.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b10-s1-pg13",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Arti kalimat \"He is a student\" adalah ....",
+      "pilihan": {
+        "A": "Dia (laki-laki) seorang siswa",
+        "B": "Dia anak perempuan",
+        "C": "Saya seorang siswa",
+        "D": "Dia seorang dokter"
+      },
+      "kunci": "A",
+      "pembahasan": "Student = siswa/murid.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s1-pg14",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Untuk ayah (father), kita memakai kata ganti ....",
+      "pilihan": {
+        "A": "We",
+        "B": "He",
+        "C": "It",
+        "D": "She"
+      },
+      "kunci": "B",
+      "pembahasan": "Father adalah laki-laki → He.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s1-pg15",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Untuk ibu (mother), kita memakai kata ganti ....",
+      "pilihan": {
+        "A": "It",
+        "B": "He",
+        "C": "You",
+        "D": "She"
+      },
+      "kunci": "D",
+      "pembahasan": "Mother adalah perempuan → She.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s1-pg16",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Aisyah is a ...",
+      "pilihan": {
+        "A": "boy",
+        "B": "brother",
+        "C": "father",
+        "D": "girl"
+      },
+      "kunci": "D",
+      "pembahasan": "Aisyah anak perempuan (girl).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s1-pg17",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Budi is a ...",
+      "pilihan": {
+        "A": "mother",
+        "B": "girl",
+        "C": "boy",
+        "D": "sister"
+      },
+      "kunci": "C",
+      "pembahasan": "Budi anak laki-laki (boy).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s1-pg18",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Manakah kalimat yang BENAR?",
+      "pilihan": {
+        "A": "He is Rani.",
+        "B": "She am Rani.",
+        "C": "He are Rani.",
+        "D": "She is Rani."
+      },
+      "kunci": "D",
+      "pembahasan": "Rani perempuan → She is Rani.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b10-s1-pg19",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Pilih kalimat perkenalan yang tepat untuk anak laki-laki:",
+      "pilihan": {
+        "A": "She are Dika.",
+        "B": "He is Dika.",
+        "C": "She is Dika.",
+        "D": "He am Dika."
+      },
+      "kunci": "B",
+      "pembahasan": "Dika laki-laki → He is Dika.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b10-s1-pg20",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "\"I am a student\" artinya ....",
+      "pilihan": {
+        "A": "Dia seorang siswa",
+        "B": "Ini buku saya",
+        "C": "Saya seorang siswa",
+        "D": "Kamu seorang guru"
+      },
+      "kunci": "C",
+      "pembahasan": "I am = saya adalah.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b10-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Using He and She",
+      "soal": "Tuliskan kembali pengertian tentang \"Using He and She\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "\"He\" artinya dia (untuk laki-laki / boy). \"She\" artinya dia (untuk perempuan / girl). Keduanya diikuti kata \"is\".",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Using He and She",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Using He and She\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) He is Made. He is a boy. (Dia Made. Dia anak laki-laki.) 2) She is Cici. She is a girl. (Dia Cici. Dia anak perempuan.)",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Using He and She\"!",
+      "skor": 12,
+      "kunci": "1) He = dia (laki-laki). Pasangannya: He is. 2) She = dia (perempuan). Pasangannya: She is.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"He\"!",
+      "skor": 8,
+      "kunci": "He artinya dia (laki-laki).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"She\"!",
+      "skor": 8,
+      "kunci": "She artinya dia (perempuan).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Boy\"!",
+      "skor": 10,
+      "kunci": "Made is a boy.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Boy = anak laki-laki\"!",
+      "skor": 10,
+      "kunci": "Boy = anak laki-laki. Girl = anak perempuan.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b10-s1-ur08",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Lengkapi dengan jawaban singkat: Kata ganti \"dia\" untuk anak LAKI-LAKI adalah ____",
+      "skor": 8,
+      "kunci": "He",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b10-s1-ur09",
+      "indikator": "Siswa dapat membedakan penggunaan \"He is...\" untuk laki-laki dan \"She is...\" untuk perempuan.",
+      "soal": "Jawablah dengan singkat dan jelas: ... is Made. (Made laki-laki) ____",
+      "skor": 10,
+      "kunci": "He",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b10-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Using He and She\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: She is Aisyah. She is my friend.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

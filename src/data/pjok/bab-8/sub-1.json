@@ -1,0 +1,543 @@
+{
+  "id": "pjok-bab8-sub1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 8,
+  "babJudul": "Bagian Tubuh & Kebersihan Diri",
+  "subBabNo": 1,
+  "subBabJudul": "Bagian Tubuh Pribadi & Menjaga Diri",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Memilih Hidup Sehat: Mengenal bagian tubuh pribadi yang tidak boleh disentuh orang lain dan cara menjaga kebersihan diri serta pakaian."
+  ],
+  "atp": [
+    "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman)."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 8, hlm. 197–220",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Bagian pribadi",
+      "arti": "Bagian tubuh yang tertutup baju dalam",
+      "contohKalimat": "Bagian pribadi harus kita jaga."
+    },
+    {
+      "istilah": "Sentuhan aman",
+      "arti": "Sentuhan sopan yang membuat nyaman",
+      "contohKalimat": "Bersalaman dengan guru adalah sentuhan aman."
+    },
+    {
+      "istilah": "Berani berkata tidak",
+      "arti": "Menolak tegas hal yang tidak aman",
+      "contohKalimat": "Katakan tidak jika ada sentuhan tidak sopan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagian tubuh mana yang tertutup pakaian dalam?",
+    "Apa yang harus kamu lakukan jika ada orang asing mengajak pergi?"
+  ],
+  "pengertian": "Tubuh kita sangat berharga dan wajib dijaga. Ada bagian tubuh pribadi (yang tertutup baju dalam) yang TIDAK boleh dilihat atau disentuh orang lain.",
+  "contoh": [
+    "Bagian tubuh yang boleh disentuh sopan: kepala (usapan kasih orang tua), tangan (bersalaman), kaki.",
+    "Bagian tubuh pribadi (TIDAK boleh disentuh): mulut, dada, area kemaluan, dan pantat.",
+    "Yang boleh menyentuh hanya diri sendiri (saat mandi), ibu/ayah saat membantu mandi/cebok, atau dokter saat memeriksa didampingi orang tua.",
+    "Jika ada yang menyentuh tidak sopan: katakan TIDAK!, segera lari, dan lapor ke orang tua atau guru."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+        "Ayo pikirkan sejenak: Bagian tubuh mana yang tertutup pakaian dalam? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Bagian Tubuh Pribadi & Menjaga Diri! Tubuh kita sangat berharga dan wajib dijaga. Ada bagian tubuh pribadi (yang tertutup baju dalam) yang TIDAK boleh dilihat atau disentuh orang lain.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Bagian tubuh yang boleh disentuh sopan: kepala (usapan kasih orang tua), tangan (bersalaman), kaki.",
+        "Bagian tubuh pribadi (TIDAK boleh disentuh): mulut, dada, area kemaluan, dan pantat.",
+        "Yang boleh menyentuh hanya diri sendiri (saat mandi), ibu/ayah saat membantu mandi/cebok, atau dokter saat memeriksa didampingi orang tua.",
+        "Jika ada yang menyentuh tidak sopan: katakan TIDAK!, segera lari, dan lapor ke orang tua atau guru."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Lagu / Aturan \"Sentuhan Boleh & Tidak Boleh\")",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Bagian Tubuh Pribadi & Menjaga Diri. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Lagu / Aturan \"Sentuhan Boleh & Tidak Boleh\"",
+        "headers": [
+          "Kategori",
+          "Bagian Tubuh"
+        ],
+        "rows": [
+          [
+            "Sentuhan Boleh (sopan)",
+            "Kepala, tangan, kaki (misal bersalaman, menolong jatuh)"
+          ],
+          [
+            "Sentuhan Tidak Boleh",
+            "Semua bagian yang tertutup baju dalam (mulut, dada, kemaluan, pantat)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Bagian Tubuh Pribadi & Menjaga Diri\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tubuhku berharga, aku harus menjaganya.",
+    "Sentuhan boleh (sopan): kepala, tangan, dan kaki.",
+    "Sentuhan tidak boleh: mulut, dada, kemaluan, dan pantat (tertutup baju dalam).",
+    "Langkah bila ada sentuhan tidak aman: 1) Katakan TIDAK!, 2) Lari ke tempat ramai, 3) Lapor ayah/ibu/guru.",
+    "Jangan menerima makanan atau ikut pergi dengan orang asing tanpa izin orang tua."
+  ],
+  "tahukahKamu": "Dokter hanya boleh memeriksa bagian tubuh anak jika ditemani oleh ayah atau ibu!",
+  "rangkuman": [
+    "Tubuh kita sangat berharga dan wajib dijaga. Ada bagian tubuh pribadi (yang tertutup baju dalam) yang TIDAK boleh dilihat atau disentuh orang lain.",
+    "Tubuhku berharga, aku harus menjaganya.",
+    "Sentuhan boleh (sopan): kepala, tangan, dan kaki.",
+    "Sentuhan tidak boleh: mulut, dada, kemaluan, dan pantat (tertutup baju dalam)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Anak-anak bermain aman dan saling menjaga di lingkungan sekolah (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Bagian Tubuh Pribadi & Menjaga Diri untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, happy safe Indonesian boy and girl students in modest neat red-white school uniform smiling at school, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 8, tentang Bagian Tubuh Pribadi & Menjaga Diri. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-8-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b8-s1-pg01",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Bagian tubuh yang tertutup pakaian dalam disebut bagian tubuh ....",
+      "pilihan": {
+        "A": "biasa",
+        "B": "umum",
+        "C": "pribadi",
+        "D": "mainan"
+      },
+      "kunci": "C",
+      "pembahasan": "Bagian pribadi harus dijaga dan tidak boleh disentuh sembarang orang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg02",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Contoh sentuhan yang BOLEH dan sopan adalah ....",
+      "pilihan": {
+        "A": "bersalaman dengan tangan",
+        "B": "menyentuh bagian pribadi",
+        "C": "mencubit keras",
+        "D": "memukul teman"
+      },
+      "kunci": "A",
+      "pembahasan": "Bersalaman adalah tanda hormat dan ramah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg03",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Bagian tubuh berikut yang TIDAK boleh disentuh orang lain adalah ....",
+      "pilihan": {
+        "A": "sepatu",
+        "B": "tas sekolah",
+        "C": "dada dan area tertutup baju dalam",
+        "D": "telapak tangan saat salaman"
+      },
+      "kunci": "C",
+      "pembahasan": "Bagian tertutup pakaian dalam tidak boleh disentuh orang lain.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg04",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Selain area tertutup baju dalam, bagian wajah yang tidak boleh disentuh sembarangan adalah ....",
+      "pilihan": {
+        "A": "kerah baju",
+        "B": "mulut",
+        "C": "kacamata",
+        "D": "topi"
+      },
+      "kunci": "B",
+      "pembahasan": "Mulut, dada, kemaluan, dan pantat adalah zona pribadi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg05",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Jika ada orang mencoba menyentuh bagian tubuh pribadimu, hal pertama yang dilakukan adalah ....",
+      "pilihan": {
+        "A": "ikut pergi bersamanya",
+        "B": "merahasiakannya",
+        "C": "berkata TIDAK! dengan tegas",
+        "D": "diam saja ketakutan"
+      },
+      "kunci": "C",
+      "pembahasan": "Anak harus berani menolak tegas, lari, dan melapor.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg06",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Setelah menolak dan berlari dari orang yang tidak sopan, segera lapor kepada ....",
+      "pilihan": {
+        "A": "kucing di jalan",
+        "B": "orang tua atau guru",
+        "C": "tidak cerita siapa-siapa",
+        "D": "orang asing lain"
+      },
+      "kunci": "B",
+      "pembahasan": "Ayah, ibu, dan guru akan melindungimu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg07",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Siapa yang boleh memeriksa tubuhmu saat sakit di puskesmas?",
+      "pilihan": {
+        "A": "teman main",
+        "B": "orang asing di jalan",
+        "C": "siapa saja",
+        "D": "dokter yang didampingi orang tua"
+      },
+      "kunci": "D",
+      "pembahasan": "Pemeriksaan dokter selalu didampingi ayah atau ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg08",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Jika ada orang tidak dikenal menawari permen dan mengajak naik motor, sikapmu ....",
+      "pilihan": {
+        "A": "langsung ikut naik",
+        "B": "menerima permennya",
+        "C": "menolak dan segera menjauh ke guru/orang tua",
+        "D": "diam di pojok sepi"
+      },
+      "kunci": "C",
+      "pembahasan": "Jangan pernah ikut orang asing tanpa izin orang tua.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg09",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Menutup pintu kamar mandi saat mandi atau ganti baju bertujuan untuk ....",
+      "pilihan": {
+        "A": "menjaga privasi dan kesopanan tubuh",
+        "B": "biar air penuh",
+        "C": "biar gelap",
+        "D": "bermain petak umpet"
+      },
+      "kunci": "A",
+      "pembahasan": "Mengganti baju dilakukan di tempat tertutup.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg10",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Pakaian yang sopan berguna untuk ....",
+      "pilihan": {
+        "A": "melindungi dan menutup tubuh",
+        "B": "pamer kekayaan",
+        "C": "mengotori badan",
+        "D": "supaya berat"
+      },
+      "kunci": "A",
+      "pembahasan": "Pakaian melindungi dari panas, dingin, dan menjaga kehormatan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg11",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Di dalam lagu anak \"Sentuhan Boleh\", bagian yang boleh disentuh adalah ....",
+      "pilihan": {
+        "A": "mulut dan dada",
+        "B": "kepala, tangan, kaki",
+        "C": "bagian baju dalam",
+        "D": "semua bagian"
+      },
+      "kunci": "B",
+      "pembahasan": "Kepala, tangan, kaki boleh disentuh dengan kasih sayang dan sopan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg12",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Jika sepulang sekolah ayah/ibu belum menjemput, kita menunggu di ....",
+      "pilihan": {
+        "A": "ikut orang tidak dikenal",
+        "B": "pinggir jalan raya jauh",
+        "C": "jalan pulang sendiri tanpa izin",
+        "D": "dalam area sekolah dekat guru/satpam"
+      },
+      "kunci": "D",
+      "pembahasan": "Menunggu di dalam sekolah jauh lebih aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b8-s1-pg13",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Mencium atau memeluk teman secara paksa adalah perilaku ....",
+      "pilihan": {
+        "A": "lucu",
+        "B": "wajib dilakukan",
+        "C": "bagus sekali",
+        "D": "tidak boleh (tidak sopan)"
+      },
+      "kunci": "D",
+      "pembahasan": "Kita juga harus menghormati batas tubuh teman.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s1-pg14",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Jika seseorang menyuruhmu \"jangan bilang ibu ya\" setelah berbuat aneh, kamu harus ....",
+      "pilihan": {
+        "A": "tetap bercerita jujur kepada ibu/ayah",
+        "B": "takut bicara",
+        "C": "ikut lagi besok",
+        "D": "menuruti rahasianya"
+      },
+      "kunci": "A",
+      "pembahasan": "Rahasia yang membuat tidak nyaman wajib diceritakan ke orang tua.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s1-pg15",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Menghafal nama lengkap ayah, ibu, dan nomor telepon penting untuk ....",
+      "pilihan": {
+        "A": "keamanan jika tersesat atau darurat",
+        "B": "lomba lari",
+        "C": "bermain game",
+        "D": "menggambar"
+      },
+      "kunci": "A",
+      "pembahasan": "Informasi darurat membantu petugas menghubungi orang tua.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s1-pg16",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Bersalaman dan mencium tangan orang tua sebelum berangkat sekolah adalah ....",
+      "pilihan": {
+        "A": "kesalahan",
+        "B": "sentuhan aman dan tanda hormat",
+        "C": "sentuhan berbahaya",
+        "D": "larangan"
+      },
+      "kunci": "B",
+      "pembahasan": "Salim kepada orang tua adalah budaya sopan santun Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s1-pg17",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Alat indra di kepala yang digunakan untuk mendengar adalah ....",
+      "pilihan": {
+        "A": "hidung",
+        "B": "telinga",
+        "C": "mata",
+        "D": "lidah"
+      },
+      "kunci": "B",
+      "pembahasan": "Telinga ada dua di kanan dan kiri kepala.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s1-pg18",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Alat indra yang digunakan untuk mencium bau adalah ....",
+      "pilihan": {
+        "A": "telinga",
+        "B": "mata",
+        "C": "hidung",
+        "D": "tangan"
+      },
+      "kunci": "C",
+      "pembahasan": "Hidung untuk bernapas dan mencium aroma.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b8-s1-pg19",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Alat indra untuk mengecap rasa manis, asin, asam, pahit adalah ....",
+      "pilihan": {
+        "A": "kulit",
+        "B": "mata",
+        "C": "hidung",
+        "D": "lidah"
+      },
+      "kunci": "D",
+      "pembahasan": "Lidah berada di dalam mulut.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b8-s1-pg20",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Cara bersyukur atas tubuh yang sehat pemberian Tuhan adalah ....",
+      "pilihan": {
+        "A": "bermain berbahaya",
+        "B": "jajan sembarangan",
+        "C": "tidak mau mandi",
+        "D": "merawat dan menjaga tubuh dengan baik"
+      },
+      "kunci": "D",
+      "pembahasan": "Menjaga tubuh aman dan bersih adalah bentuk syukur.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b8-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Bagian Tubuh Pribadi & Menjaga Diri",
+      "soal": "Tuliskan kembali pengertian tentang \"Bagian Tubuh Pribadi & Menjaga Diri\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Tubuh kita sangat berharga dan wajib dijaga. Ada bagian tubuh pribadi (yang tertutup baju dalam) yang TIDAK boleh dilihat atau disentuh orang lain.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Bagian Tubuh Pribadi & Menjaga Diri",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Bagian Tubuh Pribadi & Menjaga Diri\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Bagian tubuh yang boleh disentuh sopan: kepala (usapan kasih orang tua), tangan (bersalaman), kaki. 2) Bagian tubuh pribadi (TIDAK boleh disentuh): mulut, dada, area kemaluan, dan pantat.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Bagian Tubuh Pribadi & Menjaga Diri\"!",
+      "skor": 12,
+      "kunci": "1) Tubuhku berharga, aku harus menjaganya. 2) Sentuhan boleh (sopan): kepala, tangan, dan kaki.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Bagian pribadi\"!",
+      "skor": 8,
+      "kunci": "Bagian pribadi artinya bagian tubuh yang tertutup baju dalam.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Sentuhan aman\"!",
+      "skor": 8,
+      "kunci": "Sentuhan aman artinya sentuhan sopan yang membuat nyaman.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Berani berkata tidak\"!",
+      "skor": 10,
+      "kunci": "Katakan tidak jika ada sentuhan tidak sopan.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Sentuhan tidak boleh\"!",
+      "skor": 10,
+      "kunci": "Sentuhan tidak boleh: mulut, dada, kemaluan, dan pantat (tertutup baju dalam).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b8-s1-ur08",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Lengkapi dengan jawaban singkat: Bagian tubuh yang tertutup pakaian dalam disebut bagian tubuh ____",
+      "skor": 8,
+      "kunci": "pribadi",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b8-s1-ur09",
+      "indikator": "Peserta didik dapat membedakan bagian tubuh yang boleh dan tidak boleh disentuh orang lain (sentuhan aman & tidak aman).",
+      "soal": "Jawablah dengan singkat dan jelas: Selain area tertutup baju dalam, bagian wajah yang tidak boleh disentuh sembarangan adalah ____",
+      "skor": 10,
+      "kunci": "mulut",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b8-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Bagian Tubuh Pribadi & Menjaga Diri\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Jika ada yang menyentuh tidak sopan: katakan TIDAK!, segera lari, dan lapor ke orang tua atau guru.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

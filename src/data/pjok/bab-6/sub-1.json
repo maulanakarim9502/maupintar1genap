@@ -1,0 +1,551 @@
+{
+  "id": "pjok-bab6-sub1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 6,
+  "babJudul": "Aktivitas Pengenalan Air",
+  "subBabNo": 1,
+  "subBabJudul": "Bermain di Air Dangkal",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Keterampilan Gerak: Mengenal aktivitas bermain di air dangkal dan mematuhi aturan keselamatan di kolam renang."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 6, hlm. 155–176",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Dangkal",
+      "arti": "Tidak dalam (aman untuk berdiri anak)",
+      "contohKalimat": "Anak kelas 1 berlatih di kolam dangkal."
+    },
+    {
+      "istilah": "Pelampung",
+      "arti": "Alat bantu agar tubuh mengapung di air",
+      "contohKalimat": "Ban renang dan papan luncur adalah pelampung."
+    },
+    {
+      "istilah": "Mengapung",
+      "arti": "Berada di permukaan air, tidak tenggelam",
+      "contohKalimat": "Pelampung membantu kita mengapung."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Siapa yang pernah bermain di kolam renang bersama keluarga?",
+    "Mengapa anak kelas 1 harus berlatih di kolam yang dangkal?"
+  ],
+  "pengertian": "Pengenalan air adalah latihan awal bermain di kolam renang dangkal agar tubuh terbiasa dengan air dan tidak takut sebelum belajar berenang.",
+  "contoh": [
+    "Duduk di tepi kolam sambil menggerak-gerakkan kaki di air.",
+    "Berjalan pelan di kolam renang yang dangkal (setinggi lutut/pinggang).",
+    "Membasuh wajah dengan air dan meniup gelembung di permukaan air.",
+    "Berlatih memegang papan luncur (pelampung) didampingi guru/orang tua."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+        "Ayo pikirkan sejenak: Siapa yang pernah bermain di kolam renang bersama keluarga? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Bermain di Air Dangkal! Pengenalan air adalah latihan awal bermain di kolam renang dangkal agar tubuh terbiasa dengan air dan tidak takut sebelum belajar berenang.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Duduk di tepi kolam sambil menggerak-gerakkan kaki di air.",
+        "Berjalan pelan di kolam renang yang dangkal (setinggi lutut/pinggang).",
+        "Membasuh wajah dengan air dan meniup gelembung di permukaan air.",
+        "Berlatih memegang papan luncur (pelampung) didampingi guru/orang tua."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Latihan Pengenalan Air)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Bermain di Air Dangkal. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Latihan Pengenalan Air",
+        "headers": [
+          "Latihan",
+          "Tujuan"
+        ],
+        "rows": [
+          [
+            "Duduk tepi kolam, gerak kaki",
+            "Membiasakan kaki di dalam air"
+          ],
+          [
+            "Berjalan di air dangkal",
+            "Melatih keseimbangan di air"
+          ],
+          [
+            "Meniup air (gelembung)",
+            "Melatih pernapasan mulut & hidung"
+          ],
+          [
+            "Berpegangan tepi kolam",
+            "Melatih rasa berani dan aman"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Bermain di Air Dangkal\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Anak kelas 1 hanya boleh berlatih di kolam renang yang dangkal.",
+    "Wajib didampingi guru, pelatih, atau orang tua saat di air.",
+    "Alat bantu renang: pelampung ban, papan luncur, kacamata renang.",
+    "Pemanasan dilakukan sebelum masuk kolam agar otot tidak kram.",
+    "Meniup air membuat gelembung melatih cara bernapas di kolam."
+  ],
+  "tahukahKamu": "Air memberikan gaya dorong ke atas sehingga tubuh kita terasa lebih ringan saat berjalan di kolam!",
+  "rangkuman": [
+    "Pengenalan air adalah latihan awal bermain di kolam renang dangkal agar tubuh terbiasa dengan air dan tidak takut sebelum belajar berenang.",
+    "Anak kelas 1 hanya boleh berlatih di kolam renang yang dangkal.",
+    "Wajib didampingi guru, pelatih, atau orang tua saat di air.",
+    "Alat bantu renang: pelampung ban, papan luncur, kacamata renang."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Berolahraga ceria dan melakukan pemanasan sebelum masuk ke air (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Bermain di Air Dangkal untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, happy Indonesian kids doing warm up stretches outdoors, clean white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 6, tentang Bermain di Air Dangkal. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-6-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b6-s1-pg01",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Latihan awal membiasakan diri di dalam air disebut ....",
+      "pilihan": {
+        "A": "lompat tali",
+        "B": "pengenalan air",
+        "C": "lari jauh",
+        "D": "main catur"
+      },
+      "kunci": "B",
+      "pembahasan": "Pengenalan air membantu anak berani dan nyaman di air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg02",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Anak kelas 1 harus berlatih renang di kolam yang ....",
+      "pilihan": {
+        "A": "sangat dalam",
+        "B": "dangkal",
+        "C": "berarus deras",
+        "D": "keruh"
+      },
+      "kunci": "B",
+      "pembahasan": "Kolam dangkal memungkinkan kaki anak menapak aman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg03",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Saat bermain di kolam renang, kita wajib didampingi oleh ....",
+      "pilihan": {
+        "A": "orang tua atau guru",
+        "B": "sendirian saja",
+        "C": "adik bayi",
+        "D": "tidak perlu siapapun"
+      },
+      "kunci": "A",
+      "pembahasan": "Pengawasan orang dewasa mencegah kecelakaan air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg04",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Alat bantu agar tubuh tidak mudah tenggelam di air adalah ....",
+      "pilihan": {
+        "A": "batu besar",
+        "B": "pelampung",
+        "C": "tas berat",
+        "D": "sepatu bot"
+      },
+      "kunci": "B",
+      "pembahasan": "Pelampung berisi udara sehingga membantu mengapung.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg05",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Alat yang dipakai di mata agar tidak perih terkena air kolam adalah ....",
+      "pilihan": {
+        "A": "kacamata renang",
+        "B": "masker kain",
+        "C": "kacamata hitam kaca",
+        "D": "topi sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Kacamata renang melindungi mata di dalam air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg06",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Pakaian yang paling tepat saat berenang adalah ....",
+      "pilihan": {
+        "A": "seragam sekolah",
+        "B": "celana jeans berat",
+        "C": "jaket tebal",
+        "D": "baju renang"
+      },
+      "kunci": "D",
+      "pembahasan": "Baju renang ringan dan mudah digerakkan di air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg07",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Sebelum masuk ke kolam renang, kita wajib melakukan ....",
+      "pilihan": {
+        "A": "pemanasan",
+        "B": "berlari di pinggir licin",
+        "C": "makan sampai kekenyangan",
+        "D": "tidur"
+      },
+      "kunci": "A",
+      "pembahasan": "Pemanasan mencegah otot kram saat di air dingin.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg08",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Duduk di pinggir kolam lalu menendang-nendang air melatih otot ....",
+      "pilihan": {
+        "A": "rambut",
+        "B": "gigi",
+        "C": "telinga",
+        "D": "kaki"
+      },
+      "kunci": "D",
+      "pembahasan": "Gerakan kaki naik-turun melatih tungkai untuk berenang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg09",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Latihan meniup permukaan air hingga muncul gelembung melatih ....",
+      "pilihan": {
+        "A": "melompat",
+        "B": "pernapasan",
+        "C": "berhitung",
+        "D": "menulis"
+      },
+      "kunci": "B",
+      "pembahasan": "Pemula belajar membuang napas perlahan di air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg10",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Papan luncur (kickboard) dipegang menggunakan kedua ....",
+      "pilihan": {
+        "A": "lutut",
+        "B": "telinga",
+        "C": "tangan",
+        "D": "kaki"
+      },
+      "kunci": "C",
+      "pembahasan": "Tangan memegang papan luncur sambil kaki digerakkan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg11",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Sebelum mencebur ke kolam, sebaiknya tubuh dibilas air agar ....",
+      "pilihan": {
+        "A": "cepat lapar",
+        "B": "kolam jadi penuh",
+        "C": "baju jadi kotor",
+        "D": "bersih dan tidak kaget suhu dingin"
+      },
+      "kunci": "D",
+      "pembahasan": "Membilas badan menjaga kebersihan air kolam.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg12",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Saat berjalan di dalam air, gerakan terasa ... daripada di darat.",
+      "pilihan": {
+        "A": "lebih berat/pelan",
+        "B": "terbang",
+        "C": "sama seperti meluncur es",
+        "D": "lebih cepat sekali"
+      },
+      "kunci": "A",
+      "pembahasan": "Air menahan gerakan sehingga bagus melatih kekuatan kaki.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b6-s1-pg13",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Sesudah selesai berenang, kita harus segera ....",
+      "pilihan": {
+        "A": "mandi bilas air bersih dan sabun",
+        "B": "tidak ganti baju",
+        "C": "bermain tanah",
+        "D": "langsung tidur basah-basahan"
+      },
+      "kunci": "A",
+      "pembahasan": "Membilas air kolam mencegah kulit kering dan gatal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg14",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Lawan kata dari kolam \"dangkal\" adalah kolam ....",
+      "pilihan": {
+        "A": "bersih",
+        "B": "biru",
+        "C": "dalam",
+        "D": "lebar"
+      },
+      "kunci": "C",
+      "pembahasan": "Dangkal berlawanan dengan dalam.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg15",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Bolehkah anak kelas 1 bermain berenang sendiri di Sungai Porong?",
+      "pilihan": {
+        "A": "boleh setiap sore",
+        "B": "sangat aman",
+        "C": "tidak boleh karena berbahaya",
+        "D": "boleh saat banjir"
+      },
+      "kunci": "C",
+      "pembahasan": "Sungai besar berarus deras dan dalam, sangat berbahaya untuk anak.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg16",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Jika masuk kolam pertama kali masih takut, kita bisa berpegangan pada ....",
+      "pilihan": {
+        "A": "awan",
+        "B": "air saja",
+        "C": "kaki teman lain",
+        "D": "tepi kolam atau tangan guru"
+      },
+      "kunci": "D",
+      "pembahasan": "Tepi kolam kokoh untuk pegangan pengenalan air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg17",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Saat berada di dalam air, kita TIDAK boleh ....",
+      "pilihan": {
+        "A": "tersenyum",
+        "B": "meminum air kolam",
+        "C": "mendengar aba-aba guru",
+        "D": "memakai pelampung"
+      },
+      "kunci": "B",
+      "pembahasan": "Air kolam renang bukan air minum.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg18",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Contoh permainan air yang aman di kolam dangkal adalah ....",
+      "pilihan": {
+        "A": "mendorong teman ke kolam dalam",
+        "B": "menenggelamkan kepala teman",
+        "C": "saling melempar bola plastik",
+        "D": "berlari di lantai licin"
+      },
+      "kunci": "C",
+      "pembahasan": "Melempar bola plastik seru dan aman.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b6-s1-pg19",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Manfaat olahraga berenang bagi anak adalah ....",
+      "pilihan": {
+        "A": "membuat mudah sakit",
+        "B": "membuat malas belajar",
+        "C": "melatih pernapasan dan tubuh kuat",
+        "D": "membuat kaku"
+      },
+      "kunci": "C",
+      "pembahasan": "Berenang melatih hampir seluruh otot tubuh.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b6-s1-pg20",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Saat mengambil napas sebelum memasukkan wajah ke air, kita hirup melalui ....",
+      "pilihan": {
+        "A": "mata",
+        "B": "telinga",
+        "C": "kaki",
+        "D": "mulut"
+      },
+      "kunci": "D",
+      "pembahasan": "Dalam renang, udara dihirup lewat mulut agar air tidak tersedak ke hidung.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b6-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Bermain di Air Dangkal",
+      "soal": "Tuliskan kembali pengertian tentang \"Bermain di Air Dangkal\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Pengenalan air adalah latihan awal bermain di kolam renang dangkal agar tubuh terbiasa dengan air dan tidak takut sebelum belajar berenang.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Bermain di Air Dangkal",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Bermain di Air Dangkal\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Duduk di tepi kolam sambil menggerak-gerakkan kaki di air. 2) Berjalan pelan di kolam renang yang dangkal (setinggi lutut/pinggang).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Bermain di Air Dangkal\"!",
+      "skor": 12,
+      "kunci": "1) Anak kelas 1 hanya boleh berlatih di kolam renang yang dangkal. 2) Wajib didampingi guru, pelatih, atau orang tua saat di air.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Dangkal\"!",
+      "skor": 8,
+      "kunci": "Dangkal artinya tidak dalam (aman untuk berdiri anak).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Pelampung\"!",
+      "skor": 8,
+      "kunci": "Pelampung artinya alat bantu agar tubuh mengapung di air.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Mengapung\"!",
+      "skor": 10,
+      "kunci": "Pelampung membantu kita mengapung.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Alat bantu renang\"!",
+      "skor": 10,
+      "kunci": "Alat bantu renang: pelampung ban, papan luncur, kacamata renang.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b6-s1-ur08",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Lengkapi dengan jawaban singkat: Latihan awal membiasakan diri di dalam air disebut ____",
+      "skor": 8,
+      "kunci": "pengenalan air",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b6-s1-ur09",
+      "indikator": "Peserta didik dapat menyebutkan contoh aktivitas pengenalan air di kolam dangkal dengan aman.",
+      "soal": "Jawablah dengan singkat dan jelas: Alat bantu agar tubuh tidak mudah tenggelam di air adalah ____",
+      "skor": 10,
+      "kunci": "pelampung",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b6-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Bermain di Air Dangkal\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Berlatih memegang papan luncur (pelampung) didampingi guru/orang tua.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

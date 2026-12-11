@@ -1,0 +1,566 @@
+{
+  "id": "bjawa-bab4-sub1",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 4,
+  "babJudul": "Kulawargaku (Keluargaku)",
+  "subBabNo": 1,
+  "subBabJudul": "Anggota Kulawarga lan Basa Ngoko–Krama",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Mengenal kosakata anggota keluarga, unggah-ungguh basa ngoko–krama sederhana, serta memahami ukara prentah (perintah) dan ukara panjaluk (permintaan)."
+  ],
+  "atp": [
+    "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 4, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kulawarga",
+      "arti": "Keluarga",
+      "contohKalimat": "Kulawargaku manggon ing Porong."
+    },
+    {
+      "istilah": "Eyang kakung / putri",
+      "arti": "Kakek / Nenek",
+      "contohKalimat": "Eyang kakung lan eyang putri tindak pengajian."
+    },
+    {
+      "istilah": "Matur nuwun",
+      "arti": "Terima kasih (krama)",
+      "contohKalimat": "Matur nuwun, Bu, sampun maringi buku."
+    },
+    {
+      "istilah": "Nuwun sewu",
+      "arti": "Permisi (krama)",
+      "contohKalimat": "Nuwun sewu, Pak, badhe liwat."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Sapa wae anggota kulawargamu ing omah?",
+    "Apa basa kramane tembung \"mangan\" lan \"turu\" kanggo Simbah?"
+  ],
+  "pengertian": "Kulawarga yaiku wong-wong sing manggon saomah (bapak, ibu, mas/mbak, adhik, simbah). Basa NGOKO kanggo kanca sebaya, dene basa KRAMA kanggo matur marang wong tuwa lan guru.",
+  "contoh": [
+    "Bapak / Rama (ayah), Ibu, Mas / Kangmas (kakak lk), Mbak / Mbakyu (kakak pr), Adhik (adik).",
+    "Eyang / Simbah kakung (kakek), Eyang / Simbah putri (nenek), Paklik / Bulik (paman/bibi).",
+    "Ngoko → Krama: mangan → dhahar; turu → sare; lunga → tindak; teka → rawuh.",
+    "Matur nuwun (terima kasih), Nuwun sewu (permisi), Nyuwun pangapunten (minta maaf)."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+        "Ayo pikirkan sejenak: Sapa wae anggota kulawargamu ing omah? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Anggota Kulawarga lan Basa Ngoko–Krama! Kulawarga yaiku wong-wong sing manggon saomah (bapak, ibu, mas/mbak, adhik, simbah). Basa NGOKO kanggo kanca sebaya, dene basa KRAMA kanggo matur marang wong tuwa lan guru.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Bapak / Rama (ayah), Ibu, Mas / Kangmas (kakak lk), Mbak / Mbakyu (kakak pr), Adhik (adik).",
+        "Eyang / Simbah kakung (kakek), Eyang / Simbah putri (nenek), Paklik / Bulik (paman/bibi).",
+        "Ngoko → Krama: mangan → dhahar; turu → sare; lunga → tindak; teka → rawuh.",
+        "Matur nuwun (terima kasih), Nuwun sewu (permisi), Nyuwun pangapunten (minta maaf)."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Anggota Kulawarga & Tembung Ngoko–Krama)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Anggota Kulawarga lan Basa Ngoko–Krama. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Anggota Kulawarga & Tembung Ngoko–Krama",
+        "headers": [
+          "Basa Indonesia",
+          "Ngoko / Umume",
+          "Krama Inggil (kanggo Wong Tuwa)"
+        ],
+        "rows": [
+          [
+            "Ayah / Ibu",
+            "Bapak / Ibu",
+            "Rama / Ibu (ngajeni)"
+          ],
+          [
+            "Kakek / Nenek",
+            "Simbah lanang / wadon",
+            "Eyang kakung / Eyang putri"
+          ],
+          [
+            "Makan / Minum",
+            "mangan / ngombe",
+            "dhahar / ngunjuk"
+          ],
+          [
+            "Tidur / Pergi",
+            "turu / lunga",
+            "sare / tindak"
+          ],
+          [
+            "Datang / Duduk",
+            "teka / lungguh",
+            "rawuh / pinarak (lenggah)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Anggota Kulawarga lan Basa Ngoko–Krama\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Kulawarga = keluarga; Mas = kakak lk; Mbak = kakak pr; Adhik = adik.",
+    "Simbah kakung = kakek; Simbah putri = nenek; Paklik/Bulik = adik ayah/ibu.",
+    "Basa ngoko kanggo kanca sebaya; basa krama kanggo wong tuwa lan guru.",
+    "Mangan → dhahar; Ngombe → ngunjuk; Turu → sare; Lunga → tindak.",
+    "Matur nuwun = terima kasih; Nuwun sewu = permisi; Nyuwun pangapunten = maaf."
+  ],
+  "tahukahKamu": "Ing tlatah Sidoarjo lan Porong, celukan akrab kanggo kakak laki-laki kerep disebut \"Cak\" utawa \"Mas\" lan kakak perempuan \"Ning\" utawa \"Mbak\"!",
+  "rangkuman": [
+    "Kulawarga yaiku wong-wong sing manggon saomah (bapak, ibu, mas/mbak, adhik, simbah). Basa NGOKO kanggo kanca sebaya, dene basa KRAMA kanggo matur marang wong tuwa lan guru.",
+    "Kulawarga = keluarga; Mas = kakak lk; Mbak = kakak pr; Adhik = adik.",
+    "Simbah kakung = kakek; Simbah putri = nenek; Paklik/Bulik = adik ayah/ibu.",
+    "Basa ngoko kanggo kanca sebaya; basa krama kanggo wong tuwa lan guru."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Anak-anak Jawa Timur urip rukun lan matur nganggo basa krama sopan (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Anggota Kulawarga lan Basa Ngoko–Krama untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, smiling East Java Indonesian children playing and greeting politely, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 4, tentang Anggota Kulawarga lan Basa Ngoko–Krama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-4-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b4-s1-pg01",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Tembung \"kulawarga\" tegese ....",
+      "pilihan": {
+        "A": "keluarga",
+        "B": "sekolah",
+        "C": "kanca",
+        "D": "pasar"
+      },
+      "kunci": "A",
+      "pembahasan": "Kulawarga artinya keluarga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg02",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Kakak laki-laki ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "bulik",
+        "B": "mas / kangmas",
+        "C": "mbak",
+        "D": "adhik"
+      },
+      "kunci": "B",
+      "pembahasan": "Mas / kangmas = kakak laki-laki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg03",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Kakak perempuan ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "mbak / mbakyu",
+        "B": "eyang kakung",
+        "C": "paklik",
+        "D": "mas"
+      },
+      "kunci": "A",
+      "pembahasan": "Mbak / mbakyu = kakak perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg04",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Kakek (bapake bapak utawa ibu) ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "adhik",
+        "B": "simbah / eyang kakung",
+        "C": "eyang putri",
+        "D": "paklik"
+      },
+      "kunci": "B",
+      "pembahasan": "Kakung artinya laki-laki.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg05",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Nenek (ibune bapak utawa ibu) ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "simbah / eyang putri",
+        "B": "eyang kakung",
+        "C": "pakdhe",
+        "D": "mas"
+      },
+      "kunci": "A",
+      "pembahasan": "Putri artinya perempuan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg06",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Adike bapak utawa ibu sing lanang diarani ....",
+      "pilihan": {
+        "A": "bulik",
+        "B": "paklik",
+        "C": "pakdhe",
+        "D": "mbak"
+      },
+      "kunci": "B",
+      "pembahasan": "Paklik (bapak cilik) = paman lebih muda.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg07",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Adike bapak utawa ibu sing wadon diarani ....",
+      "pilihan": {
+        "A": "budhe",
+        "B": "eyang",
+        "C": "bulik",
+        "D": "paklik"
+      },
+      "kunci": "C",
+      "pembahasan": "Bulik (ibu cilik) = bibi lebih muda.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg08",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Kakake bapak utawa ibu sing lanang diarani ....",
+      "pilihan": {
+        "A": "mas",
+        "B": "paklik",
+        "C": "adhik",
+        "D": "pakdhe"
+      },
+      "kunci": "D",
+      "pembahasan": "Pakdhe (bapak gedhe) = paman lebih tua.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg09",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Anak paling cilik (terakhir) ing kulawarga diarani anak ....",
+      "pilihan": {
+        "A": "mbarep",
+        "B": "tuwa",
+        "C": "ragil (wuragil)",
+        "D": "gedhe"
+      },
+      "kunci": "C",
+      "pembahasan": "Mbarep = sulung; ragil = bungsu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg10",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Basa sing digunakake matur marang wong tuwa lan guru yaiku basa ....",
+      "pilihan": {
+        "A": "krama",
+        "B": "bengok",
+        "C": "ngoko kasar",
+        "D": "guyon"
+      },
+      "kunci": "A",
+      "pembahasan": "Basa krama luwih sopan kanggo wong sing luwih tuwa.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg11",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Basa sing biasa digunakake ngomong karo kanca sebaya yaiku basa ....",
+      "pilihan": {
+        "A": "asing",
+        "B": "sandi",
+        "C": "ngoko",
+        "D": "krama inggil"
+      },
+      "kunci": "C",
+      "pembahasan": "Basa ngoko akrab kanggo kanca saumuran.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg12",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "\"Terima kasih\" ing Basa Jawa sopan yaiku ....",
+      "pilihan": {
+        "A": "matur nuwun",
+        "B": "nuwun sewu",
+        "C": "sugeng enjang",
+        "D": "monggo"
+      },
+      "kunci": "A",
+      "pembahasan": "Matur nuwun = terima kasih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b4-s1-pg13",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "\"Permisi\" yen liwat ing ngarepe wong tuwa yaiku ....",
+      "pilihan": {
+        "A": "sugeng dalu",
+        "B": "matur nuwun",
+        "C": "ora apa-apa",
+        "D": "nuwun sewu"
+      },
+      "kunci": "D",
+      "pembahasan": "Nuwun sewu diucapake karo rada mbungkuk.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s1-pg14",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "\"Minta maaf\" ing Basa Jawa krama yaiku ....",
+      "pilihan": {
+        "A": "matur nuwun",
+        "B": "sugeng siang",
+        "C": "nyuwun pangapunten",
+        "D": "tindak"
+      },
+      "kunci": "C",
+      "pembahasan": "Nyuwun pangapunten = mohon maaf.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s1-pg15",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "\"Selamat pagi\" ing Basa Jawa yaiku ....",
+      "pilihan": {
+        "A": "sugeng dalu",
+        "B": "sugeng enjang",
+        "C": "sugeng siang",
+        "D": "sugeng sonten"
+      },
+      "kunci": "B",
+      "pembahasan": "Enjang = pagi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s1-pg16",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Basa kramane \"mangan\" (makan) kanggo Ibu yaiku ....",
+      "pilihan": {
+        "A": "ngunjuk",
+        "B": "dhahar",
+        "C": "tindak",
+        "D": "sare"
+      },
+      "kunci": "B",
+      "pembahasan": "Ibu lagi dhahar sega pecel.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s1-pg17",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Basa kramane \"turu\" (tidur) kanggo Simbah yaiku ....",
+      "pilihan": {
+        "A": "rawuh",
+        "B": "lenggah",
+        "C": "dhahar",
+        "D": "sare"
+      },
+      "kunci": "D",
+      "pembahasan": "Simbah sampun sare.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s1-pg18",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Basa kramane \"lunga\" (pergi) kanggo Bapak yaiku ....",
+      "pilihan": {
+        "A": "ngombe",
+        "B": "dhahar",
+        "C": "sare",
+        "D": "tindak"
+      },
+      "kunci": "D",
+      "pembahasan": "Bapak tindak menyang Pasar Porong.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b4-s1-pg19",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Basa kramane \"teka\" (datang) kanggo Bu Guru yaiku ....",
+      "pilihan": {
+        "A": "lunga",
+        "B": "turu",
+        "C": "mangan",
+        "D": "rawuh"
+      },
+      "kunci": "D",
+      "pembahasan": "Bu Guru sampun rawuh ing kelas.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b4-s1-pg20",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Ukara sing bener kanggo ngurmati wong tuwa yaiku ....",
+      "pilihan": {
+        "A": "Ibu sampun mangan.",
+        "B": "Simbah lagi turu.",
+        "C": "Ibu sampun dhahar.",
+        "D": "Aku sampun dhahar."
+      },
+      "kunci": "C",
+      "pembahasan": "Dhahar krama inggil mung kanggo wong sing diajeni (ibu/bapak/simbah).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b4-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Anggota Kulawarga lan Basa Ngoko–Krama",
+      "soal": "Tuliskan kembali pengertian tentang \"Anggota Kulawarga lan Basa Ngoko–Krama\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Kulawarga yaiku wong-wong sing manggon saomah (bapak, ibu, mas/mbak, adhik, simbah). Basa NGOKO kanggo kanca sebaya, dene basa KRAMA kanggo matur marang wong tuwa lan guru.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Anggota Kulawarga lan Basa Ngoko–Krama",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Anggota Kulawarga lan Basa Ngoko–Krama\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Bapak / Rama (ayah), Ibu, Mas / Kangmas (kakak lk), Mbak / Mbakyu (kakak pr), Adhik (adik). 2) Eyang / Simbah kakung (kakek), Eyang / Simbah putri (nenek), Paklik / Bulik (paman/bibi).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Anggota Kulawarga lan Basa Ngoko–Krama\"!",
+      "skor": 12,
+      "kunci": "1) Kulawarga = keluarga; Mas = kakak lk; Mbak = kakak pr; Adhik = adik. 2) Simbah kakung = kakek; Simbah putri = nenek; Paklik/Bulik = adik ayah/ibu.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Kulawarga\"!",
+      "skor": 8,
+      "kunci": "Kulawarga artinya keluarga.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Eyang kakung / putri\"!",
+      "skor": 8,
+      "kunci": "Eyang kakung / putri artinya kakek / nenek.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Matur nuwun\"!",
+      "skor": 10,
+      "kunci": "Matur nuwun, Bu, sampun maringi buku.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Basa ngoko kanggo kanca sebaya; basa krama kanggo wong tuwa lan guru\"!",
+      "skor": 10,
+      "kunci": "Basa ngoko kanggo kanca sebaya; basa krama kanggo wong tuwa lan guru.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b4-s1-ur08",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Lengkapi dengan jawaban singkat: Tembung \"kulawarga\" tegese ____",
+      "skor": 8,
+      "kunci": "keluarga",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b4-s1-ur09",
+      "indikator": "Siswa saged nyebataken anggota kulawarga lan mbedakaken tembung ngoko saha krama sederhana.",
+      "soal": "Jawablah dengan singkat dan jelas: Kakek (bapake bapak utawa ibu) ing Basa Jawa diarani ____",
+      "skor": 10,
+      "kunci": "simbah / eyang kakung",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b4-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Anggota Kulawarga lan Basa Ngoko–Krama\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Matur nuwun (terima kasih), Nuwun sewu (permisi), Nyuwun pangapunten (minta maaf).",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

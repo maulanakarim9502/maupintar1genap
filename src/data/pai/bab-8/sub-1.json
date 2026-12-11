@@ -1,0 +1,551 @@
+{
+  "id": "pai-bab8-sub1",
+  "mapelId": "pai",
+  "mapel": "Pendidikan Agama Islam & Budi Pekerti",
+  "babNo": 8,
+  "babJudul": "Aku Suka Berterima Kasih dan Disiplin",
+  "subBabNo": 1,
+  "subBabJudul": "Berterima Kasih kepada Sesama",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Akhlak: Membiasakan ucapan terima kasih kepada Allah dan sesama serta berperilaku disiplin dalam kehidupan sehari-hari."
+  ],
+  "atp": [
+    "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Agama Islam dan Budi Pekerti untuk SD Kelas I (Muhammad Nurzakun & Joko Santoso)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 113–128",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Terima kasih",
+      "arti": "Ungkapan rasa syukur atas kebaikan",
+      "contohKalimat": "Terima kasih sudah menolongku."
+    },
+    {
+      "istilah": "Bersyukur",
+      "arti": "Berterima kasih kepada Allah Swt.",
+      "contohKalimat": "Kita bersyukur punya tubuh yang sehat."
+    },
+    {
+      "istilah": "Jazakallahu khairan",
+      "arti": "Semoga Allah membalas dengan kebaikan",
+      "contohKalimat": "Ustaz mengajarkan doa terima kasih ini."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa yang kamu ucapkan jika diberi hadiah oleh ayah?",
+    "Bagaimana perasaanmu jika ada teman yang berterima kasih padamu?"
+  ],
+  "pengertian": "Berterima kasih adalah ucapan syukur dan rasa senang saat kita diberi sesuatu atau ditolong oleh orang lain.",
+  "contoh": [
+    "Mengucap \"Terima kasih, Bu\" setelah ibu menyiapkan sarapan bandeng goreng.",
+    "Mengucap \"Terima kasih\" saat teman meminjamkan penghapus.",
+    "Mengucap \"Alhamdulillah\" sebagai rasa terima kasih kepada Allah.",
+    "Mengucap \"Jazakallahu khairan\" artinya semoga Allah membalas kebaikanmu."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+        "Ayo pikirkan sejenak: Apa yang kamu ucapkan jika diberi hadiah oleh ayah? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Berterima Kasih kepada Sesama! Berterima kasih adalah ucapan syukur dan rasa senang saat kita diberi sesuatu atau ditolong oleh orang lain.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Mengucap \"Terima kasih, Bu\" setelah ibu menyiapkan sarapan bandeng goreng.",
+        "Mengucap \"Terima kasih\" saat teman meminjamkan penghapus.",
+        "Mengucap \"Alhamdulillah\" sebagai rasa terima kasih kepada Allah.",
+        "Mengucap \"Jazakallahu khairan\" artinya semoga Allah membalas kebaikanmu."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kapan Kita Berterima Kasih?)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PAI & BP sub bab Berterima Kasih kepada Sesama. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kapan Kita Berterima Kasih?",
+        "headers": [
+          "Situasi",
+          "Ucapan yang Tepat"
+        ],
+        "rows": [
+          [
+            "Mendapat nikmat sehat dari Allah",
+            "Alhamdulillah"
+          ],
+          [
+            "Diberi makanan atau hadiah",
+            "Terima kasih banyak"
+          ],
+          [
+            "Ditolong guru atau teman",
+            "Terima kasih sudah membantu"
+          ],
+          [
+            "Mendoakan orang yang menolong",
+            "Jazakallahu khairan"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Berterima Kasih kepada Sesama\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Berterima kasih kepada Allah disebut bersyukur.",
+    "Ucapan syukur kepada Allah adalah Alhamdulillah.",
+    "Kita berterima kasih saat diberi sesuatu atau ditolong.",
+    "Terima kasih diucapkan dengan wajah tersenyum dan sopan.",
+    "Orang yang berterima kasih disayang Allah dan teman."
+  ],
+  "tahukahKamu": "Nabi Muhammad saw. bersabda bahwa orang yang tidak berterima kasih kepada manusia berarti belum bersyukur kepada Allah.",
+  "rangkuman": [
+    "Berterima kasih adalah ucapan syukur dan rasa senang saat kita diberi sesuatu atau ditolong oleh orang lain.",
+    "Berterima kasih kepada Allah disebut bersyukur.",
+    "Ucapan syukur kepada Allah adalah Alhamdulillah.",
+    "Kita berterima kasih saat diberi sesuatu atau ditolong."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Mengucapkan terima kasih membuat pertemanan di sekolah semakin hangat (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Berterima Kasih kepada Sesama untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, two friendly Indonesian kids smiling in school yard sharing help, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PAI & BP, Bab 8, tentang Berterima Kasih kepada Sesama. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pai/bab-8-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pai-b8-s1-pg01",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Saat diberi pensil oleh ibu, kita mengucapkan ....",
+      "pilihan": {
+        "A": "selamat tinggal",
+        "B": "maaf",
+        "C": "terima kasih",
+        "D": "diam saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Mengucap terima kasih menghargai kebaikan ibu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg02",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Berterima kasih kepada Allah Swt. disebut ....",
+      "pilihan": {
+        "A": "bersyukur",
+        "B": "bermain",
+        "C": "berlomba",
+        "D": "berteriak"
+      },
+      "kunci": "A",
+      "pembahasan": "Bersyukur adalah wujud terima kasih kepada Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg03",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Ucapan terima kasih kepada Allah adalah ....",
+      "pilihan": {
+        "A": "Alhamdulillah",
+        "B": "Sampai jumpa",
+        "C": "Permisi",
+        "D": "Halo"
+      },
+      "kunci": "A",
+      "pembahasan": "Alhamdulillah artinya segala puji bagi Allah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg04",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Ketika mengucap terima kasih, wajah kita sebaiknya ....",
+      "pilihan": {
+        "A": "cemberut",
+        "B": "membuang muka",
+        "C": "tersenyum ramah",
+        "D": "melotot"
+      },
+      "kunci": "C",
+      "pembahasan": "Senyuman membuat ucapan terima kasih terasa tulus.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg05",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Jika teman berkata \"terima kasih\", jawaban kita adalah ....",
+      "pilihan": {
+        "A": "pergi sana",
+        "B": "terserah",
+        "C": "tidak mau",
+        "D": "sama-sama"
+      },
+      "kunci": "D",
+      "pembahasan": "Sama-sama adalah balasan sopan atas ucapan terima kasih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg06",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Rina ditolong Rani mengambil buku yang jatuh. Rina mengucapkan ....",
+      "pilihan": {
+        "A": "terima kasih, Rani",
+        "B": "kenapa jatuh?",
+        "C": "awas kamu",
+        "D": "jangan pegang"
+      },
+      "kunci": "A",
+      "pembahasan": "Setiap pertolongan pantas dibalas terima kasih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg07",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Jazakallahu khairan adalah doa agar Allah membalas dengan ....",
+      "pilihan": {
+        "A": "kebaikan",
+        "B": "kesedihan",
+        "C": "kemarahan",
+        "D": "hukuman"
+      },
+      "kunci": "A",
+      "pembahasan": "Doa ini sering diucapkan umat Islam sebagai terima kasih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg08",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Setelah selesai makan nasi dan kerupuk udang, kita berterima kasih kepada ....",
+      "pilihan": {
+        "A": "sendok",
+        "B": "meja makan",
+        "C": "piring saja",
+        "D": "Allah dan orang tua"
+      },
+      "kunci": "D",
+      "pembahasan": "Allah pemberi rezeki dan orang tua yang menyiapkan makanan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg09",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Siapa yang paling berjasa merawat kita sejak bayi?",
+      "pilihan": {
+        "A": "pedagang mainan",
+        "B": "sopir bus",
+        "C": "orang tua (ayah dan ibu)",
+        "D": "tetangga jauh"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayah dan ibu wajib kita hormati dan syukuri jasanya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg10",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Di sekolah, kita berterima kasih kepada ... yang mengajar kita ....",
+      "pilihan": {
+        "A": "gerbang",
+        "B": "kursi",
+        "C": "guru",
+        "D": "papan tulis"
+      },
+      "kunci": "C",
+      "pembahasan": "Guru membimbing kita membaca, menulis, dan berakhlak baik.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg11",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Contoh perbuatan berterima kasih kepada guru adalah ....",
+      "pilihan": {
+        "A": "ramai saat pelajaran",
+        "B": "tidur di kelas",
+        "C": "belajar dengan sungguh-sungguh",
+        "D": "tidak mengerjakan tugas"
+      },
+      "kunci": "C",
+      "pembahasan": "Belajar rajin membuat guru senang dan bangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg12",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Kepada petugas kebersihan sekolah, kita juga harus ....",
+      "pilihan": {
+        "A": "mengabaikannya",
+        "B": "berterima kasih dan sopan",
+        "C": "membuang sampah sembarangan",
+        "D": "mengejeknya"
+      },
+      "kunci": "B",
+      "pembahasan": "Semua orang yang berjasa patut dihormati.",
+      "level": "mudah"
+    },
+    {
+      "id": "pai-b8-s1-pg13",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Perasaan orang yang menerima ucapan terima kasih adalah ....",
+      "pilihan": {
+        "A": "sedih",
+        "B": "senang dan dihargai",
+        "C": "takut",
+        "D": "marah"
+      },
+      "kunci": "B",
+      "pembahasan": "Ucapan terima kasih menumbuhkan rasa bahagia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg14",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Lawan dari sikap bersyukur adalah ....",
+      "pilihan": {
+        "A": "jujur",
+        "B": "kufur nikmat (tidak bersyukur)",
+        "C": "sabar",
+        "D": "ramah"
+      },
+      "kunci": "B",
+      "pembahasan": "Kita tidak boleh mengeluh terus dan melupakan nikmat Allah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg15",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Jika kita bersyukur, Allah berjanji akan ... nikmat-Nya ....",
+      "pilihan": {
+        "A": "mengurangi",
+        "B": "menambah",
+        "C": "menghapus",
+        "D": "mengambil semua"
+      },
+      "kunci": "B",
+      "pembahasan": "Allah menambah nikmat bagi hamba yang bersyukur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg16",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Ayah membelikan tas sekolah dari Tanggulangin. Sikap kita ....",
+      "pilihan": {
+        "A": "berterima kasih dan merawat tas",
+        "B": "mencoret tas",
+        "C": "marah minta lagi",
+        "D": "melempar tas"
+      },
+      "kunci": "A",
+      "pembahasan": "Merawat barang pemberian adalah bukti syukur.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg17",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Berterima kasih termasuk akhlak yang ....",
+      "pilihan": {
+        "A": "terlarang",
+        "B": "mulia dan terpuji",
+        "C": "sombong",
+        "D": "buruk"
+      },
+      "kunci": "B",
+      "pembahasan": "Berterima kasih sangat dianjurkan dalam agama.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg18",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Ucapan terima kasih harus diucapkan dengan suara ....",
+      "pilihan": {
+        "A": "berbisik marah",
+        "B": "sambil tertawa mengejek",
+        "C": "membentak",
+        "D": "lembut dan jelas"
+      },
+      "kunci": "D",
+      "pembahasan": "Suara lembut menunjukkan kesopanan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pai-b8-s1-pg19",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Selain lewat kata-kata, terima kasih kepada ibu bisa dilakukan dengan ....",
+      "pilihan": {
+        "A": "meminta jajan terus",
+        "B": "mengotori lantai",
+        "C": "menonton TV seharian",
+        "D": "membantu pekerjaan ringan di rumah"
+      },
+      "kunci": "D",
+      "pembahasan": "Membantu ibu adalah terima kasih lewat perbuatan.",
+      "level": "sulit"
+    },
+    {
+      "id": "pai-b8-s1-pg20",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Jika teman meminjamkan rautan, setelah selesai kita ....",
+      "pilihan": {
+        "A": "membuangnya",
+        "B": "memasukkan ke tas sendiri",
+        "C": "membiarkan hilang",
+        "D": "mengembalikan dan ucap terima kasih"
+      },
+      "kunci": "D",
+      "pembahasan": "Kembalikan barang pinjaman dengan utuh dan ucap terima kasih.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pai-b8-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Berterima Kasih kepada Sesama",
+      "soal": "Tuliskan kembali pengertian tentang \"Berterima Kasih kepada Sesama\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Berterima kasih adalah ucapan syukur dan rasa senang saat kita diberi sesuatu atau ditolong oleh orang lain.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Berterima Kasih kepada Sesama",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Berterima Kasih kepada Sesama\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Mengucap \"Terima kasih, Bu\" setelah ibu menyiapkan sarapan bandeng goreng. 2) Mengucap \"Terima kasih\" saat teman meminjamkan penghapus.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Berterima Kasih kepada Sesama\"!",
+      "skor": 12,
+      "kunci": "1) Berterima kasih kepada Allah disebut bersyukur. 2) Ucapan syukur kepada Allah adalah Alhamdulillah.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Terima kasih\"!",
+      "skor": 8,
+      "kunci": "Terima kasih artinya ungkapan rasa syukur atas kebaikan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Bersyukur\"!",
+      "skor": 8,
+      "kunci": "Bersyukur artinya berterima kasih kepada allah swt..",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Jazakallahu khairan\"!",
+      "skor": 10,
+      "kunci": "Ustaz mengajarkan doa terima kasih ini.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Kita berterima kasih saat diberi sesuatu atau ditolong\"!",
+      "skor": 10,
+      "kunci": "Kita berterima kasih saat diberi sesuatu atau ditolong.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pai-b8-s1-ur08",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Lengkapi dengan jawaban singkat: Saat diberi pensil oleh ibu, kita mengucapkan ____",
+      "skor": 8,
+      "kunci": "terima kasih",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b8-s1-ur09",
+      "indikator": "Peserta didik dapat membiasakan ucapan terima kasih saat menerima kebaikan.",
+      "soal": "Jawablah dengan singkat dan jelas: Ketika mengucap terima kasih, wajah kita sebaiknya ____",
+      "skor": 10,
+      "kunci": "tersenyum ramah",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pai-b8-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Berterima Kasih kepada Sesama\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Mengucap \"Jazakallahu khairan\" artinya semoga Allah membalas kebaikanmu.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

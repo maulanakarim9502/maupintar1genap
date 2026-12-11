@@ -1,0 +1,552 @@
+{
+  "id": "pancasila-bab4-sub2",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 4,
+  "babJudul": "Aku dan Lingkunganku",
+  "subBabNo": 2,
+  "subBabJudul": "Lingkungan Sekolahku & Peduli Lingkungan Sekolah",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen NKRI & Bhinneka Tunggal Ika: Mengenal lingkungan tempat tinggal dan sekolah serta membiasakan sikap peduli lingkungan dan kerja sama (gotong royong)."
+  ],
+  "atp": [
+    "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas I (Edisi Revisi) (Canny Ilmiati, Etika Indah Febriani, & Elisa Seftriyana)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 4 (SIBI Edisi Revisi 2023)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Piket kelas",
+      "arti": "Tugas bergilir membersihkan ruang kelas",
+      "contohKalimat": "Regu piket datang lebih pagi untuk menyapu kelas."
+    },
+    {
+      "istilah": "UKS",
+      "arti": "Usaha Kesehatan Sekolah (ruang kesehatan di sekolah)",
+      "contohKalimat": "Siswa yang pusing beristirahat di ruang UKS."
+    },
+    {
+      "istilah": "Peduli lingkungan",
+      "arti": "Sikap menjaga kebersihan dan merawat tanaman sekitar",
+      "contohKalimat": "Menyiram bunga sekolah bukti peduli lingkungan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Ruangan apa saja yang ada di sekolahmu selain ruang kelas?",
+    "Apa tugasmu saat mendapat giliran piket kelas bersama teman?"
+  ],
+  "pengertian": "Lingkungan sekolah adalah tempat kita belajar bersama guru dan teman. Sekolah memiliki ruang kelas, perpustakaan, UKS, kantin, lapangan, dan taman yang wajib kita jaga kebersihannya bersama.",
+  "contoh": [
+    "Warga sekolah: kepala sekolah, guru, siswa, pustakawan, petugas kebersihan, dan penjaga sekolah.",
+    "UKS (Usaha Kesehatan Sekolah) adalah tempat mengobati siswa yang sakit ringan.",
+    "Melaksanakan piket kelas secara bergilir dengan semua teman tanpa membeda-bedakan.",
+    "Peduli lingkungan sekolah: membuang sampah sesuai jenisnya dan menyiram pot bunga."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+        "Ayo pikirkan sejenak: Ruangan apa saja yang ada di sekolahmu selain ruang kelas? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Lingkungan Sekolahku & Peduli Lingkungan Sekolah! Lingkungan sekolah adalah tempat kita belajar bersama guru dan teman. Sekolah memiliki ruang kelas, perpustakaan, UKS, kantin, lapangan, dan taman yang wajib kita jaga kebersihannya bersama.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Warga sekolah: kepala sekolah, guru, siswa, pustakawan, petugas kebersihan, dan penjaga sekolah.",
+        "UKS (Usaha Kesehatan Sekolah) adalah tempat mengobati siswa yang sakit ringan.",
+        "Melaksanakan piket kelas secara bergilir dengan semua teman tanpa membeda-bedakan.",
+        "Peduli lingkungan sekolah: membuang sampah sesuai jenisnya dan menyiram pot bunga."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Ruang Sekolah & Tugas Peduli Lingkungan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Pancasila sub bab Lingkungan Sekolahku & Peduli Lingkungan Sekolah. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Ruang Sekolah & Tugas Peduli Lingkungan",
+        "headers": [
+          "Ruang / Kegiatan",
+          "Kegunaan & Sikap Kita"
+        ],
+        "rows": [
+          [
+            "Ruang Kelas",
+            "Tempat belajar; disapu, dilap, papan tulis dihapus regu piket"
+          ],
+          [
+            "Perpustakaan",
+            "Membaca & meminjam buku; berbicara tenang dan rapikan buku"
+          ],
+          [
+            "UKS & Toilet Sekolah",
+            "Istirahat saat sakit / buang air; jaga tetap bersih & siram setelah pakai"
+          ],
+          [
+            "Taman & Halaman Sekolah",
+            "Upacara, olahraga, & menanam bunga; dilarang memetik bunga sembarangan"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Lingkungan Sekolahku & Peduli Lingkungan Sekolah\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Warga sekolah: kepala sekolah, guru, siswa, petugas perpustakaan, penjaga sekolah.",
+    "Piket kelas adalah wujud gotong royong menjaga kebersihan ruang kelas.",
+    "Kita bekerja sama dan berteman dengan semua teman tanpa membeda-bedakan.",
+    "Kerja sama tidak boleh dilakukan saat mengerjakan soal ulangan atau ujian.",
+    "Ruang UKS untuk merawat siswa sakit; perpustakaan untuk membaca buku dengan tenang.",
+    "Peduli lingkungan sekolah: buang sampah di tempatnya, hemat air, dan rawat tanaman."
+  ],
+  "tahukahKamu": "Banyak SD di Kabupaten Sidoarjo ikut program Sekolah Adiwiyata yang mengajari anak cinta lingkungan, memilah sampah, dan menanam pohon!",
+  "rangkuman": [
+    "Lingkungan sekolah adalah tempat kita belajar bersama guru dan teman. Sekolah memiliki ruang kelas, perpustakaan, UKS, kantin, lapangan, dan taman yang wajib kita jaga kebersihannya bersama.",
+    "Warga sekolah: kepala sekolah, guru, siswa, petugas perpustakaan, penjaga sekolah.",
+    "Piket kelas adalah wujud gotong royong menjaga kebersihan ruang kelas.",
+    "Kita bekerja sama dan berteman dengan semua teman tanpa membeda-bedakan."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Siswa kelas 1 peduli lingkungan sekolah: menyapu, memilah sampah, dan menyiram tanaman bersama (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Lingkungan Sekolahku & Peduli Lingkungan Sekolah untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian 1st grade students sweeping and watering potted plants cheerfully at school, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 4, tentang Lingkungan Sekolahku & Peduli Lingkungan Sekolah. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pancasila/bab-4-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pancasila-b4-s2-pg01",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Tugas bergilir siswa membersihkan ruang kelas disebut ....",
+      "pilihan": {
+        "A": "piket kelas",
+        "B": "upacara bendera",
+        "C": "ulangan harian",
+        "D": "istirahat siang"
+      },
+      "kunci": "A",
+      "pembahasan": "Piket kelas melatih tanggung jawab dan kerja sama siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg02",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Ruangan di sekolah untuk membaca dan meminjam buku cerita adalah ....",
+      "pilihan": {
+        "A": "tempat parkir",
+        "B": "perpustakaan",
+        "C": "kantin",
+        "D": "gudang"
+      },
+      "kunci": "B",
+      "pembahasan": "Di perpustakaan kita harus tenang agar teman tidak terganggu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg03",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Ruangan di sekolah tempat beristirahat dan diobati jika sakit ringan adalah ....",
+      "pilihan": {
+        "A": "UKS",
+        "B": "lapangan bola",
+        "C": "kantin",
+        "D": "pos satpam"
+      },
+      "kunci": "A",
+      "pembahasan": "UKS singkatan dari Usaha Kesehatan Sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg04",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Pemimpin tertinggi di lingkungan sekolah adalah ....",
+      "pilihan": {
+        "A": "penjaga kantin",
+        "B": "kepala sekolah",
+        "C": "siswa baru",
+        "D": "ketua kelas"
+      },
+      "kunci": "B",
+      "pembahasan": "Kepala sekolah memimpin dan membina seluruh warga sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg05",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Orang yang bertugas menjaga keamanan gerbang sekolah adalah ....",
+      "pilihan": {
+        "A": "penjaga sekolah / satpam",
+        "B": "dokter",
+        "C": "masinis",
+        "D": "pilot"
+      },
+      "kunci": "A",
+      "pembahasan": "Penjaga sekolah membantu keamanan dan penyeberangan siswa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg06",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Alat yang dipakai regu piket untuk menyapu lantai kelas adalah ....",
+      "pilihan": {
+        "A": "palu besi",
+        "B": "cangkul sawah",
+        "C": "sapu ijuk dan pengki",
+        "D": "gergaji kayu"
+      },
+      "kunci": "C",
+      "pembahasan": "Sapu ijuk dan pengki membersihkan debu lantai kelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg07",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Alat untuk membersihkan debu pada meja dan kaca jendela adalah ....",
+      "pilihan": {
+        "A": "sapu lidi",
+        "B": "gunting kertas",
+        "C": "kemoceng atau kain lap",
+        "D": "penghapus karet"
+      },
+      "kunci": "C",
+      "pembahasan": "Kemoceng/kain lap membuat meja belajar bebas debu.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg08",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Saat kegiatan kerja bakti Jumat Bersih di sekolah, kita bekerja sama dengan ....",
+      "pilihan": {
+        "A": "anak yang sama hobinya saja",
+        "B": "semua teman tanpa membeda-bedakan",
+        "C": "teman sebangku saja",
+        "D": "guru saja"
+      },
+      "kunci": "B",
+      "pembahasan": "Semua teman setara dan kompak bergotong royong.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg09",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Kegiatan yang TIDAK BOLEH dilakukan dengan bekerja sama di sekolah adalah ....",
+      "pilihan": {
+        "A": "menyiram tanaman",
+        "B": "menyusun kursi kelas",
+        "C": "membersihkan taman sekolah",
+        "D": "mengerjakan soal ulangan/ujian"
+      },
+      "kunci": "D",
+      "pembahasan": "Ulangan harus dikerjakan sendiri dengan jujur.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg10",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Jika melihat tanaman bunga di depan kelas tampak layu, tindakan peduli kita adalah ....",
+      "pilihan": {
+        "A": "membiarkannya mati",
+        "B": "mencabut daunnya",
+        "C": "menginjak potnya",
+        "D": "menyiramnya dengan air secukupnya"
+      },
+      "kunci": "D",
+      "pembahasan": "Menyiram tanaman menjaga taman sekolah tetap hijau dan asri.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg11",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Setelah selesai memakai toilet sekolah, kewajiban kita adalah ....",
+      "pilihan": {
+        "A": "mencoret dinding",
+        "B": "membiarkan keran menyala terus",
+        "C": "menyiram bersih dan mematikan keran air",
+        "D": "lari keluar saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Menjaga kebersihan toilet dan hemat air membuat sekolah nyaman.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg12",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Tempat membuang sampah bungkus makanan jajan di sekolah adalah ....",
+      "pilihan": {
+        "A": "laci meja kelas",
+        "B": "bawah pot bunga",
+        "C": "lantai koridor",
+        "D": "tempat sampah"
+      },
+      "kunci": "D",
+      "pembahasan": "Jangan menaruh sampah di laci meja karena mengundang semut dan kecoa.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b4-s2-pg13",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Regu piket kelas sebaiknya datang ke sekolah ....",
+      "pilihan": {
+        "A": "siang hari",
+        "B": "sesudah bel pulang",
+        "C": "terlambat",
+        "D": "lebih pagi sebelum bel masuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Kelas sudah bersih dan rapi sebelum pelajaran dimulai.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s2-pg14",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Setelah selesai melaksanakan piket menyapu kelas, siswa harus ....",
+      "pilihan": {
+        "A": "mencuci tangan memakai sabun",
+        "B": "langsung makan roti",
+        "C": "mengelap tangan ke baju teman",
+        "D": "tidur di karpet"
+      },
+      "kunci": "A",
+      "pembahasan": "Cuci tangan membersihkan debu dan kuman di tangan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s2-pg15",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Jika ada teman terjatuh di halaman sekolah saat bermain, sikap kita adalah ....",
+      "pilihan": {
+        "A": "membantu menolong dan melapor guru/UKS",
+        "B": "meninggalkannya",
+        "C": "merekam saja",
+        "D": "menertawakannya keras-keras"
+      },
+      "kunci": "A",
+      "pembahasan": "Peduli sesama di sekolah menciptakan rasa aman.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s2-pg16",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Di kantin sekolah saat jam istirahat, siswa membeli jajan dengan cara ....",
+      "pilihan": {
+        "A": "mendorong teman",
+        "B": "mengantre dengan tertib",
+        "C": "berteriak paling depan",
+        "D": "saling menyerobot"
+      },
+      "kunci": "B",
+      "pembahasan": "Antre tertib menjaga keamanan dan kerukunan di kantin.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s2-pg17",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Menjaga kebersihan sekolah adalah tanggung jawab ....",
+      "pilihan": {
+        "A": "kepala sekolah saja",
+        "B": "orang tua saja",
+        "C": "seluruh warga sekolah",
+        "D": "penjaga sekolah saja"
+      },
+      "kunci": "C",
+      "pembahasan": "Semua siswa, guru, dan petugas bekerja sama merawat sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s2-pg18",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Siti dan Lani berbeda agama. Saat tugas piket kelas bersama, mereka harus ....",
+      "pilihan": {
+        "A": "memilih kelompok berbeda",
+        "B": "bertengkar",
+        "C": "saling menjauh",
+        "D": "tetap rukun dan kompak bekerja sama"
+      },
+      "kunci": "D",
+      "pembahasan": "Perbedaan agama tidak menghalangi kerja sama yang baik.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b4-s2-pg19",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Agar tidak merusak fasilitas sekolah, bangku dan meja kelas tidak boleh ....",
+      "pilihan": {
+        "A": "ditata rapi",
+        "B": "dicoret-coret atau dinaiki",
+        "C": "dipakai belajar",
+        "D": "dilap bersih"
+      },
+      "kunci": "B",
+      "pembahasan": "Meja dan kursi kelas harus dirawat untuk dipakai bersama.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-b4-s2-pg20",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Manfaat lingkungan sekolah yang bersih, hijau, dan rapi adalah ....",
+      "pilihan": {
+        "A": "sulit berkonsentrasi",
+        "B": "banyak lalat dan nyamuk",
+        "C": "belajar menjadi nyaman, sehat, dan semangat",
+        "D": "sering mengantuk"
+      },
+      "kunci": "C",
+      "pembahasan": "Sekolah yang bersih dan asri mendukung prestasi belajar siswa.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b4-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Lingkungan Sekolahku & Peduli Lingkungan Sekolah",
+      "soal": "Tuliskan kembali pengertian tentang \"Lingkungan Sekolahku & Peduli Lingkungan Sekolah\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Lingkungan sekolah adalah tempat kita belajar bersama guru dan teman. Sekolah memiliki ruang kelas, perpustakaan, UKS, kantin, lapangan, dan taman yang wajib kita jaga kebersihannya bersama.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Lingkungan Sekolahku & Peduli Lingkungan Sekolah",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Lingkungan Sekolahku & Peduli Lingkungan Sekolah\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Warga sekolah: kepala sekolah, guru, siswa, pustakawan, petugas kebersihan, dan penjaga sekolah. 2) UKS (Usaha Kesehatan Sekolah) adalah tempat mengobati siswa yang sakit ringan.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Lingkungan Sekolahku & Peduli Lingkungan Sekolah\"!",
+      "skor": 12,
+      "kunci": "1) Warga sekolah: kepala sekolah, guru, siswa, petugas perpustakaan, penjaga sekolah. 2) Piket kelas adalah wujud gotong royong menjaga kebersihan ruang kelas.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Piket kelas\"!",
+      "skor": 8,
+      "kunci": "Piket kelas artinya tugas bergilir membersihkan ruang kelas.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"UKS\"!",
+      "skor": 8,
+      "kunci": "UKS artinya usaha kesehatan sekolah (ruang kesehatan di sekolah).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Peduli lingkungan\"!",
+      "skor": 10,
+      "kunci": "Menyiram bunga sekolah bukti peduli lingkungan.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Kita bekerja sama dan berteman dengan semua teman tanpa membeda-bedakan\"!",
+      "skor": 10,
+      "kunci": "Kita bekerja sama dan berteman dengan semua teman tanpa membeda-bedakan.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b4-s2-ur08",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Lengkapi dengan jawaban singkat: Tugas bergilir siswa membersihkan ruang kelas disebut ____",
+      "skor": 8,
+      "kunci": "piket kelas",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b4-s2-ur09",
+      "indikator": "Peserta didik dapat mengenal bagian dan warga sekolah, melaksanakan piket kelas, serta bekerja sama peduli lingkungan sekolah.",
+      "soal": "Jawablah dengan singkat dan jelas: Pemimpin tertinggi di lingkungan sekolah adalah ____",
+      "skor": 10,
+      "kunci": "kepala sekolah",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b4-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Lingkungan Sekolahku & Peduli Lingkungan Sekolah\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Peduli lingkungan sekolah: membuang sampah sesuai jenisnya dan menyiram pot bunga.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

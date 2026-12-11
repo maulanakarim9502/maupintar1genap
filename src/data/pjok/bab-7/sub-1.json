@@ -1,0 +1,551 @@
+{
+  "id": "pjok-bab7-sub1",
+  "mapelId": "pjok",
+  "mapel": "Pendidikan Jasmani, Olahraga, & Kesehatan",
+  "babNo": 7,
+  "babJudul": "Aktivitas Kebugaran Jasmani",
+  "subBabNo": 1,
+  "subBabJudul": "Sikap Tubuh Duduk, Berdiri, & Keseimbangan",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Pengembangan Kebugaran: Mengenal dan mempraktikkan sikap tubuh yang benar (duduk, berdiri, berjalan) serta latihan keseimbangan, kelenturan, dan kekuatan ringan."
+  ],
+  "atp": [
+    "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki)."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru PJOK untuk SD Kelas I (Muhajir & Agus Gunawan)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 7, hlm. 177–196",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Tegak",
+      "arti": "Lurus ke atas, tidak miring atau bungkuk",
+      "contohKalimat": "Duduk tegak menyehatkan tulang belakang."
+    },
+    {
+      "istilah": "Keseimbangan",
+      "arti": "Kemampuan tubuh tetap tegak tidak terjatuh",
+      "contohKalimat": "Sikap pesawat terbang melatih keseimbangan."
+    },
+    {
+      "istilah": "Bugar",
+      "arti": "Tubuh sehat, segar, dan tidak mudah lelah",
+      "contohKalimat": "Anak bugar semangat belajar dan bermain."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana posisi punggungmu saat menulis di meja?",
+    "Berapa lama kamu bisa berdiri seimbang dengan satu kaki seperti burung bangau?"
+  ],
+  "pengertian": "Sikap tubuh yang benar adalah posisi tulang punggung lurus saat duduk maupun berdiri, disertai latihan keseimbangan agar badan kokoh dan tidak mudah jatuh.",
+  "contoh": [
+    "Duduk di kursi sekolah dengan punggung tegak dan kedua kaki menapak rata di lantai.",
+    "Jarak mata ke buku bacaan sekitar 30 cm di tempat terang, tidak sambil tiduran.",
+    "Berdiri tegak sempurna seperti saat upacara bendera hari Senin.",
+    "Latihan keseimbangan statis: berdiri dengan satu kaki meniru burung bangau (10 detik)."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+        "Ayo pikirkan sejenak: Bagaimana posisi punggungmu saat menulis di meja? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Sikap Tubuh Duduk, Berdiri, & Keseimbangan! Sikap tubuh yang benar adalah posisi tulang punggung lurus saat duduk maupun berdiri, disertai latihan keseimbangan agar badan kokoh dan tidak mudah jatuh.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Duduk di kursi sekolah dengan punggung tegak dan kedua kaki menapak rata di lantai.",
+        "Jarak mata ke buku bacaan sekitar 30 cm di tempat terang, tidak sambil tiduran.",
+        "Berdiri tegak sempurna seperti saat upacara bendera hari Senin.",
+        "Latihan keseimbangan statis: berdiri dengan satu kaki meniru burung bangau (10 detik)."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Sikap Duduk, Berdiri, & Keseimbangan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran PJOK sub bab Sikap Tubuh Duduk, Berdiri, & Keseimbangan. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Sikap Duduk, Berdiri, & Keseimbangan",
+        "headers": [
+          "Kegiatan",
+          "Cara Benar",
+          "Manfaat"
+        ],
+        "rows": [
+          [
+            "Duduk belajar",
+            "Punggung tegak, kaki menapak lantai, jarak mata ±30 cm",
+            "Menjaga tulang punggung dan kesehatan mata"
+          ],
+          [
+            "Berdiri siap",
+            "Badan tegak, bahu sejajar, pandangan lurus ke depan",
+            "Membentuk postur tubuh yang gagah"
+          ],
+          [
+            "Sikap bangau / pesawat",
+            "Berdiri satu kaki, tangan direntangkan ke samping",
+            "Melatih keseimbangan dan kekuatan tungkai"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Sikap Tubuh Duduk, Berdiri, & Keseimbangan\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Saat duduk belajar, punggung harus tegak dan tidak membungkuk.",
+    "Jarak ideal mata ke buku sekitar 30 cm di ruangan yang cukup cahaya.",
+    "Dilarang membaca sambil tiduran karena merusak kesehatan mata.",
+    "Sikap berdiri yang benar: badan tegak, bahu sejajar, pandangan ke depan.",
+    "Latihan keseimbangan: berdiri satu kaki (sikap bangau) dan sikap pesawat terbang."
+  ],
+  "tahukahKamu": "Tulang anak kelas 1 masih dalam masa pertumbuhan, jadi kebiasaan duduk tegak dan berlatih keseimbangan membuat posturmu kuat!",
+  "rangkuman": [
+    "Sikap tubuh yang benar adalah posisi tulang punggung lurus saat duduk maupun berdiri, disertai latihan keseimbangan agar badan kokoh dan tidak mudah jatuh.",
+    "Saat duduk belajar, punggung harus tegak dan tidak membungkuk.",
+    "Jarak ideal mata ke buku sekitar 30 cm di ruangan yang cukup cahaya.",
+    "Dilarang membaca sambil tiduran karena merusak kesehatan mata."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_olahraga_anak_1796681935470.jpg",
+      "caption": "Berdiri tegak dan melatih keseimbangan badan membuat tulang tumbuh sehat (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Sikap Tubuh Duduk, Berdiri, & Keseimbangan untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian 1st grade students standing straight and balancing cheerfully, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar PJOK, Bab 7, tentang Sikap Tubuh Duduk, Berdiri, & Keseimbangan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pjok/bab-7-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pjok-b7-s1-pg01",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Posisi punggung yang benar saat duduk menulis di kelas adalah ....",
+      "pilihan": {
+        "A": "tegak lurus nyaman",
+        "B": "membungkuk rendah",
+        "C": "miring ke kiri",
+        "D": "tiduran di meja"
+      },
+      "kunci": "A",
+      "pembahasan": "Duduk tegak menjaga kesehatan tulang belakang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg02",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Jarak yang baik antara mata dan buku saat membaca adalah sekitar ....",
+      "pilihan": {
+        "A": "5 cm",
+        "B": "30 cm",
+        "C": "2 meter",
+        "D": "2 cm"
+      },
+      "kunci": "B",
+      "pembahasan": "30 cm (sepanjang penggaris sekolah) aman untuk mata.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg03",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Membaca buku sebaiknya dilakukan di tempat yang ....",
+      "pilihan": {
+        "A": "gelap gulita",
+        "B": "bawah selimut",
+        "C": "terang dan cukup cahaya",
+        "D": "remang-remang"
+      },
+      "kunci": "C",
+      "pembahasan": "Cahaya cukup mencegah mata cepat lelah dan rabun.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg04",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Kebiasaan membaca sambil tiduran dapat merusak kesehatan ....",
+      "pilihan": {
+        "A": "rambut",
+        "B": "sepatu",
+        "C": "mata",
+        "D": "kuku"
+      },
+      "kunci": "C",
+      "pembahasan": "Membaca sambil tiduran membuat jarak pandang tidak stabil dan mata lelah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg05",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Saat duduk belajar di kursi, kedua kaki sebaiknya ....",
+      "pilihan": {
+        "A": "menapak rapi di lantai",
+        "B": "diselonjorkan ke jalan",
+        "C": "ditekuk ke atas kepala",
+        "D": "dinaikkan ke meja"
+      },
+      "kunci": "A",
+      "pembahasan": "Kaki menapak membuat tubuh seimbang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg06",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Jika sering duduk membungkuk, tulang punggung bisa menjadi ....",
+      "pilihan": {
+        "A": "seperti besi",
+        "B": "makin lurus",
+        "C": "makin panjang sekali",
+        "D": "bengkok atau bungkuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Postur salah sejak kecil memengaruhi bentuk tulang.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg07",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Sikap berdiri sempurna dilakukan saat kegiatan ....",
+      "pilihan": {
+        "A": "berenang",
+        "B": "upacara bendera",
+        "C": "mandi",
+        "D": "tidur malam"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdiri tegak menunjukkan disiplin dan sikap hormat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg08",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Saat berdiri tegak, pandangan mata mengarah lurus ke ....",
+      "pilihan": {
+        "A": "atas atap",
+        "B": "belakang",
+        "C": "depan",
+        "D": "bawah sepatu"
+      },
+      "kunci": "C",
+      "pembahasan": "Pandangan lurus ke depan menjaga leher tetap sehat.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg09",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Posisi kedua lengan saat sikap siap berdiri adalah ....",
+      "pilihan": {
+        "A": "di atas kepala",
+        "B": "lurus rapat di samping badan",
+        "C": "disilangkan",
+        "D": "di dalam saku"
+      },
+      "kunci": "B",
+      "pembahasan": "Tangan di samping badan dengan jari mengepal rileks.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg10",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Sikap duduk bersila biasanya dilakukan saat duduk di atas ....",
+      "pilihan": {
+        "A": "kursi tinggi",
+        "B": "tikar atau karpet",
+        "C": "sepeda",
+        "D": "pohon"
+      },
+      "kunci": "B",
+      "pembahasan": "Duduk bersila nyaman dengan punggung tetap tegak.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg11",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Saat membawa tas ransel sekolah, tali tas dipakai di ....",
+      "pilihan": {
+        "A": "kedua bahu (kanan dan kiri)",
+        "B": "kepala",
+        "C": "satu bahu saja terus",
+        "D": "leher"
+      },
+      "kunci": "A",
+      "pembahasan": "Memakai dua tali membagi beban merata agar bahu tidak miring.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg12",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Isi tas sekolah sebaiknya ....",
+      "pilihan": {
+        "A": "semua buku dibawa sekaligus",
+        "B": "sesuai jadwal pelajaran hari itu",
+        "C": "diisi batu",
+        "D": "penuh mainan berat"
+      },
+      "kunci": "B",
+      "pembahasan": "Tas terlalu berat membebani punggung anak kelas 1.",
+      "level": "mudah"
+    },
+    {
+      "id": "pjok-b7-s1-pg13",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Agar mata sehat saat belajar di layar HP/komputer, kita harus ....",
+      "pilihan": {
+        "A": "bermain di kamar gelap",
+        "B": "menatap layar sangat dekat",
+        "C": "mengistirahatkan mata secara berkala",
+        "D": "menatap 10 jam nonstop"
+      },
+      "kunci": "C",
+      "pembahasan": "Istirahat mata mencegah mata kering dan lelah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg14",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Duduk dengan meletakkan dagu di atas meja belajar adalah sikap ....",
+      "pilihan": {
+        "A": "kurang baik (salah)",
+        "B": "paling benar",
+        "C": "sangat sehat",
+        "D": "harus ditiru"
+      },
+      "kunci": "A",
+      "pembahasan": "Punggung menjadi melengkung dan leher pegal.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg15",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Tubuh yang sehat, kuat, dan tidak mudah lelah disebut ....",
+      "pilihan": {
+        "A": "bugar",
+        "B": "lesu",
+        "C": "sakit",
+        "D": "lemas"
+      },
+      "kunci": "A",
+      "pembahasan": "Kebugaran didapat dari olahraga, makan bergizi, dan tidur cukup.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg16",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Berdiri dengan satu kaki selama beberapa detik melatih ....",
+      "pilihan": {
+        "A": "daya ingat",
+        "B": "kekuatan gigi",
+        "C": "kecepatan lari",
+        "D": "keseimbangan"
+      },
+      "kunci": "D",
+      "pembahasan": "Meniru burung bangau melatih keseimbangan tubuh.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg17",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Gerakan berdiri satu kaki sambil merentangkan tangan meniru ....",
+      "pilihan": {
+        "A": "ikan berenang",
+        "B": "katak melompat",
+        "C": "kelinci tidur",
+        "D": "burung bangau / pesawat terbang"
+      },
+      "kunci": "D",
+      "pembahasan": "Merentangkan tangan membantu menyeimbangkan badan.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg18",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Saat duduk rapi di kursi, posisi bahu harus ....",
+      "pilihan": {
+        "A": "satu naik tinggi",
+        "B": "miring jauh",
+        "C": "ditegangkan",
+        "D": "sejajar dan rileks"
+      },
+      "kunci": "D",
+      "pembahasan": "Bahu sejajar mencegah pegal di punggung.",
+      "level": "sedang"
+    },
+    {
+      "id": "pjok-b7-s1-pg19",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Makanan yang membantu tulang dan gigi tumbuh kuat banyak mengandung kalsium, contohnya ....",
+      "pilihan": {
+        "A": "kerupuk saja",
+        "B": "sirup manis",
+        "C": "permen kapas",
+        "D": "susu dan ikan"
+      },
+      "kunci": "D",
+      "pembahasan": "Susu, ikan, dan sayur hijau kaya gizi untuk tulang.",
+      "level": "sulit"
+    },
+    {
+      "id": "pjok-b7-s1-pg20",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Lama tidur malam yang baik untuk anak kelas 1 SD adalah sekitar ....",
+      "pilihan": {
+        "A": "20 jam",
+        "B": "4 jam",
+        "C": "9–11 jam",
+        "D": "2 jam"
+      },
+      "kunci": "C",
+      "pembahasan": "Tidur cukup mendukung pertumbuhan tubuh dan kecerdasan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pjok-b7-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Sikap Tubuh Duduk, Berdiri, & Keseimbangan",
+      "soal": "Tuliskan kembali pengertian tentang \"Sikap Tubuh Duduk, Berdiri, & Keseimbangan\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Sikap tubuh yang benar adalah posisi tulang punggung lurus saat duduk maupun berdiri, disertai latihan keseimbangan agar badan kokoh dan tidak mudah jatuh.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Sikap Tubuh Duduk, Berdiri, & Keseimbangan",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Sikap Tubuh Duduk, Berdiri, & Keseimbangan\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Duduk di kursi sekolah dengan punggung tegak dan kedua kaki menapak rata di lantai. 2) Jarak mata ke buku bacaan sekitar 30 cm di tempat terang, tidak sambil tiduran.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Sikap Tubuh Duduk, Berdiri, & Keseimbangan\"!",
+      "skor": 12,
+      "kunci": "1) Saat duduk belajar, punggung harus tegak dan tidak membungkuk. 2) Jarak ideal mata ke buku sekitar 30 cm di ruangan yang cukup cahaya.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Tegak\"!",
+      "skor": 8,
+      "kunci": "Tegak artinya lurus ke atas, tidak miring atau bungkuk.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Keseimbangan\"!",
+      "skor": 8,
+      "kunci": "Keseimbangan artinya kemampuan tubuh tetap tegak tidak terjatuh.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Bugar\"!",
+      "skor": 10,
+      "kunci": "Anak bugar semangat belajar dan bermain.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Dilarang membaca sambil tiduran karena merusak kesehatan mata\"!",
+      "skor": 10,
+      "kunci": "Dilarang membaca sambil tiduran karena merusak kesehatan mata.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pjok-b7-s1-ur08",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Lengkapi dengan jawaban singkat: Posisi punggung yang benar saat duduk menulis di kelas adalah ____",
+      "skor": 8,
+      "kunci": "tegak lurus nyaman",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b7-s1-ur09",
+      "indikator": "Peserta didik dapat mempraktikkan sikap duduk, berdiri tegak, dan latihan keseimbangan tubuh (berdiri satu kaki).",
+      "soal": "Jawablah dengan singkat dan jelas: Kebiasaan membaca sambil tiduran dapat merusak kesehatan ____",
+      "skor": 10,
+      "kunci": "mata",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pjok-b7-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Sikap Tubuh Duduk, Berdiri, & Keseimbangan\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Latihan keseimbangan statis: berdiri dengan satu kaki meniru burung bangau (10 detik).",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

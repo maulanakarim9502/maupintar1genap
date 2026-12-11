@@ -1,0 +1,552 @@
+{
+  "id": "seni-bab7-sub1",
+  "mapelId": "seni",
+  "mapel": "Seni Budaya (Seni Rupa)",
+  "babNo": 7,
+  "babJudul": "Warna dan Ekspresi",
+  "subBabNo": 1,
+  "subBabJudul": "Warna Primer dan Warna Campuran",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Mengalami & Menciptakan: Mengenal warna primer (merah, kuning, biru), campuran warna sekunder, serta menggambar ekspresif suasana sekitar."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu)."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Buku Panduan Guru Seni Rupa untuk SD Kelas I (Dewi Miranti Amri & Rizki Raindriati)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 15+ & Eksplorasi Warna Fase A, Semester Genap",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Warna primer",
+      "arti": "Tiga warna dasar: merah, kuning, biru",
+      "contohKalimat": "Merah termasuk warna primer."
+    },
+    {
+      "istilah": "Warna sekunder",
+      "arti": "Hasil campuran dua warna primer",
+      "contohKalimat": "Hijau adalah warna sekunder."
+    },
+    {
+      "istilah": "Palet",
+      "arti": "Wadah datar untuk mencampur cat warna",
+      "contohKalimat": "Lani mencampur cat di atas palet."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apa yang terjadi jika cat kuning dicampur cat biru?",
+    "Sebutkan warna buah yang kamu sukai!"
+  ],
+  "pengertian": "Warna primer adalah tiga warna dasar (merah, kuning, biru) yang tidak bisa dibuat dari campuran warna lain. Warna sekunder adalah warna baru hasil campuran dua warna primer.",
+  "contoh": [
+    "Merah + Kuning = Oranye (jingga), seperti buah jeruk.",
+    "Kuning + Biru = Hijau, seperti daun sawah di Porong.",
+    "Merah + Biru = Ungu, seperti buah anggur atau terong.",
+    "Warna hangat: merah, oranye, kuning. Warna dingin: biru, hijau, ungu."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+        "Ayo pikirkan sejenak: Apa yang terjadi jika cat kuning dicampur cat biru? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Warna Primer dan Warna Campuran! Warna primer adalah tiga warna dasar (merah, kuning, biru) yang tidak bisa dibuat dari campuran warna lain. Warna sekunder adalah warna baru hasil campuran dua warna primer.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Merah + Kuning = Oranye (jingga), seperti buah jeruk.",
+        "Kuning + Biru = Hijau, seperti daun sawah di Porong.",
+        "Merah + Biru = Ungu, seperti buah anggur atau terong.",
+        "Warna hangat: merah, oranye, kuning. Warna dingin: biru, hijau, ungu."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Rumus Campuran Warna Dasar)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Seni Rupa sub bab Warna Primer dan Warna Campuran. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Rumus Campuran Warna Dasar",
+        "headers": [
+          "Campuran Warna Primer",
+          "Hasil Warna Sekunder",
+          "Contoh Benda"
+        ],
+        "rows": [
+          [
+            "Merah + Kuning",
+            "Oranye (Jingga)",
+            "Jeruk, wortel"
+          ],
+          [
+            "Kuning + Biru",
+            "Hijau",
+            "Daun, sawah, rumput"
+          ],
+          [
+            "Merah + Biru",
+            "Ungu",
+            "Terong, anggur ungu"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Warna Primer dan Warna Campuran\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Tiga warna primer (dasar): MERAH, KUNING, BIRU.",
+    "Merah + Kuning = Oranye (Jingga).",
+    "Kuning + Biru = Hijau.",
+    "Merah + Biru = Ungu.",
+    "Warna hangat: merah, kuning, oranye (seperti matahari/api).",
+    "Warna dingin: biru, hijau, ungu (seperti air/hutan)."
+  ],
+  "tahukahKamu": "Hanya dari 3 cat warna (merah, kuning, biru) ditambah hitam dan putih, pelukis bisa membuat ratusan warna baru!",
+  "rangkuman": [
+    "Warna primer adalah tiga warna dasar (merah, kuning, biru) yang tidak bisa dibuat dari campuran warna lain. Warna sekunder adalah warna baru hasil campuran dua warna primer.",
+    "Tiga warna primer (dasar): MERAH, KUNING, BIRU.",
+    "Merah + Kuning = Oranye (Jingga).",
+    "Kuning + Biru = Hijau."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Buah-buahan segar menunjukkan indahnya warna merah, kuning, oranye, dan hijau (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Warna Primer dan Warna Campuran untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, bright basket of red apple, yellow banana, orange fruit, and green leaves on white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Seni Rupa, Bab 7, tentang Warna Primer dan Warna Campuran. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/seni/bab-7-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "seni-b7-s1-pg01",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Tiga warna dasar (warna primer) adalah ....",
+      "pilihan": {
+        "A": "oranye, pink, hijau",
+        "B": "hijau, ungu, hitam",
+        "C": "merah, kuning, dan biru",
+        "D": "putih, abu, cokelat"
+      },
+      "kunci": "C",
+      "pembahasan": "Merah, kuning, dan biru adalah warna primer.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg02",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Campuran warna MERAH dan KUNING menghasilkan warna ....",
+      "pilihan": {
+        "A": "oranye (jingga)",
+        "B": "hijau",
+        "C": "hitam",
+        "D": "ungu"
+      },
+      "kunci": "A",
+      "pembahasan": "Merah + kuning = oranye.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg03",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Campuran warna KUNING dan BIRU menghasilkan warna ....",
+      "pilihan": {
+        "A": "merah muda",
+        "B": "oranye",
+        "C": "ungu",
+        "D": "hijau"
+      },
+      "kunci": "D",
+      "pembahasan": "Kuning + biru = hijau.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg04",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Campuran warna MERAH dan BIRU menghasilkan warna ....",
+      "pilihan": {
+        "A": "kuning",
+        "B": "ungu",
+        "C": "oranye",
+        "D": "hijau"
+      },
+      "kunci": "B",
+      "pembahasan": "Merah + biru = ungu.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg05",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Warna hasil campuran dua warna primer disebut warna ....",
+      "pilihan": {
+        "A": "tunggal",
+        "B": "sekunder",
+        "C": "primer",
+        "D": "gelap"
+      },
+      "kunci": "B",
+      "pembahasan": "Oranye, hijau, dan ungu adalah warna sekunder.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg06",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Wadah yang digunakan untuk mencampur cat air disebut ....",
+      "pilihan": {
+        "A": "penggaris",
+        "B": "palet",
+        "C": "rautan",
+        "D": "penghapus"
+      },
+      "kunci": "B",
+      "pembahasan": "Palet memiliki lekukan untuk menaruh cat.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg07",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Alat yang dipakai untuk menyapukan cat air di kertas adalah ....",
+      "pilihan": {
+        "A": "gunting",
+        "B": "sisir",
+        "C": "garpu",
+        "D": "kuas"
+      },
+      "kunci": "D",
+      "pembahasan": "Kuas memiliki bulu halus untuk melukis.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg08",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Contoh benda berwarna primer MERAH adalah ....",
+      "pilihan": {
+        "A": "daun pandan",
+        "B": "terong",
+        "C": "langit siang",
+        "D": "buah apel merah dan stroberi"
+      },
+      "kunci": "D",
+      "pembahasan": "Apel merah berwarna merah (primer).",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg09",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Contoh benda berwarna primer KUNING adalah ....",
+      "pilihan": {
+        "A": "daun tua",
+        "B": "batu bara",
+        "C": "pisang matang dan matahari",
+        "D": "awan mendung"
+      },
+      "kunci": "C",
+      "pembahasan": "Pisang matang berwarna kuning cerah.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg10",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Contoh benda berwarna sekunder HIJAU adalah ....",
+      "pilihan": {
+        "A": "buah jeruk",
+        "B": "terong ungu",
+        "C": "daun sawah di Porong",
+        "D": "cabai merah"
+      },
+      "kunci": "C",
+      "pembahasan": "Hijau hasil campuran kuning dan biru.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg11",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Warna yang terasa hangat seperti matahari dan api adalah ....",
+      "pilihan": {
+        "A": "merah, kuning, dan oranye",
+        "B": "biru dan hijau",
+        "C": "hitam",
+        "D": "ungu tua dan abu"
+      },
+      "kunci": "A",
+      "pembahasan": "Merah, oranye, kuning adalah kelompok warna hangat.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg12",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Warna yang terasa sejuk/dingin seperti air laut dan daun adalah ....",
+      "pilihan": {
+        "A": "biru, hijau, dan ungu",
+        "B": "kuning api",
+        "C": "merah menyala",
+        "D": "oranye terang"
+      },
+      "kunci": "A",
+      "pembahasan": "Biru, hijau, dan ungu memberi kesan sejuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "seni-b7-s1-pg13",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Jika warna merah dicampur dengan warna putih, hasilnya menjadi ....",
+      "pilihan": {
+        "A": "hijau tua",
+        "B": "hitam",
+        "C": "biru",
+        "D": "merah muda (pink)"
+      },
+      "kunci": "D",
+      "pembahasan": "Putih membuat warna menjadi lebih muda/terang.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s1-pg14",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Jika warna hitam dicampur dengan putih, hasilnya adalah ....",
+      "pilihan": {
+        "A": "abu-abu",
+        "B": "kuning",
+        "C": "hijau",
+        "D": "oranye"
+      },
+      "kunci": "A",
+      "pembahasan": "Hitam + putih = abu-abu.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s1-pg15",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Warna bendera negara Indonesia adalah ....",
+      "pilihan": {
+        "A": "merah dan kuning",
+        "B": "biru dan putih",
+        "C": "merah dan putih",
+        "D": "hijau dan putih"
+      },
+      "kunci": "C",
+      "pembahasan": "Merah berarti berani, putih berarti suci.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s1-pg16",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Warna seragam SD bagian atas (kemeja) adalah ....",
+      "pilihan": {
+        "A": "biru tua",
+        "B": "merah",
+        "C": "putih",
+        "D": "hitam"
+      },
+      "kunci": "C",
+      "pembahasan": "Kemeja putih, rok/celana merah.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s1-pg17",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Agar warna cat tidak tercampur kotor, sebelum ganti warna kuas harus ....",
+      "pilihan": {
+        "A": "dijilat",
+        "B": "dicelup dan dibersihkan di air bersih",
+        "C": "dibuang",
+        "D": "diusap ke baju"
+      },
+      "kunci": "B",
+      "pembahasan": "Bilas kuas dan lap dengan kain/tisu sebelum ambil warna lain.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s1-pg18",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Krayon terbuat dari bahan lilin dan pewarna, termasuk pewarna ....",
+      "pilihan": {
+        "A": "kering",
+        "B": "gas",
+        "C": "makanan",
+        "D": "cair encer"
+      },
+      "kunci": "A",
+      "pembahasan": "Krayon dan pensil warna adalah pewarna kering.",
+      "level": "sedang"
+    },
+    {
+      "id": "seni-b7-s1-pg19",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Pelangi di langit memiliki banyak warna indah, disingkat ....",
+      "pilihan": {
+        "A": "Bhinneka",
+        "B": "Aiuoe",
+        "C": "Abcdefg",
+        "D": "Mejikuhibiniu"
+      },
+      "kunci": "D",
+      "pembahasan": "Merah, jingga, kuning, hijau, biru, nila, ungu.",
+      "level": "sulit"
+    },
+    {
+      "id": "seni-b7-s1-pg20",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Jumlah warna primer ada ....",
+      "pilihan": {
+        "A": "5",
+        "B": "3",
+        "C": "7",
+        "D": "2"
+      },
+      "kunci": "B",
+      "pembahasan": "Hanya 3: merah, kuning, dan biru.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "seni-b7-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Warna Primer dan Warna Campuran",
+      "soal": "Tuliskan kembali pengertian tentang \"Warna Primer dan Warna Campuran\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Warna primer adalah tiga warna dasar (merah, kuning, biru) yang tidak bisa dibuat dari campuran warna lain. Warna sekunder adalah warna baru hasil campuran dua warna primer.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Warna Primer dan Warna Campuran",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Warna Primer dan Warna Campuran\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Merah + Kuning = Oranye (jingga), seperti buah jeruk. 2) Kuning + Biru = Hijau, seperti daun sawah di Porong.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Warna Primer dan Warna Campuran\"!",
+      "skor": 12,
+      "kunci": "1) Tiga warna primer (dasar): MERAH, KUNING, BIRU. 2) Merah + Kuning = Oranye (Jingga).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Warna primer\"!",
+      "skor": 8,
+      "kunci": "Warna primer artinya tiga warna dasar: merah, kuning, biru.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Warna sekunder\"!",
+      "skor": 8,
+      "kunci": "Warna sekunder artinya hasil campuran dua warna primer.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Palet\"!",
+      "skor": 10,
+      "kunci": "Lani mencampur cat di atas palet.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Kuning + Biru = Hijau\"!",
+      "skor": 10,
+      "kunci": "Kuning + Biru = Hijau.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "seni-b7-s1-ur08",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Lengkapi dengan jawaban singkat: Tiga warna dasar (warna primer) adalah ____",
+      "skor": 8,
+      "kunci": "merah, kuning, dan biru",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b7-s1-ur09",
+      "indikator": "Peserta didik dapat menyebutkan 3 warna primer dan hasil pencampuran warna sekunder (hijau, oranye, ungu).",
+      "soal": "Jawablah dengan singkat dan jelas: Campuran warna MERAH dan BIRU menghasilkan warna ____",
+      "skor": 10,
+      "kunci": "ungu",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "seni-b7-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Warna Primer dan Warna Campuran\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Warna hangat: merah, oranye, kuning. Warna dingin: biru, hijau, ungu.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

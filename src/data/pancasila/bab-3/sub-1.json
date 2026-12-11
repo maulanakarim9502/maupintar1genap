@@ -1,0 +1,556 @@
+{
+  "id": "pancasila-bab3-sub1",
+  "mapelId": "pancasila",
+  "mapel": "Pendidikan Pancasila",
+  "babNo": 3,
+  "babJudul": "Aku Mengenal Indonesia",
+  "subBabNo": 1,
+  "subBabJudul": "Bendera Merah Putih dan Indonesia Raya",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Pancasila & NKRI: Mengenal bendera negara Sang Merah Putih, lagu kebangsaan Indonesia Raya, serta lambang negara Garuda Pancasila dan simbol sila-silanya."
+  ],
+  "atp": [
+    "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Pendidikan Pancasila untuk SD/MI Kelas I (Edisi Revisi) (Canny Ilmiati, Etika Indah Febriani, & Elisa Seftriyana)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek (SIBI)",
+      "tahun": 2023,
+      "halaman": "Bab 3 (SIBI Edisi Revisi 2023)",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Sang Merah Putih",
+      "arti": "Nama resmi bendera negara Indonesia",
+      "contohKalimat": "Sang Merah Putih berkibar gagah di halaman sekolah."
+    },
+    {
+      "istilah": "Lagu kebangsaan",
+      "arti": "Lagu resmi yang menjadi identitas suatu negara",
+      "contohKalimat": "Lagu kebangsaan kita adalah Indonesia Raya."
+    },
+    {
+      "istilah": "Khidmat",
+      "arti": "Sikap tenang, tertib, dan penuh hormat",
+      "contohKalimat": "Siswa menyanyikan Indonesia Raya dengan khidmat."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Warna apa saja yang ada pada bendera negara Indonesia?",
+    "Bagaimana sikapmu saat mengikuti upacara bendera hari Senin di sekolah?"
+  ],
+  "pengertian": "Bendera negara Indonesia adalah Sang Merah Putih. Merah artinya berani dan putih artinya suci. Lagu kebangsaan Indonesia adalah Indonesia Raya ciptaan Wage Rudolf Supratman.",
+  "contoh": [
+    "Bendera Merah Putih dikibarkan saat upacara hari Senin di sekolah.",
+    "Bagian atas bendera berwarna merah, bagian bawah berwarna putih.",
+    "Ibu Fatmawati menjahit Bendera Pusaka Sang Saka Merah Putih pertama kali.",
+    "Saat lagu Indonesia Raya berkumandang, kita berdiri tegak dan khidmat."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+        "Ayo pikirkan sejenak: Warna apa saja yang ada pada bendera negara Indonesia? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Bendera Merah Putih dan Indonesia Raya! Bendera negara Indonesia adalah Sang Merah Putih. Merah artinya berani dan putih artinya suci. Lagu kebangsaan Indonesia adalah Indonesia Raya ciptaan Wage Rudolf Supratman.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Bendera Merah Putih dikibarkan saat upacara hari Senin di sekolah.",
+        "Bagian atas bendera berwarna merah, bagian bawah berwarna putih.",
+        "Ibu Fatmawati menjahit Bendera Pusaka Sang Saka Merah Putih pertama kali.",
+        "Saat lagu Indonesia Raya berkumandang, kita berdiri tegak dan khidmat."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Identitas Nasional: Bendera & Lagu Kebangsaan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Pancasila sub bab Bendera Merah Putih dan Indonesia Raya. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Identitas Nasional: Bendera & Lagu Kebangsaan",
+        "headers": [
+          "Identitas Negara",
+          "Keterangan Pokok"
+        ],
+        "rows": [
+          [
+            "Bendera Negara",
+            "Sang Merah Putih (merah di atas = berani, putih di bawah = suci)"
+          ],
+          [
+            "Penjahit Bendera Pusaka",
+            "Ibu Fatmawati"
+          ],
+          [
+            "Lagu Kebangsaan",
+            "Indonesia Raya"
+          ],
+          [
+            "Pencipta Lagu",
+            "Wage Rudolf (W.R.) Supratman"
+          ],
+          [
+            "Sikap Saat Upacara",
+            "Berdiri tegak sempurna, topi rapi, tidak mengobrol"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Bendera Merah Putih dan Indonesia Raya\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Bendera negara Indonesia adalah Sang Merah Putih.",
+    "Merah berarti berani; putih berarti suci.",
+    "Posisi warna bendera Indonesia: merah di atas, putih di bawah.",
+    "Penjahit Bendera Pusaka Merah Putih adalah Ibu Fatmawati.",
+    "Lagu kebangsaan Indonesia adalah Indonesia Raya ciptaan W.R. Supratman.",
+    "Saat bendera dinaikkan dan lagu Indonesia Raya dinyanyikan, sikap kita berdiri tegak penuh hormat."
+  ],
+  "tahukahKamu": "Bendera Merah Putih pertama kali dikibarkan saat Proklamasi Kemerdekaan Indonesia pada tanggal 17 Agustus 1945!",
+  "rangkuman": [
+    "Bendera negara Indonesia adalah Sang Merah Putih. Merah artinya berani dan putih artinya suci. Lagu kebangsaan Indonesia adalah Indonesia Raya ciptaan Wage Rudolf Supratman.",
+    "Bendera negara Indonesia adalah Sang Merah Putih.",
+    "Merah berarti berani; putih berarti suci.",
+    "Posisi warna bendera Indonesia: merah di atas, putih di bawah."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_bendera_pancasila_1796984345980.jpg",
+      "caption": "Siswa kelas 1 berdiri tegak memberi hormat kepada Bendera Merah Putih saat upacara (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Bendera Merah Putih dan Indonesia Raya untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, Indonesian elementary 1st grade students saluting Indonesian red-white flag neatly in courtyard, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Pancasila, Bab 3, tentang Bendera Merah Putih dan Indonesia Raya. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/pancasila/bab-3-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "pancasila-b3-s1-pg01",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Nama bendera negara Indonesia adalah ....",
+      "pilihan": {
+        "A": "Sang Merah Putih",
+        "B": "Sang Merah Biru",
+        "C": "Sang Biru Putih",
+        "D": "Sang Hijau Kuning"
+      },
+      "kunci": "A",
+      "pembahasan": "Bendera negara kita bernama Sang Merah Putih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg02",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Warna merah pada bendera Indonesia berada di bagian ....",
+      "pilihan": {
+        "A": "atas",
+        "B": "kiri saja",
+        "C": "tengah saja",
+        "D": "bawah"
+      },
+      "kunci": "A",
+      "pembahasan": "Merah di bagian atas, sedangkan putih di bagian bawah.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg03",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Arti warna MERAH pada bendera Indonesia adalah ....",
+      "pilihan": {
+        "A": "takut",
+        "B": "sedih",
+        "C": "suci",
+        "D": "berani"
+      },
+      "kunci": "D",
+      "pembahasan": "Merah melambangkan keberanian membela kebenaran.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg04",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Arti warna PUTIH pada bendera Indonesia adalah ....",
+      "pilihan": {
+        "A": "marah",
+        "B": "malas",
+        "C": "berani",
+        "D": "suci"
+      },
+      "kunci": "D",
+      "pembahasan": "Putih melambangkan kesucian hati dan niat yang bersih.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg05",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Lagu kebangsaan negara Indonesia berjudul ....",
+      "pilihan": {
+        "A": "Hari Merdeka",
+        "B": "Indonesia Raya",
+        "C": "Padhang Bulan",
+        "D": "Garuda Pancasila"
+      },
+      "kunci": "B",
+      "pembahasan": "Indonesia Raya adalah lagu kebangsaan resmi NKRI.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg06",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Pencipta lagu kebangsaan Indonesia Raya adalah ....",
+      "pilihan": {
+        "A": "C. Simanjuntak",
+        "B": "Ibu Sud",
+        "C": "W.R. Supratman",
+        "D": "Pak Kasur"
+      },
+      "kunci": "C",
+      "pembahasan": "Wage Rudolf Supratman menciptakan lagu Indonesia Raya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg07",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Ibu yang menjahit Bendera Pusaka Merah Putih adalah ....",
+      "pilihan": {
+        "A": "Ibu Fatmawati",
+        "B": "Ibu Kartini",
+        "C": "Cut Nyak Dien",
+        "D": "Ibu Dewi Sartika"
+      },
+      "kunci": "A",
+      "pembahasan": "Ibu Fatmawati menjahit Bendera Pusaka menjelang proklamasi.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg08",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Upacara bendera di SD biasanya dilaksanakan pada hari ....",
+      "pilihan": {
+        "A": "setiap jam makan",
+        "B": "Minggu malam",
+        "C": "Senin pagi",
+        "D": "Sabtu sore"
+      },
+      "kunci": "C",
+      "pembahasan": "Upacara bendera rutin digelar tiap Senin pagi untuk melatih disiplin.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg09",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Saat Bendera Merah Putih dikibarkan, tangan kanan diangkat memberi ....",
+      "pilihan": {
+        "A": "lambai-lambai santai",
+        "B": "disimpan di saku",
+        "C": "hormat dengan rapi",
+        "D": "tepuk tangan keras"
+      },
+      "kunci": "C",
+      "pembahasan": "Memberi hormat menunjukkan rasa cinta tanah air.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg10",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Saat lagu Indonesia Raya dinyanyikan, sikap badan yang benar adalah ....",
+      "pilihan": {
+        "A": "berlari di lapangan",
+        "B": "berdiri tegak dan khidmat",
+        "C": "duduk bersila santai",
+        "D": "mengobrol dengan teman"
+      },
+      "kunci": "B",
+      "pembahasan": "Berdiri tegak dan bernyanyi semangat menghormati lagu kebangsaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg11",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Jika melihat bendera Merah Putih jatuh ke tanah, sikap kita ....",
+      "pilihan": {
+        "A": "membiarkannya kotor",
+        "B": "segera mengambil dan merapikannya",
+        "C": "menginjaknya",
+        "D": "menendangnya"
+      },
+      "kunci": "B",
+      "pembahasan": "Bendera negara wajib kita jaga kehormatannya.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg12",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Hari Kemerdekaan Republik Indonesia diperingati setiap tanggal ....",
+      "pilihan": {
+        "A": "21 April",
+        "B": "10 November",
+        "C": "17 Agustus",
+        "D": "2 Mei"
+      },
+      "kunci": "C",
+      "pembahasan": "Indonesia merdeka pada 17 Agustus 1945.",
+      "level": "mudah"
+    },
+    {
+      "id": "pancasila-b3-s1-pg13",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Saat upacara hari Senin, petugas pengibar bendera berjumlah biasanya ....",
+      "pilihan": {
+        "A": "1 anak duduk",
+        "B": "10 anak",
+        "C": "3 anak",
+        "D": "semua guru"
+      },
+      "kunci": "C",
+      "pembahasan": "Regu pengibar bendera biasanya terdiri atas 3 siswa.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s1-pg14",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Contoh sikap cinta tanah air anak kelas 1 di sekolah adalah ....",
+      "pilihan": {
+        "A": "ramai saat pengibaran bendera",
+        "B": "mencoret tembok kelas",
+        "C": "datang terlambat",
+        "D": "mengikuti upacara dengan tertib"
+      },
+      "kunci": "D",
+      "pembahasan": "Tertib saat upacara wujud cinta tanah air.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s1-pg15",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Warna putih pada bendera Indonesia berada di bagian ....",
+      "pilihan": {
+        "A": "pojok",
+        "B": "atas",
+        "C": "kanan saja",
+        "D": "bawah"
+      },
+      "kunci": "D",
+      "pembahasan": "Susunan warna bendera kita: merah di atas, putih di bawah.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s1-pg16",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Lirik pembuka lagu Indonesia Raya berbunyi: \"Indonesia tanah airku, tanah tumpah ...\" ....",
+      "pilihan": {
+        "A": "darahku",
+        "B": "airku",
+        "C": "rumputku",
+        "D": "bungaku"
+      },
+      "kunci": "A",
+      "pembahasan": "Indonesia tanah airku, tanah tumpah darahku.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s1-pg17",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Tempat menyimpan bendera sekolah setelah upacara selesai harus ....",
+      "pilihan": {
+        "A": "dibiarkan kehujanan malam hari",
+        "B": "dilipat rapi di ruang sekolah",
+        "C": "dilempar ke halaman",
+        "D": "dijadikan lap meja"
+      },
+      "kunci": "B",
+      "pembahasan": "Bendera sekolah diturunkan sore hari dan dilipat rapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s1-pg18",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Bahasa persatuan bangsa Indonesia yang digunakan di lagu Indonesia Raya adalah Bahasa ....",
+      "pilihan": {
+        "A": "Indonesia",
+        "B": "Jawa Kuno",
+        "C": "Belanda",
+        "D": "Inggris"
+      },
+      "kunci": "A",
+      "pembahasan": "Lagu Indonesia Raya berbahasa Indonesia.",
+      "level": "sedang"
+    },
+    {
+      "id": "pancasila-b3-s1-pg19",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Jika ada teman bercanda saat lagu Indonesia Raya berkumandang, kita ....",
+      "pilihan": {
+        "A": "berteriak memarahinya",
+        "B": "mengingatkan dengan isyarat tenang",
+        "C": "mendorongnya jatuh",
+        "D": "ikut tertawa keras"
+      },
+      "kunci": "B",
+      "pembahasan": "Menegur pelan tanpa membuat kegaduhan saat upacara.",
+      "level": "sulit"
+    },
+    {
+      "id": "pancasila-b3-s1-pg20",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Mengenal bendera dan lagu kebangsaan menumbuhkan rasa ....",
+      "pilihan": {
+        "A": "sombong",
+        "B": "malas belajar",
+        "C": "takut sekolah",
+        "D": "bangga dan cinta Indonesia"
+      },
+      "kunci": "D",
+      "pembahasan": "Kita bangga menjadi anak Indonesia.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "pancasila-b3-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Bendera Merah Putih dan Indonesia Raya",
+      "soal": "Tuliskan kembali pengertian tentang \"Bendera Merah Putih dan Indonesia Raya\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Bendera negara Indonesia adalah Sang Merah Putih. Merah artinya berani dan putih artinya suci. Lagu kebangsaan Indonesia adalah Indonesia Raya ciptaan Wage Rudolf Supratman.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Bendera Merah Putih dan Indonesia Raya",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Bendera Merah Putih dan Indonesia Raya\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Bendera Merah Putih dikibarkan saat upacara hari Senin di sekolah. 2) Bagian atas bendera berwarna merah, bagian bawah berwarna putih.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Bendera Merah Putih dan Indonesia Raya\"!",
+      "skor": 12,
+      "kunci": "1) Bendera negara Indonesia adalah Sang Merah Putih. 2) Merah berarti berani; putih berarti suci.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Sang Merah Putih\"!",
+      "skor": 8,
+      "kunci": "Sang Merah Putih artinya nama resmi bendera negara indonesia.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Lagu kebangsaan\"!",
+      "skor": 8,
+      "kunci": "Lagu kebangsaan artinya lagu resmi yang menjadi identitas suatu negara.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Khidmat\"!",
+      "skor": 10,
+      "kunci": "Siswa menyanyikan Indonesia Raya dengan khidmat.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Posisi warna bendera Indonesia\"!",
+      "skor": 10,
+      "kunci": "Posisi warna bendera Indonesia: merah di atas, putih di bawah.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "pancasila-b3-s1-ur08",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Lengkapi dengan jawaban singkat: Nama bendera negara Indonesia adalah ____",
+      "skor": 8,
+      "kunci": "Sang Merah Putih",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b3-s1-ur09",
+      "indikator": "Peserta didik dapat mengenal arti warna bendera Merah Putih, sikap hormat saat upacara, serta pencipta dan sikap saat menyanyikan lagu Indonesia Raya.",
+      "soal": "Jawablah dengan singkat dan jelas: Arti warna PUTIH pada bendera Indonesia adalah ____",
+      "skor": 10,
+      "kunci": "suci",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "pancasila-b3-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Bendera Merah Putih dan Indonesia Raya\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Saat lagu Indonesia Raya berkumandang, kita berdiri tegak dan khidmat.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

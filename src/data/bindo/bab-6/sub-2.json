@@ -1,0 +1,551 @@
+{
+  "id": "bindo-bab6-sub2",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 6,
+  "babJudul": "Berbeda Itu Tak Apa",
+  "subBabNo": 2,
+  "subBabJudul": "Menghargai Perbedaan",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Membaca & Berbicara: Mengenali suku kata g- serta memahami cerita tentang menghargai perbedaan teman."
+  ],
+  "atp": [
+    "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 133–158",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Berbeda",
+      "arti": "Tidak sama antara satu dengan lainnya",
+      "contohKalimat": "Rambut kita berbeda tapi tetap indah."
+    },
+    {
+      "istilah": "Hobi",
+      "arti": "Kegiatan yang sangat disukai",
+      "contohKalimat": "Hobi Raka adalah membaca buku."
+    },
+    {
+      "istilah": "Menghargai",
+      "arti": "Menghormati dan menerima orang lain",
+      "contohKalimat": "Kita saling menghargai kesukaan teman."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Apakah makanan kesukaanmu sama dengan teman sebangkumu?",
+    "Kenapa kita tidak boleh mengejek ciri tubuh teman?"
+  ],
+  "pengertian": "Setiap anak itu unik dan berbeda. Berbeda rambut, warna kulit, tinggi badan, agama, atau hobi itu biasa dan tidak apa-apa.",
+  "contoh": [
+    "Ada teman berambut lurus, ada yang berambut keriting.",
+    "Dika suka makan bandeng presto, Sinta suka makan sate kerang.",
+    "Ada yang suka bermain bola, ada yang suka menggambar.",
+    "Semua teman tetap bermain rukun di halaman sekolah."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+        "Ayo pikirkan sejenak: Apakah makanan kesukaanmu sama dengan teman sebangkumu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Menghargai Perbedaan! Setiap anak itu unik dan berbeda. Berbeda rambut, warna kulit, tinggi badan, agama, atau hobi itu biasa dan tidak apa-apa.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Ada teman berambut lurus, ada yang berambut keriting.",
+        "Dika suka makan bandeng presto, Sinta suka makan sate kerang.",
+        "Ada yang suka bermain bola, ada yang suka menggambar.",
+        "Semua teman tetap bermain rukun di halaman sekolah."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Contoh Perbedaan dan Sikap Baik)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Menghargai Perbedaan. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Contoh Perbedaan dan Sikap Baik",
+        "headers": [
+          "Jenis Perbedaan",
+          "Sikap yang Benar"
+        ],
+        "rows": [
+          [
+            "Ciri fisik (rambut, tinggi)",
+            "Tidak mengejek, semua ciptaan Tuhan"
+          ],
+          [
+            "Makanan kesukaan",
+            "Tidak mencela makanan teman"
+          ],
+          [
+            "Hobi / permainan",
+            "Bermain bergantian dengan adil"
+          ],
+          [
+            "Agama & bahasa daerah",
+            "Saling menghormati dan rukun"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Menghargai Perbedaan\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Setiap anak unik dan memiliki perbedaan.",
+    "Perbedaan adalah anugerah dari Tuhan yang harus disyukuri.",
+    "Dilarang mengejek fisik, nama, atau makanan teman.",
+    "Semboyan Indonesia: Bhinneka Tunggal Ika (berbeda-beda tetapi tetap satu).",
+    "Menghargai perbedaan membuat hidup damai dan punya banyak teman."
+  ],
+  "tahukahKamu": "Indonesia memiliki ratusan suku bangsa dan bahasa daerah, tetapi semua dipersatukan oleh Bahasa Indonesia!",
+  "rangkuman": [
+    "Setiap anak itu unik dan berbeda. Berbeda rambut, warna kulit, tinggi badan, agama, atau hobi itu biasa dan tidak apa-apa.",
+    "Setiap anak unik dan memiliki perbedaan.",
+    "Perbedaan adalah anugerah dari Tuhan yang harus disyukuri.",
+    "Dilarang mengejek fisik, nama, atau makanan teman."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Meski berbeda kesukaan dan ciri tubuh, kita tetap sahabat yang rukun (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Menghargai Perbedaan untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, diverse happy Indonesian kids playing together peacefully at school, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 6, tentang Menghargai Perbedaan. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-6-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b6-s2-pg01",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Jika rambut teman kita keriting sedangkan kita lurus, sikap kita ....",
+      "pilihan": {
+        "A": "menertawakannya",
+        "B": "menjauhinya",
+        "C": "tetap berteman dan tidak mengejek",
+        "D": "menarik rambutnya"
+      },
+      "kunci": "C",
+      "pembahasan": "Semua ciri tubuh adalah ciptaan Tuhan yang baik.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg02",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Kegiatan yang paling disukai seseorang disebut ....",
+      "pilihan": {
+        "A": "masalah",
+        "B": "hobi",
+        "C": "tugas",
+        "D": "hukuman"
+      },
+      "kunci": "B",
+      "pembahasan": "Contoh hobi: menggambar, bersepeda, membaca.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg03",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Semboyan bangsa Indonesia adalah ....",
+      "pilihan": {
+        "A": "Bersih Pangkal Sehat",
+        "B": "Rajin Pangkal Pandai",
+        "C": "Bhinneka Tunggal Ika",
+        "D": "Tut Wuri Handayani"
+      },
+      "kunci": "C",
+      "pembahasan": "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg04",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Arti Bhinneka Tunggal Ika adalah berbeda-beda tetapi tetap ....",
+      "pilihan": {
+        "A": "bertengkar",
+        "B": "sendiri",
+        "C": "satu jua",
+        "D": "berpisah"
+      },
+      "kunci": "C",
+      "pembahasan": "Persatuan tetap terjaga walau beragam.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg05",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Teman membawa bekal sayur bayam yang tidak kamu suka. Sikapmu ....",
+      "pilihan": {
+        "A": "mengejeknya",
+        "B": "membuang bekalnya",
+        "C": "bilang makanannya jelek",
+        "D": "menghormati dan tidak mencela"
+      },
+      "kunci": "D",
+      "pembahasan": "Tidak boleh mencela makanan orang lain.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg06",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Jika kamu ingin main petak umpet dan teman ingin main bola, sebaiknya ....",
+      "pilihan": {
+        "A": "memaksa teman",
+        "B": "bermain bergantian dengan adil",
+        "C": "menangis pulang",
+        "D": "langsung bertengkar"
+      },
+      "kunci": "B",
+      "pembahasan": "Bergantian adalah cara adil menghargai perbedaan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg07",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Perbedaan fisik antar manusia merupakan ciptaan ....",
+      "pilihan": {
+        "A": "toko mainan",
+        "B": "pabrik",
+        "C": "tetangga",
+        "D": "Tuhan Yang Maha Esa"
+      },
+      "kunci": "D",
+      "pembahasan": "Setiap ciptaan Tuhan patut disyukuri.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg08",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Teman baru dari luar Jawa berbicara dengan logat berbeda. Kita ....",
+      "pilihan": {
+        "A": "menertawakan keras",
+        "B": "tidak mau menyapa",
+        "C": "menirukan untuk mengejek",
+        "D": "mendengarkan dengan ramah"
+      },
+      "kunci": "D",
+      "pembahasan": "Logat daerah adalah kekayaan budaya Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg09",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Bahasa persatuan kita di sekolah adalah Bahasa ....",
+      "pilihan": {
+        "A": "Jerman",
+        "B": "Prancis",
+        "C": "Korea",
+        "D": "Indonesia"
+      },
+      "kunci": "D",
+      "pembahasan": "Bahasa Indonesia menyatukan semua suku di Indonesia.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg10",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Tanda baca untuk kalimat tanya \"Apa hobimu...\" adalah ....",
+      "pilihan": {
+        "A": "tanda koma (,)",
+        "B": "tanda kurang (-)",
+        "C": "tanda titik (.)",
+        "D": "tanda tanya (?)"
+      },
+      "kunci": "D",
+      "pembahasan": "Kalimat pertanyaan diakhiri tanda tanya (?).",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg11",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Manfaat saling menghargai perbedaan di kelas adalah ....",
+      "pilihan": {
+        "A": "kelas menjadi rukun dan damai",
+        "B": "tidak punya teman",
+        "C": "sering berkelahi",
+        "D": "suasana ribut"
+      },
+      "kunci": "A",
+      "pembahasan": "Kerukunan lahir dari sikap saling menghargai.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg12",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Mengejek teman yang lebih pendek adalah perbuatan ....",
+      "pilihan": {
+        "A": "lucu sekali",
+        "B": "hebat",
+        "C": "tidak baik dan menyakiti hati",
+        "D": "patut ditiru"
+      },
+      "kunci": "C",
+      "pembahasan": "Ejekan bisa membuat teman sedih.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b6-s2-pg13",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Saat teman berbeda agama sedang beribadah, kita harus ....",
+      "pilihan": {
+        "A": "tenang dan tidak mengganggu",
+        "B": "mengejeknya",
+        "C": "berteriak di dekatnya",
+        "D": "mengajaknya bermain keras"
+      },
+      "kunci": "A",
+      "pembahasan": "Menghormati ibadah teman adalah wujud toleransi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b6-s2-pg14",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Jika melihat teman diejek oleh anak lain, sebaiknya kita ....",
+      "pilihan": {
+        "A": "menolong teman dan melapor guru",
+        "B": "ikut mengejek",
+        "C": "membiarkan saja",
+        "D": "merekam sambil tertawa"
+      },
+      "kunci": "A",
+      "pembahasan": "Membela teman yang sedih adalah sikap berani dan baik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b6-s2-pg15",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Sifat suka menghargai perbedaan disebut juga ....",
+      "pilihan": {
+        "A": "iri",
+        "B": "toleransi",
+        "C": "egois",
+        "D": "sombong"
+      },
+      "kunci": "B",
+      "pembahasan": "Toleransi menjaga persatuan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b6-s2-pg16",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Rani kidal (menulis dengan tangan kiri). Sikap kita ....",
+      "pilihan": {
+        "A": "melarangnya menulis",
+        "B": "menghargai karena itu biasa",
+        "C": "merebut pensilnya",
+        "D": "mengejeknya"
+      },
+      "kunci": "B",
+      "pembahasan": "Menulis dengan tangan kiri adalah keunikan yang wajar.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b6-s2-pg17",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Dika suka mangga, Sinta suka pisang. Mereka memiliki perbedaan ....",
+      "pilihan": {
+        "A": "buah kesukaan",
+        "B": "jumlah jari",
+        "C": "warna seragam",
+        "D": "nama sekolah"
+      },
+      "kunci": "A",
+      "pembahasan": "Kesukaan makanan tiap anak bisa berbeda.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b6-s2-pg18",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Walau berbeda-beda, di dalam kelas 1 kita semua adalah ....",
+      "pilihan": {
+        "A": "orang asing",
+        "B": "saingan berat",
+        "C": "teman dan saudara",
+        "D": "musuh"
+      },
+      "kunci": "C",
+      "pembahasan": "Satu kelas adalah keluarga besar di sekolah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b6-s2-pg19",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Kata \"ber-be-da\" memiliki ... suku kata ....",
+      "pilihan": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "kunci": "B",
+      "pembahasan": "Penggalannya adalah ber - be - da.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b6-s2-pg20",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Judul bab 6 Bahasa Indonesia kelas 1 mengajarkan bahwa berbeda itu ....",
+      "pilihan": {
+        "A": "tak apa (wajar dan indah)",
+        "B": "memalukan",
+        "C": "harus dijauhi",
+        "D": "sangat buruk"
+      },
+      "kunci": "A",
+      "pembahasan": "Berbeda itu tak apa selama kita saling menghormati.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b6-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Menghargai Perbedaan",
+      "soal": "Tuliskan kembali pengertian tentang \"Menghargai Perbedaan\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Setiap anak itu unik dan berbeda. Berbeda rambut, warna kulit, tinggi badan, agama, atau hobi itu biasa dan tidak apa-apa.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Menghargai Perbedaan",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Menghargai Perbedaan\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Ada teman berambut lurus, ada yang berambut keriting. 2) Dika suka makan bandeng presto, Sinta suka makan sate kerang.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Menghargai Perbedaan\"!",
+      "skor": 12,
+      "kunci": "1) Setiap anak unik dan memiliki perbedaan. 2) Perbedaan adalah anugerah dari Tuhan yang harus disyukuri.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Berbeda\"!",
+      "skor": 8,
+      "kunci": "Berbeda artinya tidak sama antara satu dengan lainnya.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Hobi\"!",
+      "skor": 8,
+      "kunci": "Hobi artinya kegiatan yang sangat disukai.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Menghargai\"!",
+      "skor": 10,
+      "kunci": "Kita saling menghargai kesukaan teman.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Dilarang mengejek fisik, nama, atau makanan teman\"!",
+      "skor": 10,
+      "kunci": "Dilarang mengejek fisik, nama, atau makanan teman.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b6-s2-ur08",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Lengkapi dengan jawaban singkat: Jika rambut teman kita keriting sedangkan kita lurus, sikap kita ____",
+      "skor": 8,
+      "kunci": "tetap berteman dan tidak mengejek",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b6-s2-ur09",
+      "indikator": "Peserta didik dapat menyebutkan contoh perbedaan ciri fisik/kesukaan dan sikap menghargai teman.",
+      "soal": "Jawablah dengan singkat dan jelas: Arti Bhinneka Tunggal Ika adalah berbeda-beda tetapi tetap ____",
+      "skor": 10,
+      "kunci": "satu jua",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b6-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Menghargai Perbedaan\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Semua teman tetap bermain rukun di halaman sekolah.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

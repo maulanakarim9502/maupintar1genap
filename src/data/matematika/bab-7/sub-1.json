@@ -1,0 +1,563 @@
+{
+  "id": "matematika-bab7-sub1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 7,
+  "babJudul": "Mengukur Panjang Benda",
+  "subBabNo": 1,
+  "subBabJudul": "Membandingkan Panjang dan Tinggi",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Pengukuran: Membandingkan panjang, tinggi, dan mengukur panjang benda menggunakan satuan tidak baku."
+  ],
+  "atp": [
+    "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 205–224",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Lebih panjang",
+      "arti": "Ukuran memanjang lebih besar",
+      "contohKalimat": "Tali A lebih panjang dari tali B."
+    },
+    {
+      "istilah": "Lebih pendek",
+      "arti": "Ukuran memanjang lebih kecil",
+      "contohKalimat": "Krayon lebih pendek dari penggaris."
+    },
+    {
+      "istilah": "Sejajar",
+      "arti": "Lurus tepat di garis awal yang sama",
+      "contohKalimat": "Sejajarkan ujung pensil saat membandingkan."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Mana yang lebih panjang: sapu atau pensil?",
+    "Mengapa ujung benda harus sejajar saat dibandingkan?"
+  ],
+  "pengertian": "Membandingkan panjang berarti melihat benda mana yang lebih panjang, lebih pendek, lebih tinggi, lebih rendah, atau sama panjang.",
+  "contoh": [
+    "Penggaris lebih panjang daripada penghapus.",
+    "Penghapus lebih pendek daripada pensil.",
+    "Pohon mangga lebih tinggi daripada bunga mawar.",
+    "Candi Pari lebih tinggi daripada anak kelas 1."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+        "Ayo pikirkan sejenak: Mana yang lebih panjang: sapu atau pensil? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Membandingkan Panjang dan Tinggi! Membandingkan panjang berarti melihat benda mana yang lebih panjang, lebih pendek, lebih tinggi, lebih rendah, atau sama panjang.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Penggaris lebih panjang daripada penghapus.",
+        "Penghapus lebih pendek daripada pensil.",
+        "Pohon mangga lebih tinggi daripada bunga mawar.",
+        "Candi Pari lebih tinggi daripada anak kelas 1."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kata Pembanding Ukuran)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Membandingkan Panjang dan Tinggi. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kata Pembanding Ukuran",
+        "headers": [
+          "Posisi Benda",
+          "Kata yang Dipakai"
+        ],
+        "rows": [
+          [
+            "Mendatar (tidur)",
+            "lebih panjang, lebih pendek, paling panjang, paling pendek"
+          ],
+          [
+            "Tegak (berdiri)",
+            "lebih tinggi, lebih rendah, paling tinggi, paling pendek"
+          ],
+          [
+            "Sama ukurannya",
+            "sama panjang / sama tinggi"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Perbandingan Panjang Benda Sekolah)",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "ukur",
+        "judul": "Perbandingan Panjang Benda Sekolah",
+        "keterangan": "Semua benda disejajarkan dari garis pangkal kiri (0) agar perbandingan adil.",
+        "items": [
+          {
+            "label": "Penggaris kayu",
+            "nilai": 16,
+            "warna": "#d97706"
+          },
+          {
+            "label": "Pensil warna",
+            "nilai": 11,
+            "warna": "#0284c7"
+          },
+          {
+            "label": "Penghapus",
+            "nilai": 4,
+            "warna": "#16a34a"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Benda mendatar dibandingkan dengan kata panjang dan pendek.",
+    "Benda tegak/berdiri dibandingkan dengan kata tinggi dan rendah.",
+    "Saat membandingkan dua benda, ujung pangkalnya harus sejajar.",
+    "Jika ukurannya tepat sama, disebut sama panjang atau sama tinggi.",
+    "Kita bisa mengurutkan 3 benda dari terpendek ke terpanjang."
+  ],
+  "tahukahKamu": "Tinggi badanmu di kelas 1 akan terus bertambah setiap tahun karena kamu rajin makan bergizi dan berolahraga!",
+  "rangkuman": [
+    "Membandingkan panjang berarti melihat benda mana yang lebih panjang, lebih pendek, lebih tinggi, lebih rendah, atau sama panjang.",
+    "Benda mendatar dibandingkan dengan kata panjang dan pendek.",
+    "Benda tegak/berdiri dibandingkan dengan kata tinggi dan rendah.",
+    "Saat membandingkan dua benda, ujung pangkalnya harus sejajar."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Perbandingan Panjang Benda Sekolah — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Perbandingan Panjang Benda Sekolah",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 7, tentang Membandingkan Panjang dan Tinggi. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-7-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b7-s1-pg01",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Sapu lidi ... daripada sendok makan.",
+      "pilihan": {
+        "A": "lebih panjang",
+        "B": "lebih pendek",
+        "C": "sama panjang",
+        "D": "lebih kecil"
+      },
+      "kunci": "A",
+      "pembahasan": "Sapu jauh lebih panjang daripada sendok.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg02",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Penghapus ... daripada penggaris panjang.",
+      "pilihan": {
+        "A": "sama panjang",
+        "B": "lebih pendek",
+        "C": "lebih tinggi",
+        "D": "lebih panjang"
+      },
+      "kunci": "B",
+      "pembahasan": "Penghapus ukurannya pendek.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg03",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Pohon kelapa ... daripada rumput.",
+      "pilihan": {
+        "A": "lebih pendek",
+        "B": "lebih rendah",
+        "C": "lebih tinggi",
+        "D": "sama tinggi"
+      },
+      "kunci": "C",
+      "pembahasan": "Pohon kelapa menjulang tinggi.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg04",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Lawan kata dari \"panjang\" adalah ....",
+      "pilihan": {
+        "A": "lebar",
+        "B": "tinggi",
+        "C": "pendek",
+        "D": "besar"
+      },
+      "kunci": "C",
+      "pembahasan": "Panjang berlawanan dengan pendek.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg05",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Lawan kata dari \"tinggi\" adalah ....",
+      "pilihan": {
+        "A": "panjang",
+        "B": "jauh",
+        "C": "rendah atau pendek",
+        "D": "luas"
+      },
+      "kunci": "C",
+      "pembahasan": "Tinggi berlawanan dengan rendah/pendek.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg06",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Agar perbandingan panjang 2 pensil benar, ujung bawahnya harus ....",
+      "pilihan": {
+        "A": "berjauhan",
+        "B": "dilempar dulu",
+        "C": "dimiringkan",
+        "D": "sejajar di satu garis"
+      },
+      "kunci": "D",
+      "pembahasan": "Pangkal sejajar memastikan perbandingan tepat.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg07",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Hewan yang lehernya paling tinggi di kebun binatang adalah ....",
+      "pilihan": {
+        "A": "kelinci",
+        "B": "bebek",
+        "C": "jerapah",
+        "D": "kucing"
+      },
+      "kunci": "C",
+      "pembahasan": "Jerapah memiliki leher sangat tinggi.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg08",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Meja guru 8 jengkal, meja siswa 5 jengkal. Meja guru ....",
+      "pilihan": {
+        "A": "paling kecil",
+        "B": "lebih pendek",
+        "C": "sama panjang",
+        "D": "lebih panjang"
+      },
+      "kunci": "D",
+      "pembahasan": "8 lebih besar daripada 5.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg09",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Pita Ani 4 klip, pita Sinta 4 klip. Pita mereka ....",
+      "pilihan": {
+        "A": "sama panjang",
+        "B": "berbeda jauh",
+        "C": "lebih panjang",
+        "D": "lebih pendek"
+      },
+      "kunci": "A",
+      "pembahasan": "4 sama dengan 4.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg10",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Urutkan dari terpendek: (1) krayon, (2) sapu, (3) penghapus ....",
+      "pilihan": {
+        "A": "3 - 1 - 2",
+        "B": "3 - 2 - 1",
+        "C": "2 - 1 - 3",
+        "D": "1 - 2 - 3"
+      },
+      "kunci": "A",
+      "pembahasan": "Penghapus terpendek, lalu krayon, lalu sapu.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg11",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Urutkan dari tertinggi: (1) kursi, (2) pohon mangga, (3) gelas ....",
+      "pilihan": {
+        "A": "1 - 2 - 3",
+        "B": "2 - 3 - 1",
+        "C": "3 - 1 - 2",
+        "D": "2 - 1 - 3"
+      },
+      "kunci": "D",
+      "pembahasan": "Pohon mangga paling tinggi, gelas paling rendah.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg12",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Bus antar kota ... daripada sepeda anak.",
+      "pilihan": {
+        "A": "lebih mungil",
+        "B": "sama panjang",
+        "C": "lebih pendek",
+        "D": "lebih panjang"
+      },
+      "kunci": "D",
+      "pembahasan": "Bus ukurannya jauh lebih panjang.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b7-s1-pg13",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Jari tangan yang paling panjang adalah jari ....",
+      "pilihan": {
+        "A": "ibu jari",
+        "B": "tengah",
+        "C": "semua sama",
+        "D": "kelingking"
+      },
+      "kunci": "B",
+      "pembahasan": "Jari tengah adalah jari terpanjang.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s1-pg14",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Jari tangan yang paling pendek adalah jari ....",
+      "pilihan": {
+        "A": "manis",
+        "B": "kelingking",
+        "C": "telunjuk",
+        "D": "tengah"
+      },
+      "kunci": "B",
+      "pembahasan": "Jari kelingking paling kecil dan pendek.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s1-pg15",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Pensil A = 7 klip, Pensil B = 9 klip, Pensil C = 5 klip. Yang paling panjang adalah ....",
+      "pilihan": {
+        "A": "Pensil B",
+        "B": "Pensil C",
+        "C": "Pensil A",
+        "D": "semua sama"
+      },
+      "kunci": "A",
+      "pembahasan": "9 paling besar di antara 5, 7, 9.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s1-pg16",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Dari soal sebelumnya (A=7, B=9, C=5), yang paling pendek adalah ....",
+      "pilihan": {
+        "A": "Pensil C",
+        "B": "Pensil A",
+        "C": "Pensil B",
+        "D": "A dan B"
+      },
+      "kunci": "A",
+      "pembahasan": "5 paling kecil di antara 5, 7, 9.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s1-pg17",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Tali merah lebih panjang dari tali biru. Artinya tali biru ... dari tali merah.",
+      "pilihan": {
+        "A": "sama panjang",
+        "B": "lebih pendek",
+        "C": "lebih panjang",
+        "D": "lebih tebal"
+      },
+      "kunci": "B",
+      "pembahasan": "Jika A lebih panjang dari B, maka B lebih pendek dari A.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s1-pg18",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Candi Pari di Porong ... daripada sepeda motor.",
+      "pilihan": {
+        "A": "lebih rendah",
+        "B": "lebih pendek",
+        "C": "lebih tinggi",
+        "D": "sama tinggi"
+      },
+      "kunci": "C",
+      "pembahasan": "Bangunan candi tinggi menjulang.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b7-s1-pg19",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Rumah tingkat dua ... daripada rumah tingkat satu.",
+      "pilihan": {
+        "A": "sama rendah",
+        "B": "lebih tinggi",
+        "C": "lebih rendah",
+        "D": "lebih sempit"
+      },
+      "kunci": "B",
+      "pembahasan": "Dua lantai lebih tinggi dari satu lantai.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b7-s1-pg20",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Mengukur tinggi badan anak sebaiknya dalam posisi ....",
+      "pilihan": {
+        "A": "duduk santai",
+        "B": "jongkok",
+        "C": "tiduran melengkung",
+        "D": "berdiri tegak"
+      },
+      "kunci": "D",
+      "pembahasan": "Berdiri tegak menghasilkan ukuran tinggi yang benar.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b7-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Membandingkan Panjang dan Tinggi",
+      "soal": "Tuliskan kembali pengertian tentang \"Membandingkan Panjang dan Tinggi\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Membandingkan panjang berarti melihat benda mana yang lebih panjang, lebih pendek, lebih tinggi, lebih rendah, atau sama panjang.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Membandingkan Panjang dan Tinggi",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Membandingkan Panjang dan Tinggi\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Penggaris lebih panjang daripada penghapus. 2) Penghapus lebih pendek daripada pensil.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Membandingkan Panjang dan Tinggi\"!",
+      "skor": 12,
+      "kunci": "1) Benda mendatar dibandingkan dengan kata panjang dan pendek. 2) Benda tegak/berdiri dibandingkan dengan kata tinggi dan rendah.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Lebih panjang\"!",
+      "skor": 8,
+      "kunci": "Lebih panjang artinya ukuran memanjang lebih besar.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Lebih pendek\"!",
+      "skor": 8,
+      "kunci": "Lebih pendek artinya ukuran memanjang lebih kecil.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Sejajar\"!",
+      "skor": 10,
+      "kunci": "Sejajarkan ujung pensil saat membandingkan.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Saat membandingkan dua benda, ujung pangkalnya harus sejajar\"!",
+      "skor": 10,
+      "kunci": "Saat membandingkan dua benda, ujung pangkalnya harus sejajar.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b7-s1-ur08",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Lengkapi dengan jawaban singkat: Sapu lidi ... daripada sendok makan. ____",
+      "skor": 8,
+      "kunci": "lebih panjang",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b7-s1-ur09",
+      "indikator": "Peserta didik dapat membandingkan benda menggunakan istilah lebih panjang, lebih pendek, lebih tinggi, dan sama panjang.",
+      "soal": "Jawablah dengan singkat dan jelas: Lawan kata dari \"panjang\" adalah ____",
+      "skor": 10,
+      "kunci": "pendek",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b7-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Membandingkan Panjang dan Tinggi\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Candi Pari lebih tinggi daripada anak kelas 1.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

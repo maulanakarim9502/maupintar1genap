@@ -1,0 +1,560 @@
+{
+  "id": "bindo-bab8-sub1",
+  "mapelId": "bindo",
+  "mapel": "Bahasa Indonesia",
+  "babNo": 8,
+  "babJudul": "Di Sekitar Rumah",
+  "subBabNo": 1,
+  "subBabJudul": "Letak Benda dan Arah",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Membaca & Berbicara: Memahami kata penunjuk letak benda serta mengenal berbagai profesi di sekitar kita."
+  ],
+  "atp": [
+    "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Bahasa Indonesia: Aku Bisa! untuk SD Kelas I (Sofie Dewayani)",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "hlm. 185–210",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Di atas",
+      "arti": "Posisi lebih tinggi menempel di permukaan",
+      "contohKalimat": "Lampu hias di atas meja."
+    },
+    {
+      "istilah": "Di bawah",
+      "arti": "Posisi lebih rendah dari benda lain",
+      "contohKalimat": "Bola menggelinding di bawah kursi."
+    },
+    {
+      "istilah": "Di dalam",
+      "arti": "Berada di bagian isi suatu wadah",
+      "contohKalimat": "Air ada di dalam botol."
+    },
+    {
+      "istilah": "Di samping",
+      "arti": "Berada di sebelah kiri atau kanan",
+      "contohKalimat": "Tas diletakkan di samping kursi."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Di mana letak papan tulis di kelasmu?",
+    "Di mana kamu menaruh kotak pensilmu sekarang?"
+  ],
+  "pengertian": "Kata penunjuk letak adalah kata yang menjelaskan posisi suatu benda atau tempat agar mudah ditemukan.",
+  "contoh": [
+    "Buku berada di atas meja belajar.",
+    "Sepatu disimpan di bawah rak.",
+    "Pensil dimasukkan di dalam kotak pensil.",
+    "Kucing duduk di depan pintu rumah."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+        "Ayo pikirkan sejenak: Di mana letak papan tulis di kelasmu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Letak Benda dan Arah! Kata penunjuk letak adalah kata yang menjelaskan posisi suatu benda atau tempat agar mudah ditemukan.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Buku berada di atas meja belajar.",
+        "Sepatu disimpan di bawah rak.",
+        "Pensil dimasukkan di dalam kotak pensil.",
+        "Kucing duduk di depan pintu rumah."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Pasangan Kata Letak Berlawanan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Indonesia sub bab Letak Benda dan Arah. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Pasangan Kata Letak Berlawanan",
+        "headers": [
+          "Kata Letak",
+          "Lawan Katanya"
+        ],
+        "rows": [
+          [
+            "Di atas",
+            "Di bawah"
+          ],
+          [
+            "Di dalam",
+            "Di luar"
+          ],
+          [
+            "Di depan",
+            "Di belakang"
+          ],
+          [
+            "Di kanan",
+            "Di kiri"
+          ],
+          [
+            "Dekat",
+            "Jauh"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Letak Benda dan Arah\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Kata penunjuk letak: di atas, di bawah, di dalam, di luar, di depan, di belakang, di samping.",
+    "Penulisan \"di\" sebagai kata tempat dipisah (contoh: di atas, di rumah).",
+    "Lawan kata atas adalah bawah; dalam adalah luar.",
+    "Lawan kata depan adalah belakang; kanan adalah kiri.",
+    "Empat arah mata angin utama: utara, selatan, timur, barat."
+  ],
+  "tahukahKamu": "Matahari selalu terbit di sebelah timur dan terbenam di sebelah barat!",
+  "rangkuman": [
+    "Kata penunjuk letak adalah kata yang menjelaskan posisi suatu benda atau tempat agar mudah ditemukan.",
+    "Kata penunjuk letak: di atas, di bawah, di dalam, di luar, di depan, di belakang, di samping.",
+    "Penulisan \"di\" sebagai kata tempat dipisah (contoh: di atas, di rumah).",
+    "Lawan kata atas adalah bawah; dalam adalah luar."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Mengamati letak benda, pohon, sungai, dan candi pada gambar (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Letak Benda dan Arah untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, clear East Java village scene with river, trees, temple on right, pond on left, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Indonesia, Bab 8, tentang Letak Benda dan Arah. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bindo/bab-8-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bindo-b8-s1-pg01",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Lawan kata dari \"di atas\" adalah ....",
+      "pilihan": {
+        "A": "di bawah",
+        "B": "di samping",
+        "C": "di depan",
+        "D": "di dalam"
+      },
+      "kunci": "A",
+      "pembahasan": "Atas berlawanan dengan bawah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg02",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Lawan kata dari \"di dalam\" adalah ....",
+      "pilihan": {
+        "A": "di kanan",
+        "B": "di kiri",
+        "C": "di atas",
+        "D": "di luar"
+      },
+      "kunci": "D",
+      "pembahasan": "Dalam berlawanan dengan luar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg03",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Lawan kata dari \"dekat\" adalah ....",
+      "pilihan": {
+        "A": "jauh",
+        "B": "cepat",
+        "C": "tinggi",
+        "D": "besar"
+      },
+      "kunci": "A",
+      "pembahasan": "Dekat berlawanan dengan jauh.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg04",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Ikan bandeng berenang ... air tambak.",
+      "pilihan": {
+        "A": "di belakang meja",
+        "B": "di luar",
+        "C": "di dalam",
+        "D": "di atas awan"
+      },
+      "kunci": "C",
+      "pembahasan": "Ikan hidup di dalam air.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg05",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Awan putih tampak ... langit.",
+      "pilihan": {
+        "A": "di atas",
+        "B": "di dalam laci",
+        "C": "di bawah tanah",
+        "D": "di bawah kasur"
+      },
+      "kunci": "A",
+      "pembahasan": "Awan berada di atas langit.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg06",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Baju bersih dilipat rapi ... lemari.",
+      "pilihan": {
+        "A": "di atas genteng",
+        "B": "di dalam",
+        "C": "di bawah jalan",
+        "D": "di luar pagar"
+      },
+      "kunci": "B",
+      "pembahasan": "Lemari adalah wadah untuk menyimpan baju di dalamnya.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg07",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Papan tulis biasanya dipasang ... kelas.",
+      "pilihan": {
+        "A": "di luar pagar",
+        "B": "di depan",
+        "C": "di dalam tas",
+        "D": "di bawah lantai"
+      },
+      "kunci": "B",
+      "pembahasan": "Semua siswa menghadap papan tulis di depan kelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg08",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Penulisan kata tempat yang benar adalah ....",
+      "pilihan": {
+        "A": "diRumah",
+        "B": "d-rumah",
+        "C": "di rumah",
+        "D": "dirumah"
+      },
+      "kunci": "C",
+      "pembahasan": "Kata depan \"di\" yang menunjukkan tempat ditulis terpisah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg09",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Penulisan kata depan tempat yang tepat adalah ....",
+      "pilihan": {
+        "A": "diSekolah",
+        "B": "disekolah",
+        "C": "dis-ekolah",
+        "D": "di sekolah"
+      },
+      "kunci": "D",
+      "pembahasan": "\"di sekolah\" menunjukkan tempat sehingga ditulis pisah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg10",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Burung bertengger ... dahan pohon.",
+      "pilihan": {
+        "A": "di dalam tanah",
+        "B": "di dalam gelas",
+        "C": "di bawah batu",
+        "D": "di atas"
+      },
+      "kunci": "D",
+      "pembahasan": "Burung hinggap di atas dahan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg11",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Akar pohon tumbuh ... tanah.",
+      "pilihan": {
+        "A": "di atas atap",
+        "B": "di dalam",
+        "C": "di luar angkasa",
+        "D": "di samping awan"
+      },
+      "kunci": "B",
+      "pembahasan": "Akar berada di dalam tanah untuk menyerap air.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg12",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Saat hujan deras, kita berteduh ... rumah.",
+      "pilihan": {
+        "A": "di dalam",
+        "B": "di atas atap",
+        "C": "di luar",
+        "D": "di tengah lapangan"
+      },
+      "kunci": "A",
+      "pembahasan": "Di dalam rumah melindungi kita dari hujan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bindo-b8-s1-pg13",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Matahari terbit pada pagi hari dari arah ....",
+      "pilihan": {
+        "A": "barat",
+        "B": "selatan",
+        "C": "utara",
+        "D": "timur"
+      },
+      "kunci": "D",
+      "pembahasan": "Matahari terbit di timur dan tenggelam di barat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s1-pg14",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Matahari terbenam pada sore hari di arah ....",
+      "pilihan": {
+        "A": "atas",
+        "B": "barat",
+        "C": "timur",
+        "D": "utara"
+      },
+      "kunci": "B",
+      "pembahasan": "Sore hari matahari tenggelam di sebelah barat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s1-pg15",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Jumlah arah mata angin utama ada ....",
+      "pilihan": {
+        "A": "4",
+        "B": "2",
+        "C": "7",
+        "D": "3"
+      },
+      "kunci": "A",
+      "pembahasan": "Utara, selatan, timur, dan barat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s1-pg16",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Lawan arah utara adalah ....",
+      "pilihan": {
+        "A": "kanan",
+        "B": "timur",
+        "C": "selatan",
+        "D": "barat"
+      },
+      "kunci": "C",
+      "pembahasan": "Utara berlawanan dengan selatan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s1-pg17",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Ani duduk di sebelah kanan Budi. Maka Budi duduk di sebelah ... Ani.",
+      "pilihan": {
+        "A": "atas",
+        "B": "kiri",
+        "C": "depan",
+        "D": "kanan"
+      },
+      "kunci": "B",
+      "pembahasan": "Posisi kanan-kiri saling berkebalikan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s1-pg18",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Topi dipakai ... kepala.",
+      "pilihan": {
+        "A": "di samping kaki",
+        "B": "di bawah",
+        "C": "di atas",
+        "D": "di dalam"
+      },
+      "kunci": "C",
+      "pembahasan": "Topi melindungi bagian atas kepala.",
+      "level": "sedang"
+    },
+    {
+      "id": "bindo-b8-s1-pg19",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Bola jatuh menggelinding ... kolong meja.",
+      "pilihan": {
+        "A": "di belakang langit",
+        "B": "di dalam botol",
+        "C": "di bawah",
+        "D": "di atas"
+      },
+      "kunci": "C",
+      "pembahasan": "Kolong meja terletak di bawah meja.",
+      "level": "sulit"
+    },
+    {
+      "id": "bindo-b8-s1-pg20",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Teman yang berbaris di urutan 1 berada paling ....",
+      "pilihan": {
+        "A": "tengah",
+        "B": "bawah",
+        "C": "belakang",
+        "D": "depan"
+      },
+      "kunci": "D",
+      "pembahasan": "Urutan pertama selalu di posisi paling depan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bindo-b8-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Letak Benda dan Arah",
+      "soal": "Tuliskan kembali pengertian tentang \"Letak Benda dan Arah\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Kata penunjuk letak adalah kata yang menjelaskan posisi suatu benda atau tempat agar mudah ditemukan.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Letak Benda dan Arah",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Letak Benda dan Arah\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Buku berada di atas meja belajar. 2) Sepatu disimpan di bawah rak.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Letak Benda dan Arah\"!",
+      "skor": 12,
+      "kunci": "1) Kata penunjuk letak: di atas, di bawah, di dalam, di luar, di depan, di belakang, di samping. 2) Penulisan \"di\" sebagai kata tempat dipisah (contoh: di atas, di rumah).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Di atas\"!",
+      "skor": 8,
+      "kunci": "Di atas artinya posisi lebih tinggi menempel di permukaan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Di bawah\"!",
+      "skor": 8,
+      "kunci": "Di bawah artinya posisi lebih rendah dari benda lain.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Di dalam\"!",
+      "skor": 10,
+      "kunci": "Air ada di dalam botol.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Lawan kata atas adalah bawah; dalam adalah luar\"!",
+      "skor": 10,
+      "kunci": "Lawan kata atas adalah bawah; dalam adalah luar.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bindo-b8-s1-ur08",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Lengkapi dengan jawaban singkat: Lawan kata dari \"di atas\" adalah ____",
+      "skor": 8,
+      "kunci": "di bawah",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b8-s1-ur09",
+      "indikator": "Peserta didik dapat menggunakan kata depan di atas, di bawah, di dalam, di luar, di samping, di depan, dan di belakang.",
+      "soal": "Jawablah dengan singkat dan jelas: Ikan bandeng berenang ... air tambak. ____",
+      "skor": 10,
+      "kunci": "di dalam",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bindo-b8-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Letak Benda dan Arah\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Kucing duduk di depan pintu rumah.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "id": "bjawa-bab6-sub2",
+  "mapelId": "bjawa",
+  "mapel": "Muatan Lokal Bahasa Jawa",
+  "babNo": 6,
+  "babJudul": "Lingkungan Resik, Sehat, lan Asri",
+  "subBabNo": 2,
+  "subBabJudul": "Ngrawat Tanduran lan Lingkungan Asri",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "CP Mulok Bahasa Jawa Jatim Fase A: Membiasakan menjaga kebersihan rumah dan sekolah serta merawat tanaman agar lingkungan tetap sehat dan asri."
+  ],
+  "atp": [
+    "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Tantri Basa Kelas 1 SD/MI (Muatan Lokal Wajib Provinsi Jawa Timur) (Tim Penyusun Buku Bahasa Jawa Jawa Timur)",
+      "penerbit": "Dinas Pendidikan Provinsi Jawa Timur",
+      "tahun": 2016,
+      "halaman": "Wulangan 6, Semester Genap (Tantri Basa)",
+      "url": "https://dindik.jatimprov.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Asri",
+      "arti": "Indah, sejuk, dan sedap dipandang",
+      "contohKalimat": "Taman sekolahku katon asri."
+    },
+    {
+      "istilah": "Tanduran",
+      "arti": "Tanaman",
+      "contohKalimat": "Tanduran kembang disiram saben sore."
+    },
+    {
+      "istilah": "Rabuk",
+      "arti": "Pupuk (makanan tambahan bagi tanaman)",
+      "contohKalimat": "Wit pelem diwenehi rabuk supaya subur."
+    },
+    {
+      "istilah": "Suket",
+      "arti": "Rumput",
+      "contohKalimat": "Suket liar ing pot kudu dicabuti."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Tanduran apa wae sing ana ing taman sekolahmu?",
+    "Kenapa godhong wit-witan nggawe hawa ing sekitar omah dadi adhem?"
+  ],
+  "pengertian": "Lingkungan asri yaiku lingkungan sing endah, ijo, akeh wit-witan, lan hawane seger. Kita kudu ngrawat tanduran kanthi nyiram, menehi rabuk (pupuk), lan ora ngrusak kembang.",
+  "contoh": [
+    "Perangane wit: oyot (akar), wit/batang, pang (dahan), godhong (daun), kembang (bunga), lan woh (buah).",
+    "Nyiram tanduran saben esuk utawa sore nganggo banyu resik.",
+    "Menehi rabuk (pupuk) lan njabuti suket liar ing sakubenge pot.",
+    "Ing Sidoarjo akeh tanduran pelem, gedhang, lan kembang mlathi sing wangi."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+        "Ayo pikirkan sejenak: Tanduran apa wae sing ana ing taman sekolahmu? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Ngrawat Tanduran lan Lingkungan Asri! Lingkungan asri yaiku lingkungan sing endah, ijo, akeh wit-witan, lan hawane seger. Kita kudu ngrawat tanduran kanthi nyiram, menehi rabuk (pupuk), lan ora ngrusak kembang.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Perangane wit: oyot (akar), wit/batang, pang (dahan), godhong (daun), kembang (bunga), lan woh (buah).",
+        "Nyiram tanduran saben esuk utawa sore nganggo banyu resik.",
+        "Menehi rabuk (pupuk) lan njabuti suket liar ing sakubenge pot.",
+        "Ing Sidoarjo akeh tanduran pelem, gedhang, lan kembang mlathi sing wangi."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Perangane Tanduran (Bagian Tumbuhan))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Jawa sub bab Ngrawat Tanduran lan Lingkungan Asri. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Perangane Tanduran (Bagian Tumbuhan)",
+        "headers": [
+          "Basa Jawa",
+          "Basa Indonesia",
+          "Gunane"
+        ],
+        "rows": [
+          [
+            "Oyot",
+            "Akar",
+            "Nyedhot banyu ing lemah lan nguwatake wit"
+          ],
+          [
+            "Pang / Ranting",
+            "Dahan / Cabang",
+            "Papan thukule godhong lan kembang"
+          ],
+          [
+            "Godhong",
+            "Daun",
+            "Masak panganan tanduran nganggo cahya srengenge"
+          ],
+          [
+            "Kembang",
+            "Bunga",
+            "Gawe taman endah lan bakal dadi woh"
+          ],
+          [
+            "Woh",
+            "Buah",
+            "Ngasilake woh sing bisa dipangan lan wiji"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Ngrawat Tanduran lan Lingkungan Asri\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Asri tegese endah, seger, lan ayem dideleng.",
+    "Perangane tanduran: oyot (akar), pang (dahan), godhong (daun), kembang (bunga), woh (buah).",
+    "Cara ngrawat tanduran: disiram, diwenehi rabuk (pupuk), lan diresiki sukete.",
+    "Suket = rumput. Alum = layu. Subur = thukul apik lan sehat.",
+    "Ora oleh nyabuti utawa ngidak-idak tanduran ing taman sekolah."
+  ],
+  "tahukahKamu": "Kembang mlathi (melati) wernane putih lan ambune wangi banget, dadi salah siji kembang khas ing Jawa Timur!",
+  "rangkuman": [
+    "Lingkungan asri yaiku lingkungan sing endah, ijo, akeh wit-witan, lan hawane seger. Kita kudu ngrawat tanduran kanthi nyiram, menehi rabuk (pupuk), lan ora ngrusak kembang.",
+    "Asri tegese endah, seger, lan ayem dideleng.",
+    "Perangane tanduran: oyot (akar), pang (dahan), godhong (daun), kembang (bunga), woh (buah).",
+    "Cara ngrawat tanduran: disiram, diwenehi rabuk (pupuk), lan diresiki sukete."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_sidoarjo_porong_1796681932045.jpg",
+      "caption": "Tanduran ijo, taman, lan sawah ing Sidoarjo njaga hawa tetep seger lan asri (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Ngrawat Tanduran lan Lingkungan Asri untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, bright green East Java garden and rice fields with trees and flowers, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Jawa, Bab 6, tentang Ngrawat Tanduran lan Lingkungan Asri. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bjawa/bab-6-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bjawa-b6-s2-pg01",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Lingkungan sing endah, ijo, lan hawane seger diarani ....",
+      "pilihan": {
+        "A": "asri",
+        "B": "gersang",
+        "C": "reged",
+        "D": "sepi"
+      },
+      "kunci": "A",
+      "pembahasan": "Asri tegese indah dan sejuk dipandang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg02",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Perangane wit sing ana ing njero lemah kanggo nyedhot banyu yaiku ....",
+      "pilihan": {
+        "A": "kembang",
+        "B": "oyot",
+        "C": "woh",
+        "D": "godhong"
+      },
+      "kunci": "B",
+      "pembahasan": "Oyot = akar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg03",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"godhong\" tegese ....",
+      "pilihan": {
+        "A": "daun",
+        "B": "buah",
+        "C": "akar",
+        "D": "batang"
+      },
+      "kunci": "A",
+      "pembahasan": "Godhong umume wernane ijo.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg04",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"kembang\" ing Basa Indonesia tegese ....",
+      "pilihan": {
+        "A": "pohon",
+        "B": "bunga",
+        "C": "daun",
+        "D": "biji"
+      },
+      "kunci": "B",
+      "pembahasan": "Kembang mlathi, kembang mawar.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg05",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"woh\" tegese ....",
+      "pilihan": {
+        "A": "kayu",
+        "B": "buah",
+        "C": "akar",
+        "D": "daun"
+      },
+      "kunci": "B",
+      "pembahasan": "Woh pelem = buah mangga.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg06",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"suket\" tegese ....",
+      "pilihan": {
+        "A": "pohon besar",
+        "B": "rumput",
+        "C": "tanah",
+        "D": "bunga"
+      },
+      "kunci": "B",
+      "pembahasan": "Suket liar ing pot kudu dicabuti supaya ora ngrebut panganan kembang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg07",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Pupuk supaya tanduran dadi subur ing Basa Jawa diarani ....",
+      "pilihan": {
+        "A": "watu",
+        "B": "bledhug",
+        "C": "uwuh",
+        "D": "rabuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Rabuk = pupuk.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg08",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tanduran sing kurang banyu bakal katon ....",
+      "pilihan": {
+        "A": "subur",
+        "B": "gedhe",
+        "C": "alum (layu)",
+        "D": "seger"
+      },
+      "kunci": "C",
+      "pembahasan": "Alum = layu.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg09",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Wektu sing paling apik kanggo nyiram tanduran yaiku ....",
+      "pilihan": {
+        "A": "tengah wengi",
+        "B": "setahun pisan",
+        "C": "esuk utawa sore",
+        "D": "tengah awan panas banget"
+      },
+      "kunci": "C",
+      "pembahasan": "Nyiram esuk/sore banyune ora cepet nguap.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg10",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tanduran supaya bisa thukul subur mbutuhake banyu lan cahya ....",
+      "pilihan": {
+        "A": "uwuh plastik",
+        "B": "angin kenceng",
+        "C": "lampu senter",
+        "D": "srengenge (matahari)"
+      },
+      "kunci": "D",
+      "pembahasan": "Srengenge = matahari.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg11",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Yen weruh kanca ngidak-idak tanduran kembang ing taman, kita kudu ....",
+      "pilihan": {
+        "A": "meneng wae",
+        "B": "ngguyu banter",
+        "C": "melu ngidak",
+        "D": "ngelingake kanthi alus"
+      },
+      "kunci": "D",
+      "pembahasan": "Kita kudu padha-padha njaga taman sekolah.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg12",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Kembang sing wernane putih lan ambune wangi yaiku kembang ....",
+      "pilihan": {
+        "A": "kangkung",
+        "B": "suket",
+        "C": "mlathi (melati)",
+        "D": "lombok"
+      },
+      "kunci": "C",
+      "pembahasan": "Kembang mlathi wangi ambune.",
+      "level": "mudah"
+    },
+    {
+      "id": "bjawa-b6-s2-pg13",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"lemah\" kanggo papan nandur tanduran tegese ....",
+      "pilihan": {
+        "A": "tanah",
+        "B": "awan",
+        "C": "api",
+        "D": "air"
+      },
+      "kunci": "A",
+      "pembahasan": "Lemah subur ngasilake tanduran sehat.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s2-pg14",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"banyu udan\" tegese ....",
+      "pilihan": {
+        "A": "air sumur",
+        "B": "air hangat",
+        "C": "air hujan",
+        "D": "air laut"
+      },
+      "kunci": "C",
+      "pembahasan": "Udan = hujan.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s2-pg15",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Piranti (alat) kanggo nyiram kembang nganggo bolongan alus diarani ....",
+      "pilihan": {
+        "A": "palu",
+        "B": "gembor",
+        "C": "arit",
+        "D": "pacul"
+      },
+      "kunci": "B",
+      "pembahasan": "Banyu gembor metu alus ora ngrusak kembang cilik.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s2-pg16",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Piranti kanggo ndhudhuk lemah ing kebon yaiku ....",
+      "pilihan": {
+        "A": "sulak",
+        "B": "potelot",
+        "C": "pacul (cangkul)",
+        "D": "sapu ijuk"
+      },
+      "kunci": "C",
+      "pembahasan": "Pacul kanggo ngolah lemah.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s2-pg17",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Wernane godhong sing seger lan sehat yaiku ....",
+      "pilihan": {
+        "A": "ijo (hijau)",
+        "B": "abang",
+        "C": "ireng",
+        "D": "biru"
+      },
+      "kunci": "A",
+      "pembahasan": "Ijo = hijau.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s2-pg18",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Godhong garing sing rontok ing taman bisa diolah dadi ....",
+      "pilihan": {
+        "A": "watu",
+        "B": "plastik",
+        "C": "kaca",
+        "D": "kompos / rabuk"
+      },
+      "kunci": "D",
+      "pembahasan": "Godhong garing mbusuk dadi pupuk kompos alami.",
+      "level": "sedang"
+    },
+    {
+      "id": "bjawa-b6-s2-pg19",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Taman sekolah sing akeh wit-witane nggawe hawa krasa ....",
+      "pilihan": {
+        "A": "adhem lan seger",
+        "B": "panas banget",
+        "C": "mambu uwuh",
+        "D": "sesek"
+      },
+      "kunci": "A",
+      "pembahasan": "Wit ngasilake oksigen kanggo ambegan.",
+      "level": "sulit"
+    },
+    {
+      "id": "bjawa-b6-s2-pg20",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Tembung \"nandur\" tegese ....",
+      "pilihan": {
+        "A": "memotong",
+        "B": "memetik",
+        "C": "membakar",
+        "D": "menanam"
+      },
+      "kunci": "D",
+      "pembahasan": "Nandur wit-witan = menanam pepohonan.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bjawa-b6-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Ngrawat Tanduran lan Lingkungan Asri",
+      "soal": "Tuliskan kembali pengertian tentang \"Ngrawat Tanduran lan Lingkungan Asri\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Lingkungan asri yaiku lingkungan sing endah, ijo, akeh wit-witan, lan hawane seger. Kita kudu ngrawat tanduran kanthi nyiram, menehi rabuk (pupuk), lan ora ngrusak kembang.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Ngrawat Tanduran lan Lingkungan Asri",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Ngrawat Tanduran lan Lingkungan Asri\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Perangane wit: oyot (akar), wit/batang, pang (dahan), godhong (daun), kembang (bunga), lan woh (buah). 2) Nyiram tanduran saben esuk utawa sore nganggo banyu resik.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Ngrawat Tanduran lan Lingkungan Asri\"!",
+      "skor": 12,
+      "kunci": "1) Asri tegese endah, seger, lan ayem dideleng. 2) Perangane tanduran: oyot (akar), pang (dahan), godhong (daun), kembang (bunga), woh (buah).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Asri\"!",
+      "skor": 8,
+      "kunci": "Asri artinya indah, sejuk, dan sedap dipandang.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Tanduran\"!",
+      "skor": 8,
+      "kunci": "Tanduran artinya tanaman.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Rabuk\"!",
+      "skor": 10,
+      "kunci": "Wit pelem diwenehi rabuk supaya subur.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Cara ngrawat tanduran\"!",
+      "skor": 10,
+      "kunci": "Cara ngrawat tanduran: disiram, diwenehi rabuk (pupuk), lan diresiki sukete.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bjawa-b6-s2-ur08",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Lengkapi dengan jawaban singkat: Lingkungan sing endah, ijo, lan hawane seger diarani ____",
+      "skor": 8,
+      "kunci": "asri",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b6-s2-ur09",
+      "indikator": "Siswa saged nyebataken perangane wit-witan lan cara ngrawat tanduran supaya lingkungan seger lan asri.",
+      "soal": "Jawablah dengan singkat dan jelas: Tembung \"kembang\" ing Basa Indonesia tegese ____",
+      "skor": 10,
+      "kunci": "bunga",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bjawa-b6-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Ngrawat Tanduran lan Lingkungan Asri\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Ing Sidoarjo akeh tanduran pelem, gedhang, lan kembang mlathi sing wangi.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "id": "bing-bab8-sub2",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 8,
+  "babJudul": "I Have Two Pencils",
+  "subBabNo": 2,
+  "subBabJudul": "Singular and Plural (-s)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Menyebutkan jumlah (1–10) dan nama benda di dalam kelas dalam Bahasa Inggris sederhana."
+  ],
+  "atp": [
+    "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 8, hlm. 69–78",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "One / a",
+      "arti": "Satu (benda tunggal)",
+      "contohKalimat": "I have a pencil."
+    },
+    {
+      "istilah": "Singular",
+      "arti": "Tunggal (jumlahnya 1)",
+      "contohKalimat": "One bag adalah singular."
+    },
+    {
+      "istilah": "Plural",
+      "arti": "Jamak (jumlah lebih dari 1, tambah -s)",
+      "contohKalimat": "Three bags adalah plural."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Kenapa \"one book\" tidak pakai s, tapi \"four books\" pakai s?",
+    "Bagaimana cara menyebut 2 penghapus dalam Bahasa Inggris?"
+  ],
+  "pengertian": "Jika benda hanya SATU (singular), tidak ditambah -s (one book). Jika benda LEBIH DARI SATU (plural: 2, 3, 4...), tambahkan huruf -s di belakang (two books).",
+  "contoh": [
+    "1 buku = one book (atau a book).",
+    "2 buku = two books (pakai -s).",
+    "1 pensil = one pencil; 5 pensil = five pencils.",
+    "1 tas = one bag; 3 tas = three bags."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+        "Ayo pikirkan sejenak: Kenapa \"one book\" tidak pakai s, tapi \"four books\" pakai s? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Singular and Plural (-s)! Jika benda hanya SATU (singular), tidak ditambah -s (one book). Jika benda LEBIH DARI SATU (plural: 2, 3, 4...), tambahkan huruf -s di belakang (two books).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "1 buku = one book (atau a book).",
+        "2 buku = two books (pakai -s).",
+        "1 pensil = one pencil; 5 pensil = five pencils.",
+        "1 tas = one bag; 3 tas = three bags."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Satu vs Lebih dari Satu)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Singular and Plural (-s). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Satu vs Lebih dari Satu",
+        "headers": [
+          "1 Benda (Tanpa -s)",
+          "2 atau Lebih (Tambah -s)"
+        ],
+        "rows": [
+          [
+            "one book",
+            "four books"
+          ],
+          [
+            "one pencil",
+            "two pencils"
+          ],
+          [
+            "one bag",
+            "three bags"
+          ],
+          [
+            "one eraser",
+            "five erasers"
+          ],
+          [
+            "one chair",
+            "six chairs"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Singular and Plural (-s)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "1 benda (singular): tanpa huruf -s. Contoh: one book.",
+    "2 benda atau lebih (plural): tambah -s di akhir. Contoh: two books.",
+    "Kata \"a\" berarti satu. Contoh: a bag = satu tas.",
+    "An dipakai sebelum huruf vokal: an eraser = satu penghapus.",
+    "How many...? artinya Berapa banyak...?"
+  ],
+  "tahukahKamu": "Pertanyaan \"How many books do you have?\" artinya \"Berapa banyak buku yang kamu punya?\"",
+  "rangkuman": [
+    "Jika benda hanya SATU (singular), tidak ditambah -s (one book). Jika benda LEBIH DARI SATU (plural: 2, 3, 4...), tambahkan huruf -s di belakang (two books).",
+    "1 benda (singular): tanpa huruf -s. Contoh: one book.",
+    "2 benda atau lebih (plural): tambah -s di akhir. Contoh: two books.",
+    "Kata \"a\" berarti satu. Contoh: a bag = satu tas."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_gotong_royong_1796681930678.jpg",
+      "caption": "Belajar one book (satu) dan many books (lebih dari satu) (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Singular and Plural (-s) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, single book compared with stack of three books, clean white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 8, tentang Singular and Plural (-s). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-8-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b8-s2-pg01",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 1 buku adalah ....",
+      "pilihan": {
+        "A": "one books",
+        "B": "one book",
+        "C": "two book",
+        "D": "books one"
+      },
+      "kunci": "B",
+      "pembahasan": "Jumlah 1 tidak ditambah -s.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg02",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 4 buku adalah ....",
+      "pilihan": {
+        "A": "one books",
+        "B": "four book",
+        "C": "four books",
+        "D": "book four"
+      },
+      "kunci": "C",
+      "pembahasan": "Jumlah lebih dari 1 ditambah -s.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg03",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 2 pensil adalah ....",
+      "pilihan": {
+        "A": "two pencils",
+        "B": "two pencil",
+        "C": "one pencils",
+        "D": "two penciles"
+      },
+      "kunci": "A",
+      "pembahasan": "2 adalah jamak, jadi pencil + s = pencils.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg04",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 1 tas adalah ....",
+      "pilihan": {
+        "A": "two bag",
+        "B": "one bag",
+        "C": "bags",
+        "D": "one bags"
+      },
+      "kunci": "B",
+      "pembahasan": "Satu tas = one bag.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg05",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 5 penghapus adalah ....",
+      "pilihan": {
+        "A": "five erasers",
+        "B": "one erasers",
+        "C": "eraser five",
+        "D": "five eraser"
+      },
+      "kunci": "A",
+      "pembahasan": "Five = 5 (jamak) → erasers.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg06",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 3 penggaris adalah ....",
+      "pilihan": {
+        "A": "one rulers",
+        "B": "ruler three",
+        "C": "three rulers",
+        "D": "three ruler"
+      },
+      "kunci": "C",
+      "pembahasan": "Three = 3 → rulers.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg07",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 1 kursi adalah ....",
+      "pilihan": {
+        "A": "chairs",
+        "B": "two chair",
+        "C": "a chairs",
+        "D": "a chair"
+      },
+      "kunci": "D",
+      "pembahasan": "A = satu (tunggal).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg08",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Penulisan yang benar untuk 6 meja adalah ....",
+      "pilihan": {
+        "A": "one tables",
+        "B": "six tables",
+        "C": "table six",
+        "D": "six table"
+      },
+      "kunci": "B",
+      "pembahasan": "Six = 6 → tables.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg09",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "I have ... eraser. (1 penghapus) ....",
+      "pilihan": {
+        "A": "two",
+        "B": "four",
+        "C": "one",
+        "D": "three"
+      },
+      "kunci": "C",
+      "pembahasan": "Karena eraser tanpa -s, jumlahnya one (1).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg10",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "I have ... books. (lihat ada huruf -s) ....",
+      "pilihan": {
+        "A": "an",
+        "B": "one",
+        "C": "three",
+        "D": "a"
+      },
+      "kunci": "C",
+      "pembahasan": "Ada huruf -s berarti jumlahnya lebih dari 1 (three).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg11",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "\"How many bags?\" artinya ....",
+      "pilihan": {
+        "A": "Siapa namamu?",
+        "B": "Apa warna tas?",
+        "C": "Di mana tasmu?",
+        "D": "Berapa banyak tas?"
+      },
+      "kunci": "D",
+      "pembahasan": "How many = berapa banyak.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg12",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Bentuk jamak (plural) dari \"pen\" adalah ....",
+      "pilihan": {
+        "A": "pena",
+        "B": "pens",
+        "C": "pene",
+        "D": "pen"
+      },
+      "kunci": "B",
+      "pembahasan": "Tambahkan -s: pens.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b8-s2-pg13",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Bentuk tunggal (singular) dari \"sharpeners\" (rautan) adalah ....",
+      "pilihan": {
+        "A": "sharpener",
+        "B": "er",
+        "C": "sharp",
+        "D": "sharpens"
+      },
+      "kunci": "A",
+      "pembahasan": "Hilangkan huruf -s di akhir.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s2-pg14",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Bentuk jamak dari \"crayon\" adalah ....",
+      "pilihan": {
+        "A": "crayon",
+        "B": "crayona",
+        "C": "crayons",
+        "D": "crayone"
+      },
+      "kunci": "C",
+      "pembahasan": "Crayon + s = crayons.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s2-pg15",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "I have seven ... (7 krayon).",
+      "pilihan": {
+        "A": "a crayon",
+        "B": "one crayon",
+        "C": "crayon",
+        "D": "crayons"
+      },
+      "kunci": "D",
+      "pembahasan": "Seven = 7 → crayons.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s2-pg16",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "She has one ... (1 rautan).",
+      "pilihan": {
+        "A": "sharpener",
+        "B": "rulers",
+        "C": "two sharpener",
+        "D": "sharpeners"
+      },
+      "kunci": "A",
+      "pembahasan": "One = 1 → tanpa -s.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s2-pg17",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Arti kalimat \"I have ten pencils\" adalah saya punya ....",
+      "pilihan": {
+        "A": "dua pensil",
+        "B": "sepuluh pensil",
+        "C": "lima pensil",
+        "D": "satu pensil"
+      },
+      "kunci": "B",
+      "pembahasan": "Ten = 10.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s2-pg18",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Manakah kalimat yang BENAR?",
+      "pilihan": {
+        "A": "I have a books.",
+        "B": "I have one bags.",
+        "C": "I have two bag.",
+        "D": "I have two bags."
+      },
+      "kunci": "D",
+      "pembahasan": "Two (2) dipasangkan dengan bags (pakai -s).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b8-s2-pg19",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Manakah kalimat yang SALAH?",
+      "pilihan": {
+        "A": "I have five book.",
+        "B": "I have one book.",
+        "C": "I have five books.",
+        "D": "I have two pens."
+      },
+      "kunci": "A",
+      "pembahasan": "Five (5) seharusnya books, bukan book.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b8-s2-pg20",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Four + four = ... (books) ....",
+      "pilihan": {
+        "A": "seven books",
+        "B": "six books",
+        "C": "nine books",
+        "D": "eight books"
+      },
+      "kunci": "D",
+      "pembahasan": "4 + 4 = 8 (eight books).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b8-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Singular and Plural (-s)",
+      "soal": "Tuliskan kembali pengertian tentang \"Singular and Plural (-s)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Jika benda hanya SATU (singular), tidak ditambah -s (one book). Jika benda LEBIH DARI SATU (plural: 2, 3, 4...), tambahkan huruf -s di belakang (two books).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Singular and Plural (-s)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Singular and Plural (-s)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) 1 buku = one book (atau a book). 2) 2 buku = two books (pakai -s).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Singular and Plural (-s)\"!",
+      "skor": 12,
+      "kunci": "1) 1 benda (singular): tanpa huruf -s. Contoh: one book. 2) 2 benda atau lebih (plural): tambah -s di akhir. Contoh: two books.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"One / a\"!",
+      "skor": 8,
+      "kunci": "One / a artinya satu (benda tunggal).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Singular\"!",
+      "skor": 8,
+      "kunci": "Singular artinya tunggal (jumlahnya 1).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Plural\"!",
+      "skor": 10,
+      "kunci": "Three bags adalah plural.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Kata \"a\" berarti satu\"!",
+      "skor": 10,
+      "kunci": "Kata \"a\" berarti satu. Contoh: a bag = satu tas.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b8-s2-ur08",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Lengkapi dengan jawaban singkat: Penulisan yang benar untuk 1 buku adalah ____",
+      "skor": 8,
+      "kunci": "one book",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b8-s2-ur09",
+      "indikator": "Siswa dapat membedakan benda tunggal (one book) dan jamak (two books) dengan tambahan huruf -s.",
+      "soal": "Jawablah dengan singkat dan jelas: Penulisan yang benar untuk 1 tas adalah ____",
+      "skor": 10,
+      "kunci": "one bag",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b8-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Singular and Plural (-s)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: 1 tas = one bag; 3 tas = three bags.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

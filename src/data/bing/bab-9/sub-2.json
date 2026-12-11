@@ -1,0 +1,566 @@
+{
+  "id": "bing-bab9-sub2",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 9,
+  "babJudul": "At Cici’s Farm",
+  "subBabNo": 2,
+  "subBabJudul": "Animal Sounds and Counts",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Mengenal nama hewan ternak dan menyebutkan jumlah hewan dalam Bahasa Inggris."
+  ],
+  "atp": [
+    "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 9, hlm. 79–88",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Quack",
+      "arti": "Suara bebek",
+      "contohKalimat": "The duck goes quack-quack."
+    },
+    {
+      "istilah": "Meow",
+      "arti": "Suara kucing",
+      "contohKalimat": "My cat says meow."
+    },
+    {
+      "istilah": "Moo",
+      "arti": "Suara sapi",
+      "contohKalimat": "The cow says moo."
+    },
+    {
+      "istilah": "Fish (plural)",
+      "arti": "Tetap \"fish\" walau banyak",
+      "contohKalimat": "I have five fish."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Bagaimana suara bebek (duck) dalam Bahasa Inggris?",
+    "Ada berapa ekor hewan di gambar halaman ini?"
+  ],
+  "pengertian": "Setiap hewan memiliki suara khas. Kita juga dapat menyebutkan jumlah hewan dengan \"I have...\" atau \"There are...\" (Ada...).",
+  "contoh": [
+    "Duck says \"quack, quack!\"",
+    "Cat says \"meow, meow!\"",
+    "Cow says \"moo, moo!\"",
+    "Chicken says \"cluck, cluck!\""
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+        "Ayo pikirkan sejenak: Bagaimana suara bebek (duck) dalam Bahasa Inggris? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Animal Sounds and Counts! Setiap hewan memiliki suara khas. Kita juga dapat menyebutkan jumlah hewan dengan \"I have...\" atau \"There are...\" (Ada...).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Duck says \"quack, quack!\"",
+        "Cat says \"meow, meow!\"",
+        "Cow says \"moo, moo!\"",
+        "Chicken says \"cluck, cluck!\""
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Suara Hewan (Animal Sounds))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Animal Sounds and Counts. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Suara Hewan (Animal Sounds)",
+        "headers": [
+          "Hewan",
+          "Suara (English)",
+          "Jumlah Kaki"
+        ],
+        "rows": [
+          [
+            "Duck (bebek)",
+            "Quack-quack",
+            "two (2)"
+          ],
+          [
+            "Chicken (ayam)",
+            "Cluck-cluck",
+            "two (2)"
+          ],
+          [
+            "Cat (kucing)",
+            "Meow-meow",
+            "four (4)"
+          ],
+          [
+            "Cow (sapi)",
+            "Moo-moo",
+            "four (4)"
+          ],
+          [
+            "Goat (kambing)",
+            "Baa / mbee",
+            "four (4)"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Animal Sounds and Counts\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Duck: quack-quack. Cat: meow-meow. Cow: moo-moo.",
+    "Duck, chicken, and bird have TWO legs (2 kaki).",
+    "Cow, goat, cat, and rabbit have FOUR legs (4 kaki).",
+    "Kata \"fish\" tidak perlu ditambah -s (five fish).",
+    "Cici has... = Cici mempunyai..."
+  ],
+  "tahukahKamu": "Dalam Bahasa Inggris, 1 ikan adalah \"one fish\" dan 5 ikan tetap ditulis \"five fish\"!",
+  "rangkuman": [
+    "Setiap hewan memiliki suara khas. Kita juga dapat menyebutkan jumlah hewan dengan \"I have...\" atau \"There are...\" (Ada...).",
+    "Duck: quack-quack. Cat: meow-meow. Cow: moo-moo.",
+    "Duck, chicken, and bird have TWO legs (2 kaki).",
+    "Cow, goat, cat, and rabbit have FOUR legs (4 kaki)."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Menghitung hewan di peternakan Cici dengan penuh semangat (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Animal Sounds and Counts untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, happy cartoon farm animals duck hen rabbit goat on sunny grass, white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 9, tentang Animal Sounds and Counts. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-9-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b9-s2-pg01",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Suara kucing (cat) adalah ....",
+      "pilihan": {
+        "A": "roar",
+        "B": "moo",
+        "C": "quack",
+        "D": "meow"
+      },
+      "kunci": "D",
+      "pembahasan": "Cat says meow-meow.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg02",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Suara sapi (cow) adalah ....",
+      "pilihan": {
+        "A": "tweet",
+        "B": "moo",
+        "C": "quack",
+        "D": "meow"
+      },
+      "kunci": "B",
+      "pembahasan": "Cow says moo-moo.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg03",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Suara bebek (duck) adalah ....",
+      "pilihan": {
+        "A": "meow",
+        "B": "quack",
+        "C": "woof",
+        "D": "moo"
+      },
+      "kunci": "B",
+      "pembahasan": "Duck says quack-quack.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg04",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Suara burung kecil (bird) adalah ....",
+      "pilihan": {
+        "A": "quack",
+        "B": "meow",
+        "C": "tweet-tweet",
+        "D": "moo"
+      },
+      "kunci": "C",
+      "pembahasan": "Bird says tweet-tweet.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg05",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "A duck has ... legs. (jumlah kaki bebek) ....",
+      "pilihan": {
+        "A": "zero",
+        "B": "two",
+        "C": "four",
+        "D": "six"
+      },
+      "kunci": "B",
+      "pembahasan": "Bebek berkaki dua (two).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg06",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "A cow has ... legs. (jumlah kaki sapi) ....",
+      "pilihan": {
+        "A": "four",
+        "B": "two",
+        "C": "one",
+        "D": "three"
+      },
+      "kunci": "A",
+      "pembahasan": "Sapi berkaki empat (four).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg07",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "A fish has ... legs.",
+      "pilihan": {
+        "A": "zero (no legs)",
+        "B": "six",
+        "C": "two",
+        "D": "four"
+      },
+      "kunci": "A",
+      "pembahasan": "Ikan tidak berkaki; ia berenang memakai sirip.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg08",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "A rabbit has ... legs.",
+      "pilihan": {
+        "A": "two",
+        "B": "four",
+        "C": "eight",
+        "D": "six"
+      },
+      "kunci": "B",
+      "pembahasan": "Kelinci berkaki empat (four).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg09",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "A chicken has ... legs.",
+      "pilihan": {
+        "A": "two",
+        "B": "five",
+        "C": "four",
+        "D": "zero"
+      },
+      "kunci": "A",
+      "pembahasan": "Ayam berkaki dua (two).",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg10",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "\"Cici has five ducks\" artinya Cici punya ....",
+      "pilihan": {
+        "A": "empat bebek",
+        "B": "lima ayam",
+        "C": "tiga bebek",
+        "D": "lima bebek"
+      },
+      "kunci": "D",
+      "pembahasan": "Five = 5, ducks = bebek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg11",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "\"I have six birds\" artinya saya punya ....",
+      "pilihan": {
+        "A": "lima burung",
+        "B": "enam ikan",
+        "C": "tujuh burung",
+        "D": "enam burung"
+      },
+      "kunci": "D",
+      "pembahasan": "Six = 6, birds = burung.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg12",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Penulisan yang benar untuk 5 ikan adalah ....",
+      "pilihan": {
+        "A": "five fish",
+        "B": "one fishs",
+        "C": "fish five",
+        "D": "five ducks"
+      },
+      "kunci": "A",
+      "pembahasan": "Fish bentuk jamaknya tetap fish.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s2-pg13",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "2 ducks + 3 ducks = ...",
+      "pilihan": {
+        "A": "four ducks",
+        "B": "three ducks",
+        "C": "five ducks",
+        "D": "six ducks"
+      },
+      "kunci": "C",
+      "pembahasan": "2 + 3 = 5 (five ducks).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s2-pg14",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "4 cats + 4 cats = ...",
+      "pilihan": {
+        "A": "nine cats",
+        "B": "seven cats",
+        "C": "six cats",
+        "D": "eight cats"
+      },
+      "kunci": "D",
+      "pembahasan": "4 + 4 = 8 (eight cats).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s2-pg15",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "6 goats − 2 goats = ...",
+      "pilihan": {
+        "A": "three goats",
+        "B": "eight goats",
+        "C": "four goats",
+        "D": "five goats"
+      },
+      "kunci": "C",
+      "pembahasan": "6 − 2 = 4 (four goats).",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s2-pg16",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "\"Seven chickens\" artinya ....",
+      "pilihan": {
+        "A": "tujuh bebek",
+        "B": "delapan ayam",
+        "C": "enam ayam",
+        "D": "tujuh ayam"
+      },
+      "kunci": "D",
+      "pembahasan": "Seven = 7, chickens = ayam.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s2-pg17",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Hewan yang berwarna \"white\" (putih) pada umumnya di gambar adalah ....",
+      "pilihan": {
+        "A": "dark stone",
+        "B": "blue pond",
+        "C": "hen and goat",
+        "D": "red apple"
+      },
+      "kunci": "C",
+      "pembahasan": "Ayam betina dan kambing sering berwarna putih.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s2-pg18",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Warna bebek kuning dalam Bahasa Inggris adalah ....",
+      "pilihan": {
+        "A": "yellow duck",
+        "B": "red duck",
+        "C": "blue duck",
+        "D": "black duck"
+      },
+      "kunci": "A",
+      "pembahasan": "Yellow = kuning.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s2-pg19",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Kata \"cute\" untuk kelinci artinya ....",
+      "pilihan": {
+        "A": "galak",
+        "B": "lucu / imut",
+        "C": "besar sekali",
+        "D": "jahat"
+      },
+      "kunci": "B",
+      "pembahasan": "The rabbit is cute = kelinci itu lucu.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b9-s2-pg20",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "\"There are two cows\" artinya ....",
+      "pilihan": {
+        "A": "Ini satu sapi",
+        "B": "Saya dua sapi",
+        "C": "Ada dua ekor sapi",
+        "D": "Tidak ada sapi"
+      },
+      "kunci": "C",
+      "pembahasan": "There are = ada (untuk lebih dari satu).",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b9-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Animal Sounds and Counts",
+      "soal": "Tuliskan kembali pengertian tentang \"Animal Sounds and Counts\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Setiap hewan memiliki suara khas. Kita juga dapat menyebutkan jumlah hewan dengan \"I have...\" atau \"There are...\" (Ada...).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Animal Sounds and Counts",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Animal Sounds and Counts\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Duck says \"quack, quack!\" 2) Cat says \"meow, meow!\"",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Animal Sounds and Counts\"!",
+      "skor": 12,
+      "kunci": "1) Duck: quack-quack. Cat: meow-meow. Cow: moo-moo. 2) Duck, chicken, and bird have TWO legs (2 kaki).",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Quack\"!",
+      "skor": 8,
+      "kunci": "Quack artinya suara bebek.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Meow\"!",
+      "skor": 8,
+      "kunci": "Meow artinya suara kucing.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Moo\"!",
+      "skor": 10,
+      "kunci": "The cow says moo.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Cow, goat, cat, and rabbit have FOUR legs (4 kaki)\"!",
+      "skor": 10,
+      "kunci": "Cow, goat, cat, and rabbit have FOUR legs (4 kaki).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s2-ur08",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Lengkapi dengan jawaban singkat: Suara kucing (cat) adalah ____",
+      "skor": 8,
+      "kunci": "meow",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b9-s2-ur09",
+      "indikator": "Siswa dapat menyebutkan bunyi hewan dalam Bahasa Inggris dan menghitung jumlah hewan di peternakan.",
+      "soal": "Jawablah dengan singkat dan jelas: Suara burung kecil (bird) adalah ____",
+      "skor": 10,
+      "kunci": "tweet-tweet",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b9-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Animal Sounds and Counts\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Chicken says \"cluck, cluck!\"",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

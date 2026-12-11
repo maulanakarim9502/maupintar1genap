@@ -1,0 +1,583 @@
+{
+  "id": "matematika-bab5-sub1",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 5,
+  "babJudul": "Ayo Membilang sampai dengan 20",
+  "subBabNo": 1,
+  "subBabJudul": "Membilang dan Menulis 11–20",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Bilangan: Membilang, membaca, menulis, membandingkan, dan menentukan nilai tempat bilangan cacah sampai dengan 20."
+  ],
+  "atp": [
+    "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 143–172",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Lambang bilangan",
+      "arti": "Bentuk angka (contoh: 14)",
+      "contohKalimat": "Lambang bilangan empat belas adalah 14."
+    },
+    {
+      "istilah": "Nama bilangan",
+      "arti": "Tulisan huruf dari angka",
+      "contohKalimat": "Nama bilangan 17 adalah tujuh belas."
+    },
+    {
+      "istilah": "Hitung maju",
+      "arti": "Mengurutkan dari kecil ke besar",
+      "contohKalimat": "11, 12, 13, 14, 15."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Berapa jumlah jari tanganmu ditambah 5 jari kaki?",
+    "Bilangan apa yang berada tepat sesudah 16?"
+  ],
+  "pengertian": "Membilang adalah menghitung banyak benda satu per satu secara urut. Setelah 10 ada bilangan 11, 12, 13, 14, 15, 16, 17, 18, 19, dan 20.",
+  "contoh": [
+    "11 dibaca sebelas; 12 dibaca dua belas.",
+    "15 dibaca lima belas; 20 dibaca dua puluh.",
+    "Ibu membeli 14 kerupuk udang Sidoarjo di Pasar Porong.",
+    "Urutan mundur dari 15 ke 11: 15, 14, 13, 12, 11."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+        "Ayo pikirkan sejenak: Berapa jumlah jari tanganmu ditambah 5 jari kaki? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Membilang dan Menulis 11–20! Membilang adalah menghitung banyak benda satu per satu secara urut. Setelah 10 ada bilangan 11, 12, 13, 14, 15, 16, 17, 18, 19, dan 20.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "11 dibaca sebelas; 12 dibaca dua belas.",
+        "15 dibaca lima belas; 20 dibaca dua puluh.",
+        "Ibu membeli 14 kerupuk udang Sidoarjo di Pasar Porong.",
+        "Urutan mundur dari 15 ke 11: 15, 14, 13, 12, 11."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Lambang dan Nama Bilangan 11–20)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Membilang dan Menulis 11–20. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Lambang dan Nama Bilangan 11–20",
+        "headers": [
+          "Angka",
+          "Dibaca",
+          "Angka",
+          "Dibaca"
+        ],
+        "rows": [
+          [
+            "11",
+            "sebelas",
+            "16",
+            "enam belas"
+          ],
+          [
+            "12",
+            "dua belas",
+            "17",
+            "tujuh belas"
+          ],
+          [
+            "13",
+            "tiga belas",
+            "18",
+            "delapan belas"
+          ],
+          [
+            "14",
+            "empat belas",
+            "19",
+            "sembilan belas"
+          ],
+          [
+            "15",
+            "lima belas",
+            "20",
+            "dua puluh"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Visual Balok Hitung: Bilangan 12 dan 15)",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "hitung",
+        "judul": "Visual Balok Hitung: Bilangan 12 dan 15",
+        "keterangan": "Diagram balok SVG presisi (10 balok hijau = 1 puluhan, ditambah balok kuning satuan).",
+        "items": [
+          {
+            "label": "12 = 10 + 2",
+            "nilai": 12,
+            "warna": "#16a34a"
+          },
+          {
+            "label": "15 = 10 + 5",
+            "nilai": 15,
+            "warna": "#0284c7"
+          },
+          {
+            "label": "18 = 10 + 8",
+            "nilai": 18,
+            "warna": "#d97706"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Urutan maju: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.",
+    "Urutan mundur: 20, 19, 18, 17, 16, 15, 14, 13, 12, 11.",
+    "11 dibaca sebelas (bukan satu belas).",
+    "20 dibaca dua puluh.",
+    "Mengelompokkan 10 benda dulu membuat kita lebih cepat menghitung."
+  ],
+  "tahukahKamu": "Jumlah semua jari tangan (10) dan jari kaki (10) manusia adalah tepat 20!",
+  "rangkuman": [
+    "Membilang adalah menghitung banyak benda satu per satu secara urut. Setelah 10 ada bilangan 11, 12, 13, 14, 15, 16, 17, 18, 19, dan 20.",
+    "Urutan maju: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.",
+    "Urutan mundur: 20, 19, 18, 17, 16, 15, 14, 13, 12, 11.",
+    "11 dibaca sebelas (bukan satu belas)."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Visual Balok Hitung: Bilangan 12 dan 15 — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Visual Balok Hitung: Bilangan 12 dan 15",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 5, tentang Membilang dan Menulis 11–20. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-5-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b5-s1-pg01",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Bilangan 11 dibaca ....",
+      "pilihan": {
+        "A": "satu belas",
+        "B": "sebelas",
+        "C": "sepuluh satu",
+        "D": "dua belas"
+      },
+      "kunci": "B",
+      "pembahasan": "11 dibaca sebelas.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg02",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Lambang bilangan \"empat belas\" adalah ....",
+      "pilihan": {
+        "A": "15",
+        "B": "13",
+        "C": "41",
+        "D": "14"
+      },
+      "kunci": "D",
+      "pembahasan": "Empat belas ditulis angka 14.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg03",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Bilangan 17 dibaca ....",
+      "pilihan": {
+        "A": "delapan belas",
+        "B": "enam belas",
+        "C": "tujuh belas",
+        "D": "tujuh puluh"
+      },
+      "kunci": "C",
+      "pembahasan": "17 dibaca tujuh belas.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg04",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Lambang bilangan \"dua puluh\" adalah ....",
+      "pilihan": {
+        "A": "21",
+        "B": "10",
+        "C": "20",
+        "D": "12"
+      },
+      "kunci": "C",
+      "pembahasan": "Dua puluh ditulis angka 20.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg05",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Bilangan tepat sesudah 15 adalah ....",
+      "pilihan": {
+        "A": "14",
+        "B": "16",
+        "C": "17",
+        "D": "13"
+      },
+      "kunci": "B",
+      "pembahasan": "Urutan: 14, 15, 16.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg06",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Bilangan tepat sebelum 19 adalah ....",
+      "pilihan": {
+        "A": "18",
+        "B": "17",
+        "C": "20",
+        "D": "16"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan: 17, 18, 19.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg07",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Bilangan di antara 12 dan 14 adalah ....",
+      "pilihan": {
+        "A": "13",
+        "B": "11",
+        "C": "15",
+        "D": "16"
+      },
+      "kunci": "A",
+      "pembahasan": "Urutan: 12, 13, 14.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg08",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Lengkapi urutan maju: 11, 12, ..., 14, 15 ....",
+      "pilihan": {
+        "A": "10",
+        "B": "16",
+        "C": "13",
+        "D": "12"
+      },
+      "kunci": "C",
+      "pembahasan": "Setelah 12 adalah 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg09",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Lengkapi urutan mundur: 20, 19, 18, ..., 16 ....",
+      "pilihan": {
+        "A": "15",
+        "B": "17",
+        "C": "14",
+        "D": "21"
+      },
+      "kunci": "B",
+      "pembahasan": "Hitung mundur: 20, 19, 18, 17, 16.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg10",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Manakah bilangan yang PALING BESAR?",
+      "pilihan": {
+        "A": "17",
+        "B": "19",
+        "C": "14",
+        "D": "11"
+      },
+      "kunci": "B",
+      "pembahasan": "19 paling besar di antara 11, 14, 17, 19.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg11",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Manakah bilangan yang PALING KECIL?",
+      "pilihan": {
+        "A": "15",
+        "B": "20",
+        "C": "12",
+        "D": "18"
+      },
+      "kunci": "C",
+      "pembahasan": "12 paling kecil di antara 12, 15, 18, 20.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg12",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "16 ... daripada 13.",
+      "pilihan": {
+        "A": "lebih kecil",
+        "B": "sama banyak",
+        "C": "lebih banyak",
+        "D": "lebih sedikit"
+      },
+      "kunci": "C",
+      "pembahasan": "16 > 13, jadi 16 lebih banyak dari 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b5-s1-pg13",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "11 ... daripada 18.",
+      "pilihan": {
+        "A": "lebih besar",
+        "B": "lebih banyak",
+        "C": "sama banyak",
+        "D": "lebih sedikit"
+      },
+      "kunci": "D",
+      "pembahasan": "11 < 18, jadi 11 lebih sedikit dari 18.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b5-s1-pg14",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Pak Rudi memanen 10 bandeng lalu 5 bandeng lagi. Totalnya ....",
+      "pilihan": {
+        "A": "14",
+        "B": "12",
+        "C": "16",
+        "D": "15"
+      },
+      "kunci": "D",
+      "pembahasan": "10 + 5 = 15 ekor bandeng.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b5-s1-pg15",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Urutan dari terkecil: 16, 12, 19, 14 adalah ....",
+      "pilihan": {
+        "A": "12, 14, 16, 19",
+        "B": "14, 12, 16, 19",
+        "C": "19, 16, 14, 12",
+        "D": "12, 16, 14, 19"
+      },
+      "kunci": "A",
+      "pembahasan": "Dari kecil ke besar: 12, 14, 16, 19.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b5-s1-pg16",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Urutan dari terbesar: 13, 18, 11, 15 adalah ....",
+      "pilihan": {
+        "A": "11, 13, 15, 18",
+        "B": "18, 15, 13, 11",
+        "C": "15, 18, 13, 11",
+        "D": "18, 13, 15, 11"
+      },
+      "kunci": "B",
+      "pembahasan": "Dari besar ke kecil: 18, 15, 13, 11.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b5-s1-pg17",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Nama bilangan dari 18 adalah ....",
+      "pilihan": {
+        "A": "delapan belas",
+        "B": "sembilan belas",
+        "C": "delapan puluh",
+        "D": "enam belas"
+      },
+      "kunci": "A",
+      "pembahasan": "18 dibaca delapan belas.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b5-s1-pg18",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Lambang bilangan \"tiga belas\" adalah ....",
+      "pilihan": {
+        "A": "31",
+        "B": "14",
+        "C": "12",
+        "D": "13"
+      },
+      "kunci": "D",
+      "pembahasan": "Tiga belas ditulis 13.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b5-s1-pg19",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Jumlah semua jari tangan dan jari kaki kita adalah ....",
+      "pilihan": {
+        "A": "15",
+        "B": "10",
+        "C": "18",
+        "D": "20"
+      },
+      "kunci": "D",
+      "pembahasan": "10 jari tangan + 10 jari kaki = 20 jari.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b5-s1-pg20",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Loncat 2 maju: 12, 14, 16, ...",
+      "pilihan": {
+        "A": "18",
+        "B": "17",
+        "C": "19",
+        "D": "15"
+      },
+      "kunci": "A",
+      "pembahasan": "16 + 2 = 18.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b5-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Membilang dan Menulis 11–20",
+      "soal": "Tuliskan kembali pengertian tentang \"Membilang dan Menulis 11–20\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Membilang adalah menghitung banyak benda satu per satu secara urut. Setelah 10 ada bilangan 11, 12, 13, 14, 15, 16, 17, 18, 19, dan 20.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Membilang dan Menulis 11–20",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Membilang dan Menulis 11–20\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) 11 dibaca sebelas; 12 dibaca dua belas. 2) 15 dibaca lima belas; 20 dibaca dua puluh.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Membilang dan Menulis 11–20\"!",
+      "skor": 12,
+      "kunci": "1) Urutan maju: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20. 2) Urutan mundur: 20, 19, 18, 17, 16, 15, 14, 13, 12, 11.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Lambang bilangan\"!",
+      "skor": 8,
+      "kunci": "Lambang bilangan artinya bentuk angka (contoh: 14).",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Nama bilangan\"!",
+      "skor": 8,
+      "kunci": "Nama bilangan artinya tulisan huruf dari angka.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Hitung maju\"!",
+      "skor": 10,
+      "kunci": "11, 12, 13, 14, 15.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"11 dibaca sebelas (bukan satu belas)\"!",
+      "skor": 10,
+      "kunci": "11 dibaca sebelas (bukan satu belas).",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b5-s1-ur08",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Lengkapi dengan jawaban singkat: Bilangan 11 dibaca ____",
+      "skor": 8,
+      "kunci": "sebelas",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b5-s1-ur09",
+      "indikator": "Peserta didik dapat membilang, membaca, menulis, dan mengurutkan bilangan 11 sampai 20.",
+      "soal": "Jawablah dengan singkat dan jelas: Lambang bilangan \"dua puluh\" adalah ____",
+      "skor": 10,
+      "kunci": "20",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b5-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Membilang dan Menulis 11–20\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Urutan mundur dari 15 ke 11: 15, 14, 13, 12, 11.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

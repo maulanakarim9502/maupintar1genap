@@ -1,0 +1,572 @@
+{
+  "id": "matematika-bab6-sub2",
+  "mapelId": "matematika",
+  "mapel": "Matematika",
+  "babNo": 6,
+  "babJudul": "Penjumlahan dan Pengurangan sampai 20",
+  "subBabNo": 2,
+  "subBabJudul": "Pengurangan sampai dengan 20",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Bilangan: Melakukan operasi penjumlahan dan pengurangan bilangan cacah sampai dengan 20 serta menyelesaikan soal cerita."
+  ],
+  "atp": [
+    "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "Matematika untuk SD/MI Kelas I (Dara Retno Wulan & Rasfaniwaty)",
+      "penerbit": "Pusat Perbukuan, Kemendikbudristek",
+      "tahun": 2022,
+      "halaman": "hlm. 173–204",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Kurang (−)",
+      "arti": "Tanda operasi pengurangan",
+      "contohKalimat": "15 − 4 dibaca lima belas kurang empat."
+    },
+    {
+      "istilah": "Sisa",
+      "arti": "Jumlah yang tertinggal setelah diambil",
+      "contohKalimat": "Sisa kue di piring ada 6."
+    },
+    {
+      "istilah": "Selisih",
+      "arti": "Beda banyak dua bilangan",
+      "contohKalimat": "Selisih 14 dan 10 adalah 4."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Jika ada 12 pisang lalu dimakan 2, tinggal berapa sisanya?",
+    "Tanda apa yang dipakai untuk pengurangan?"
+  ],
+  "pengertian": "Pengurangan adalah mengambil sebagian benda dari kelompoknya sehingga jumlahnya berkurang (menjadi sisa). Tandanya adalah kurang (−).",
+  "contoh": [
+    "15 − 3 = 12 (hitung mundur: 14, 13, 12).",
+    "18 − 5 = 13 (8 − 5 = 3, jadi 10 + 3 = 13).",
+    "13 − 6 = 7 (13 − 3 = 10, lalu 10 − 3 = 7).",
+    "Ibu punya 16 kerupuk udang, dimakan 4. Sisanya 12 kerupuk."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+        "Ayo pikirkan sejenak: Jika ada 12 pisang lalu dimakan 2, tinggal berapa sisanya? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Pengurangan sampai dengan 20! Pengurangan adalah mengambil sebagian benda dari kelompoknya sehingga jumlahnya berkurang (menjadi sisa). Tandanya adalah kurang (−).",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "15 − 3 = 12 (hitung mundur: 14, 13, 12).",
+        "18 − 5 = 13 (8 − 5 = 3, jadi 10 + 3 = 13).",
+        "13 − 6 = 7 (13 − 3 = 10, lalu 10 − 3 = 7).",
+        "Ibu punya 16 kerupuk udang, dimakan 4. Sisanya 12 kerupuk."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Contoh Cara Cepat Pengurangan)",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran Matematika sub bab Pengurangan sampai dengan 20. Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Contoh Cara Cepat Pengurangan",
+        "headers": [
+          "Soal",
+          "Langkah Mudah",
+          "Hasil"
+        ],
+        "rows": [
+          [
+            "17 − 4",
+            "7 − 4 = 3 → 10 + 3",
+            "13"
+          ],
+          [
+            "19 − 6",
+            "9 − 6 = 3 → 10 + 3",
+            "13"
+          ],
+          [
+            "14 − 4",
+            "4 − 4 = 0 → 10 + 0",
+            "10"
+          ],
+          [
+            "12 − 5",
+            "12 − 2 = 10 → 10 − 3",
+            "7"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Peraga Visual (Visual Pengurangan: 15 − 4 = 11)",
+      "paragraf": [
+        "Khusus Matematika kelas 1, gambar balok dan diagram memakai kotak hitung presisi agar setiap benda bisa dihitung satu per satu tanpa salah."
+      ],
+      "visualMath": {
+        "jenis": "hitung",
+        "judul": "Visual Pengurangan: 15 − 4 = 11",
+        "keterangan": "Kurangi bagian satuannya dulu: 5 − 4 = 1. Lalu 10 + 1 = 11.",
+        "items": [
+          {
+            "label": "Awal: 15",
+            "nilai": 15,
+            "warna": "#0284c7"
+          },
+          {
+            "label": "Diambil: 4",
+            "nilai": 4,
+            "warna": "#dc2626"
+          },
+          {
+            "label": "Sisa: 11",
+            "nilai": 11,
+            "warna": "#16a34a"
+          }
+        ]
+      }
+    }
+  ],
+  "hafalkan": [
+    "Pengurangan berarti mengambil/berkurang. Tandanya (−).",
+    "Kata kunci soal cerita kurang: dimakan, pecah, diberikan, hilang, sisa, selisih.",
+    "Bilangan dikurangi 0 hasilnya tetap bilangan itu sendiri.",
+    "Bilangan dikurangi bilangan itu sendiri hasilnya 0.",
+    "Pengurangan dapat dicek dengan penjumlahan: 15 − 4 = 11 karena 11 + 4 = 15."
+  ],
+  "tahukahKamu": "Kamu bisa memeriksa jawaban pengurangan dengan menjumlahkan kembali hasilnya!",
+  "rangkuman": [
+    "Pengurangan adalah mengambil sebagian benda dari kelompoknya sehingga jumlahnya berkurang (menjadi sisa). Tandanya adalah kurang (−).",
+    "Pengurangan berarti mengambil/berkurang. Tandanya (−).",
+    "Kata kunci soal cerita kurang: dimakan, pecah, diberikan, hilang, sisa, selisih.",
+    "Bilangan dikurangi 0 hasilnya tetap bilangan itu sendiri."
+  ],
+  "gambar": [
+    {
+      "file": "visual-svg-math",
+      "caption": "Visual Pengurangan: 15 − 4 = 11 — dibuat dengan diagram kotak presisi (bukan gambar AI) agar hitungan akurat 100%.",
+      "alt": "Visual Pengurangan: 15 − 4 = 11",
+      "prompt": "Dikecualikan dari gambar AI sesuai aturan Bagian 6.3: memakai visual balok/diagram SVG presisi.",
+      "model": "svg-presisi-lokal",
+      "dibuatAI": false,
+      "statusCek": "ok",
+      "catatan": "Visual matematika memakai komponen SVG terukur agar jumlah benda tepat."
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar Matematika, Bab 6, tentang Pengurangan sampai dengan 20. Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/matematika/bab-6-sub-2.wav"
+  },
+  "pilgan": [
+    {
+      "id": "matematika-b6-s2-pg01",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 15 − 2 adalah ....",
+      "pilihan": {
+        "A": "17",
+        "B": "13",
+        "C": "14",
+        "D": "12"
+      },
+      "kunci": "B",
+      "pembahasan": "Hitung mundur 2 dari 15: 14, 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg02",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 16 − 4 adalah ....",
+      "pilihan": {
+        "A": "14",
+        "B": "12",
+        "C": "11",
+        "D": "13"
+      },
+      "kunci": "B",
+      "pembahasan": "6 − 4 = 2, maka 16 − 4 = 12.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg03",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 18 − 5 adalah ....",
+      "pilihan": {
+        "A": "13",
+        "B": "12",
+        "C": "15",
+        "D": "14"
+      },
+      "kunci": "A",
+      "pembahasan": "8 − 5 = 3, maka 18 − 5 = 13.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg04",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 14 − 4 adalah ....",
+      "pilihan": {
+        "A": "12",
+        "B": "11",
+        "C": "9",
+        "D": "10"
+      },
+      "kunci": "D",
+      "pembahasan": "14 − 4 = 10.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg05",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 19 − 7 adalah ....",
+      "pilihan": {
+        "A": "11",
+        "B": "13",
+        "C": "14",
+        "D": "12"
+      },
+      "kunci": "D",
+      "pembahasan": "9 − 7 = 2, maka 19 − 7 = 12.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg06",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 20 − 5 adalah ....",
+      "pilihan": {
+        "A": "16",
+        "B": "10",
+        "C": "15",
+        "D": "14"
+      },
+      "kunci": "C",
+      "pembahasan": "20 − 5 = 15.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg07",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 12 − 5 adalah ....",
+      "pilihan": {
+        "A": "7",
+        "B": "9",
+        "C": "8",
+        "D": "6"
+      },
+      "kunci": "A",
+      "pembahasan": "12 − 2 = 10, lalu 10 − 3 = 7.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg08",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 13 − 6 adalah ....",
+      "pilihan": {
+        "A": "8",
+        "B": "7",
+        "C": "5",
+        "D": "6"
+      },
+      "kunci": "B",
+      "pembahasan": "13 − 3 = 10, lalu 10 − 3 = 7.",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg09",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 11 − 4 adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "8",
+        "C": "7",
+        "D": "9"
+      },
+      "kunci": "C",
+      "pembahasan": "11 − 4 = 7 (cek: 7 + 4 = 11).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg10",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 15 − 8 adalah ....",
+      "pilihan": {
+        "A": "8",
+        "B": "6",
+        "C": "9",
+        "D": "7"
+      },
+      "kunci": "D",
+      "pembahasan": "15 − 8 = 7 (cek: 7 + 8 = 15).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg11",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 14 − 6 adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "8",
+        "C": "7",
+        "D": "9"
+      },
+      "kunci": "B",
+      "pembahasan": "14 − 6 = 8 (cek: 8 + 6 = 14).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg12",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 17 − 9 adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "9",
+        "C": "8",
+        "D": "7"
+      },
+      "kunci": "C",
+      "pembahasan": "17 − 9 = 8 (cek: 8 + 9 = 17).",
+      "level": "mudah"
+    },
+    {
+      "id": "matematika-b6-s2-pg13",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 16 − 0 adalah ....",
+      "pilihan": {
+        "A": "17",
+        "B": "16",
+        "C": "0",
+        "D": "15"
+      },
+      "kunci": "B",
+      "pembahasan": "Dikurangi 0 nilainya tetap.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg14",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 13 − 13 adalah ....",
+      "pilihan": {
+        "A": "1",
+        "B": "26",
+        "C": "13",
+        "D": "0"
+      },
+      "kunci": "D",
+      "pembahasan": "Bilangan dikurangi dirinya sendiri hasilnya 0.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg15",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Hasil dari 20 − 10 adalah ....",
+      "pilihan": {
+        "A": "0",
+        "B": "5",
+        "C": "10",
+        "D": "15"
+      },
+      "kunci": "C",
+      "pembahasan": "20 − 10 = 10.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg16",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Ibu goreng 15 bandeng. Dimakan keluarga 6 ekor. Sisanya ....",
+      "pilihan": {
+        "A": "8",
+        "B": "7",
+        "C": "10",
+        "D": "9"
+      },
+      "kunci": "D",
+      "pembahasan": "15 − 6 = 9 ekor bandeng.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg17",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Bimo punya 18 kelereng. Diberikan ke adik 7 kelereng. Sisanya ....",
+      "pilihan": {
+        "A": "11",
+        "B": "12",
+        "C": "10",
+        "D": "9"
+      },
+      "kunci": "A",
+      "pembahasan": "18 − 7 = 11 kelereng.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg18",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Ada 14 balon. Meletus 5 balon. Balon yang masih utuh ada ....",
+      "pilihan": {
+        "A": "9",
+        "B": "8",
+        "C": "10",
+        "D": "7"
+      },
+      "kunci": "A",
+      "pembahasan": "14 − 5 = 9 balon.",
+      "level": "sedang"
+    },
+    {
+      "id": "matematika-b6-s2-pg19",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Selisih antara 17 dan 12 adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "4",
+        "C": "5",
+        "D": "3"
+      },
+      "kunci": "C",
+      "pembahasan": "17 − 12 = 5.",
+      "level": "sulit"
+    },
+    {
+      "id": "matematika-b6-s2-pg20",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "16 − ... = 10. Angka yang tepat adalah ....",
+      "pilihan": {
+        "A": "6",
+        "B": "5",
+        "C": "7",
+        "D": "4"
+      },
+      "kunci": "A",
+      "pembahasan": "16 − 6 = 10.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "matematika-b6-s2-ur01",
+      "indikator": "Menuliskan kembali pengertian Pengurangan sampai dengan 20",
+      "soal": "Tuliskan kembali pengertian tentang \"Pengurangan sampai dengan 20\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Pengurangan adalah mengambil sebagian benda dari kelompoknya sehingga jumlahnya berkurang (menjadi sisa). Tandanya adalah kurang (−).",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur02",
+      "indikator": "Menyebutkan contoh nyata Pengurangan sampai dengan 20",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Pengurangan sampai dengan 20\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) 15 − 3 = 12 (hitung mundur: 14, 13, 12). 2) 18 − 5 = 13 (8 − 5 = 3, jadi 10 + 3 = 13).",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Pengurangan sampai dengan 20\"!",
+      "skor": 12,
+      "kunci": "1) Pengurangan berarti mengambil/berkurang. Tandanya (−). 2) Kata kunci soal cerita kurang: dimakan, pecah, diberikan, hilang, sisa, selisih.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Kurang (−)\"!",
+      "skor": 8,
+      "kunci": "Kurang (−) artinya tanda operasi pengurangan.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Sisa\"!",
+      "skor": 8,
+      "kunci": "Sisa artinya jumlah yang tertinggal setelah diambil.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Selisih\"!",
+      "skor": 10,
+      "kunci": "Selisih 14 dan 10 adalah 4.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Bilangan dikurangi 0 hasilnya tetap bilangan itu sendiri\"!",
+      "skor": 10,
+      "kunci": "Bilangan dikurangi 0 hasilnya tetap bilangan itu sendiri.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "matematika-b6-s2-ur08",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Lengkapi dengan jawaban singkat: Hasil dari 15 − 2 adalah ____",
+      "skor": 8,
+      "kunci": "13",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b6-s2-ur09",
+      "indikator": "Peserta didik dapat menghitung hasil pengurangan bilangan sampai 20 dengan tepat.",
+      "soal": "Jawablah dengan singkat dan jelas: Hasil dari 14 − 4 adalah ____",
+      "skor": 10,
+      "kunci": "10",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "matematika-b6-s2-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Pengurangan sampai dengan 20\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Ibu punya 16 kerupuk udang, dimakan 4. Sisanya 12 kerupuk.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}

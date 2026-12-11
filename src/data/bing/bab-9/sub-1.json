@@ -1,0 +1,571 @@
+{
+  "id": "bing-bab9-sub1",
+  "mapelId": "bing",
+  "mapel": "Bahasa Inggris",
+  "babNo": 9,
+  "babJudul": "At Cici’s Farm",
+  "subBabNo": 1,
+  "subBabJudul": "Farm Animals (Hewan Ternak)",
+  "verifikasi": true,
+  "catatanVerifikasi": "Selaras buku resmi SIBI Kemendikbudristek (termasuk Pendidikan Pancasila Edisi Revisi 2023), Tantri Basa Jatim (Wulangan 4–7), CP BSKAP No. 032/H/KR/2024, dan disusun bergaya modul pendamping siswa Sigap Belajar (SIBER). PDF modul lokal Kecamatan Porong belum diunggah pengguna.",
+  "cp": [
+    "Elemen Menyimak–Berbicara: Mengenal nama hewan ternak dan menyebutkan jumlah hewan dalam Bahasa Inggris."
+  ],
+  "atp": [
+    "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris."
+  ],
+  "modulPorong": "Disusun mengikuti alur modul pendamping Sigap Belajar (SIBER) & konteks Porong–Sidoarjo; berkas PDF modul cetak lokal KKG Kecamatan Porong belum diunggah pengguna.",
+  "sumber": [
+    {
+      "jenis": "buku",
+      "judul": "My Next Words Grade 1 – Student’s Book for Elementary School (EYLC Team (Liliek Yudiarti, dkk.))",
+      "penerbit": "Pusat Kurikulum dan Perbukuan, Kemendikbudristek",
+      "tahun": 2021,
+      "halaman": "Unit 9, hlm. 79–88",
+      "url": "https://buku.kemdikbud.go.id"
+    },
+    {
+      "jenis": "cp",
+      "judul": "Keputusan Kepala BSKAP No. 032/H/KR/2024 tentang Capaian Pembelajaran Kurikulum Merdeka Fase A",
+      "penerbit": "Kemendikbudristek RI",
+      "tahun": 2024,
+      "halaman": "Fase A (Kelas I–II)",
+      "url": "https://kurikulum.kemdikbud.go.id"
+    },
+    {
+      "jenis": "modul-lokal",
+      "judul": "Struktur Modul Pendamping Siswa ala Sigap Belajar (SIBER) — Konteks Kab. Sidoarjo / Kec. Porong",
+      "penerbit": "Referensi Pola Modul Pendamping Jawa Timur (PDF lokal KKG Porong belum diunggah)",
+      "tahun": 2024,
+      "halaman": "Penyelarasan CP/TP & Latihan Bertingkat"
+    }
+  ],
+  "kosakata": [
+    {
+      "istilah": "Duck",
+      "arti": "Bebek",
+      "contohKalimat": "It is a yellow duck."
+    },
+    {
+      "istilah": "Chicken",
+      "arti": "Ayam",
+      "contohKalimat": "Cici has three chickens."
+    },
+    {
+      "istilah": "Goat",
+      "arti": "Kambing",
+      "contohKalimat": "I have two goats."
+    },
+    {
+      "istilah": "Rabbit",
+      "arti": "Kelinci",
+      "contohKalimat": "The rabbit is cute."
+    },
+    {
+      "istilah": "Fish",
+      "arti": "Ikan",
+      "contohKalimat": "Fish lives in water."
+    }
+  ],
+  "pertanyaanPemantik": [
+    "Hewan apa saja yang ada di gambar di atas?",
+    "Apa Bahasa Inggrisnya bebek dan ikan?"
+  ],
+  "pengertian": "Farm animals adalah hewan ternak atau peliharaan yang sering dipelihara di peternakan, kebun, atau tambak sekitar rumah.",
+  "contoh": [
+    "Duck = bebek (banyak diternak di Sidoarjo untuk telur asin!).",
+    "Chicken / hen = ayam; rooster = ayam jantan.",
+    "Fish = ikan (seperti bandeng di tambak Sidoarjo).",
+    "Cow = sapi; goat = kambing; rabbit = kelinci; bird = burung; cat = kucing."
+  ],
+  "penjelasan": [
+    {
+      "subjudul": "1. Apersepsi & Tujuan Belajar",
+      "paragraf": [
+        "Tujuan Belajar: Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+        "Ayo pikirkan sejenak: Hewan apa saja yang ada di gambar di atas? Setelah membaca modul pendamping ini, kamu akan bisa menjelaskan, memberi contoh nyata, menghafalkan poin inti, dan menulis kembali dengan rapi."
+      ]
+    },
+    {
+      "subjudul": "2. Uraian Materi Inti & Contoh Kontekstual",
+      "paragraf": [
+        "Ayo kita pahami bersama materi Farm Animals (Hewan Ternak)! Farm animals adalah hewan ternak atau peliharaan yang sering dipelihara di peternakan, kebun, atau tambak sekitar rumah.",
+        "Perhatikan contoh-contoh dekat dengan keseharian siswa kelas 1 SD berikut ini agar kamu makin paham:"
+      ],
+      "poin": [
+        "Duck = bebek (banyak diternak di Sidoarjo untuk telur asin!).",
+        "Chicken / hen = ayam; rooster = ayam jantan.",
+        "Fish = ikan (seperti bandeng di tambak Sidoarjo).",
+        "Cow = sapi; goat = kambing; rabbit = kelinci; bird = burung; cat = kucing."
+      ]
+    },
+    {
+      "subjudul": "3. Ringkasan Tabel Inti (Kosakata Hewan (Animals))",
+      "paragraf": [
+        "Tabel intisari berikut merangkum bagian pokok pada pelajaran B. Inggris sub bab Farm Animals (Hewan Ternak). Baca pelan-pelan dan bandingkan setiap barisnya."
+      ],
+      "tabel": {
+        "judul": "Kosakata Hewan (Animals)",
+        "headers": [
+          "English",
+          "Indonesia",
+          "English",
+          "Indonesia"
+        ],
+        "rows": [
+          [
+            "duck",
+            "bebek",
+            "cow",
+            "sapi"
+          ],
+          [
+            "chicken",
+            "ayam",
+            "goat",
+            "kambing"
+          ],
+          [
+            "rabbit",
+            "kelinci",
+            "cat",
+            "kucing"
+          ],
+          [
+            "bird",
+            "burung",
+            "fish",
+            "ikan"
+          ]
+        ]
+      }
+    },
+    {
+      "subjudul": "4. Panduan Berlatih & Tulis Ulang (Pola Sigap Belajar)",
+      "paragraf": [
+        "Tutup bukumu sebentar, lalu sebutkan kembali 3 poin dari kotak Hafalkan dengan suara lantang bersama ayah, ibu, atau guru.",
+        "Setelah hafal, tuliskan kembali jawabanmu di bagian Soal Uraian dan kerjakan 20 soal Pilihan Ganda secara jujur!"
+      ],
+      "poin": [
+        "Langkah 1: Baca pelan kotak Pengertian tentang \"Farm Animals (Hewan Ternak)\".",
+        "Langkah 2: Pahami arti kata kunci di tabel Kosakata.",
+        "Langkah 3: Hafalkan butir-butir di kotak Hafalkan satu per satu.",
+        "Langkah 4: Tutup materi lalu berlatih menulis ulang di Soal Uraian dan menguji diri pada 20 Soal Pilihan Ganda!"
+      ]
+    }
+  ],
+  "hafalkan": [
+    "Duck = bebek, chicken = ayam, bird = burung.",
+    "Cow = sapi, goat = kambing, cat = kucing, rabbit = kelinci.",
+    "Fish = ikan, buffalo = kerbau.",
+    "Farm = peternakan.",
+    "It is a... = Ini adalah seekor..."
+  ],
+  "tahukahKamu": "Di Kabupaten Sidoarjo banyak peternak bebek (duck) penghasil telur asin dan petambak ikan bandeng (milkfish)!",
+  "rangkuman": [
+    "Farm animals adalah hewan ternak atau peliharaan yang sering dipelihara di peternakan, kebun, atau tambak sekitar rumah.",
+    "Duck = bebek, chicken = ayam, bird = burung.",
+    "Cow = sapi, goat = kambing, cat = kucing, rabbit = kelinci.",
+    "Fish = ikan, buffalo = kerbau."
+  ],
+  "gambar": [
+    {
+      "file": "/src/assets/images/ilustrasi_buah_dan_hewan_1796681932823.jpg",
+      "caption": "Ilustrasi duck (bebek), hen (ayam), rabbit (kelinci), dan goat (kambing) (Ilustrasi AI). Ilustrasi dibuat dengan AI (Gemini Nano Banana).",
+      "alt": "Ilustrasi materi Farm Animals (Hewan Ternak) untuk siswa kelas 1 SD",
+      "prompt": "Flat vector kids illustration, cute friendly duck, hen, rabbit, and goat on green grass, pure white background, no text. Ilustrasi flat vector ramah siswa SD kelas 1, kartun lembut, warna cerah rapi, garis tegas, latar putih bersih (hemat tinta cetak A4), rasio 4:3, tanpa teks, tanpa huruf, tanpa angka, tanpa logo merek.",
+      "model": "gemini-3.1-flash-lite-image",
+      "dibuatAI": true,
+      "statusCek": "ok"
+    }
+  ],
+  "naskahSuara": {
+    "pengantar": "Halo teman hebat! Aku MauPintar! Yuk kita belajar B. Inggris, Bab 9, tentang Farm Animals (Hewan Ternak). Baca pelan-pelan kotak Pengertian dan Hafalkan, lalu coba tulis ulang ya! Semangat!",
+    "emosi": "ceria",
+    "audioFile": "/audio/bing/bab-9-sub-1.wav"
+  },
+  "pilgan": [
+    {
+      "id": "bing-b9-s1-pg01",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"bebek\" adalah ....",
+      "pilihan": {
+        "A": "duck",
+        "B": "bird",
+        "C": "cow",
+        "D": "cat"
+      },
+      "kunci": "A",
+      "pembahasan": "Duck = bebek.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg02",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"ayam\" adalah ....",
+      "pilihan": {
+        "A": "goat",
+        "B": "chicken",
+        "C": "rabbit",
+        "D": "fish"
+      },
+      "kunci": "B",
+      "pembahasan": "Chicken = ayam.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg03",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"kelinci\" adalah ....",
+      "pilihan": {
+        "A": "duck",
+        "B": "rabbit",
+        "C": "cow",
+        "D": "bird"
+      },
+      "kunci": "B",
+      "pembahasan": "Rabbit = kelinci.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg04",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"kambing\" adalah ....",
+      "pilihan": {
+        "A": "fish",
+        "B": "chicken",
+        "C": "goat",
+        "D": "cat"
+      },
+      "kunci": "C",
+      "pembahasan": "Goat = kambing.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg05",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"sapi\" adalah ....",
+      "pilihan": {
+        "A": "duck",
+        "B": "bird",
+        "C": "cow",
+        "D": "rabbit"
+      },
+      "kunci": "C",
+      "pembahasan": "Cow = sapi.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg06",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"ikan\" adalah ....",
+      "pilihan": {
+        "A": "cow",
+        "B": "goat",
+        "C": "cat",
+        "D": "fish"
+      },
+      "kunci": "D",
+      "pembahasan": "Fish = ikan.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg07",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"kucing\" adalah ....",
+      "pilihan": {
+        "A": "bird",
+        "B": "duck",
+        "C": "cow",
+        "D": "cat"
+      },
+      "kunci": "D",
+      "pembahasan": "Cat = kucing.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg08",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Bahasa Inggris dari \"burung\" adalah ....",
+      "pilihan": {
+        "A": "rabbit",
+        "B": "goat",
+        "C": "fish",
+        "D": "bird"
+      },
+      "kunci": "D",
+      "pembahasan": "Bird = burung.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg09",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Arti kata \"farm\" adalah ....",
+      "pilihan": {
+        "A": "sekolah",
+        "B": "kamar",
+        "C": "pasar",
+        "D": "peternakan"
+      },
+      "kunci": "D",
+      "pembahasan": "At Cici’s farm = di peternakan Cici.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg10",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Hewan yang bertelinga panjang dan suka wortel adalah ....",
+      "pilihan": {
+        "A": "cow",
+        "B": "fish",
+        "C": "rabbit",
+        "D": "duck"
+      },
+      "kunci": "C",
+      "pembahasan": "Rabbit (kelinci) bertelinga panjang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg11",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Hewan yang hidup di dalam air tambak adalah ....",
+      "pilihan": {
+        "A": "cat",
+        "B": "goat",
+        "C": "bird",
+        "D": "fish"
+      },
+      "kunci": "D",
+      "pembahasan": "Fish (ikan) hidup di air.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg12",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Hewan yang bisa terbang di langit adalah ....",
+      "pilihan": {
+        "A": "fish",
+        "B": "bird",
+        "C": "goat",
+        "D": "cow"
+      },
+      "kunci": "B",
+      "pembahasan": "Bird (burung) bersayap dan terbang.",
+      "level": "mudah"
+    },
+    {
+      "id": "bing-b9-s1-pg13",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Hewan yang menghasilkan susu segar adalah ....",
+      "pilihan": {
+        "A": "cow",
+        "B": "chicken",
+        "C": "fish",
+        "D": "duck"
+      },
+      "kunci": "A",
+      "pembahasan": "Cow (sapi) menghasilkan susu.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s1-pg14",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Hewan yang menghasilkan telur dan berenang di kolam adalah ....",
+      "pilihan": {
+        "A": "cow",
+        "B": "rabbit",
+        "C": "duck",
+        "D": "cat"
+      },
+      "kunci": "C",
+      "pembahasan": "Duck (bebek) pandai berenang.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s1-pg15",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "\"Four ducks\" artinya ....",
+      "pilihan": {
+        "A": "satu bebek",
+        "B": "empat bebek",
+        "C": "lima bebek",
+        "D": "tiga bebek"
+      },
+      "kunci": "B",
+      "pembahasan": "Four = 4, ducks = bebek.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s1-pg16",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "\"Two cows\" artinya ....",
+      "pilihan": {
+        "A": "tiga sapi",
+        "B": "dua sapi",
+        "C": "satu sapi",
+        "D": "dua kucing"
+      },
+      "kunci": "B",
+      "pembahasan": "Two = 2, cows = sapi.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s1-pg17",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "\"It is a cat\" artinya ....",
+      "pilihan": {
+        "A": "Ini adalah seekor kucing",
+        "B": "Ini seekor ikan",
+        "C": "Ini seekor sapi",
+        "D": "Ini seekor bebek"
+      },
+      "kunci": "A",
+      "pembahasan": "Cat = kucing.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s1-pg18",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Hewan yang makan rumput dan punya dua tanduk kecil adalah ....",
+      "pilihan": {
+        "A": "fish",
+        "B": "bird",
+        "C": "goat",
+        "D": "duck"
+      },
+      "kunci": "C",
+      "pembahasan": "Goat = kambing.",
+      "level": "sedang"
+    },
+    {
+      "id": "bing-b9-s1-pg19",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "\"Three rabbits\" artinya ....",
+      "pilihan": {
+        "A": "tiga kelinci",
+        "B": "empat kelinci",
+        "C": "dua kelinci",
+        "D": "satu kelinci"
+      },
+      "kunci": "A",
+      "pembahasan": "Three = 3, rabbits = kelinci.",
+      "level": "sulit"
+    },
+    {
+      "id": "bing-b9-s1-pg20",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Huruf yang hilang pada kata \"d _ c k\" adalah ....",
+      "pilihan": {
+        "A": "u",
+        "B": "a",
+        "C": "i",
+        "D": "o"
+      },
+      "kunci": "A",
+      "pembahasan": "Ejaan yang benar: d-u-c-k.",
+      "level": "sulit"
+    }
+  ],
+  "uraian": [
+    {
+      "id": "bing-b9-s1-ur01",
+      "indikator": "Menuliskan kembali pengertian Farm Animals (Hewan Ternak)",
+      "soal": "Tuliskan kembali pengertian tentang \"Farm Animals (Hewan Ternak)\" dengan kata-katamu sendiri!",
+      "skor": 12,
+      "kunci": "Farm animals adalah hewan ternak atau peliharaan yang sering dipelihara di peternakan, kebun, atau tambak sekitar rumah.",
+      "pedoman": "Skor 12 bila inti pengertian lengkap dan benar; skor 6 bila sebagian benar; skor 2 bila mencoba menjawab.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur02",
+      "indikator": "Menyebutkan contoh nyata Farm Animals (Hewan Ternak)",
+      "soal": "Tuliskan kembali 2 contoh nyata tentang \"Farm Animals (Hewan Ternak)\" yang kamu ketahui!",
+      "skor": 12,
+      "kunci": "Contoh: 1) Duck = bebek (banyak diternak di Sidoarjo untuk telur asin!). 2) Chicken / hen = ayam; rooster = ayam jantan.",
+      "pedoman": "Skor 6 untuk setiap contoh yang benar (maksimal 12). Contoh lain yang sesuai tetap dinilai benar.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur03",
+      "indikator": "Menulis ulang poin hafalan 1–2",
+      "soal": "Tuliskan kembali 2 poin penting dari kotak \"Hafalkan\" pada materi \"Farm Animals (Hewan Ternak)\"!",
+      "skor": 12,
+      "kunci": "1) Duck = bebek, chicken = ayam, bird = burung. 2) Cow = sapi, goat = kambing, cat = kucing, rabbit = kelinci.",
+      "pedoman": "Skor 6 untuk tiap poin hafalan yang tepat dan jelas.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur04",
+      "indikator": "Menulis arti kosakata penting 1",
+      "soal": "Tuliskan kembali arti dari istilah \"Duck\"!",
+      "skor": 8,
+      "kunci": "Duck artinya bebek.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur05",
+      "indikator": "Menulis arti kosakata penting 2",
+      "soal": "Tuliskan kembali arti dari istilah \"Chicken\"!",
+      "skor": 8,
+      "kunci": "Chicken artinya ayam.",
+      "pedoman": "Skor 8 bila arti sesuai tabel kosakata; skor 4 bila mendekati.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur06",
+      "indikator": "Menulis kalimat sederhana dari kosakata",
+      "soal": "Tuliskan kembali satu contoh kalimat pendek menggunakan kata \"Goat\"!",
+      "skor": 10,
+      "kunci": "I have two goats.",
+      "pedoman": "Skor 10 bila kalimat jelas, memuat kata kunci, dan diakhiri tanda baca.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur07",
+      "indikator": "Menulis ulang poin hafalan lanjutan",
+      "soal": "Tuliskan kembali 1 hal penting yang harus kamu ingat tentang: \"Fish = ikan, buffalo = kerbau\"!",
+      "skor": 10,
+      "kunci": "Fish = ikan, buffalo = kerbau.",
+      "pedoman": "Skor 10 bila makna sesuai dengan poin hafalan di materi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": true
+    },
+    {
+      "id": "bing-b9-s1-ur08",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Lengkapi dengan jawaban singkat: Bahasa Inggris dari \"bebek\" adalah ____",
+      "skor": 8,
+      "kunci": "duck",
+      "pedoman": "Skor 8 bila jawaban tepat; skor 0 bila kosong atau tidak sesuai.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b9-s1-ur09",
+      "indikator": "Siswa dapat menyebutkan nama hewan ternak dan peliharaan dalam Bahasa Inggris.",
+      "soal": "Jawablah dengan singkat dan jelas: Bahasa Inggris dari \"kambing\" adalah ____",
+      "skor": 10,
+      "kunci": "goat",
+      "pedoman": "Skor 10 bila jawaban benar dan terbaca rapi.",
+      "jumlahGaris": 2,
+      "tipeTulisKembali": false
+    },
+    {
+      "id": "bing-b9-s1-ur10",
+      "indikator": "Penerapan materi dalam kehidupan sehari-hari",
+      "soal": "Bagaimana cara kamu menerapkan materi \"Farm Animals (Hewan Ternak)\" di rumah atau di sekolahmu? Tuliskan 1 kalimat pendek!",
+      "skor": 10,
+      "kunci": "Contoh jawaban: Cow = sapi; goat = kambing; rabbit = kelinci; bird = burung; cat = kucing.",
+      "pedoman": "Skor 10 bila memberikan contoh perilaku nyata yang relevan dengan materi.",
+      "jumlahGaris": 3,
+      "tipeTulisKembali": false
+    }
+  ]
+}
